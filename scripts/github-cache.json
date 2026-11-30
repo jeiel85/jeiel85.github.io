@@ -1,6 +1,103 @@
 {
- "fetchedAt": "2026-11-29T01:42:13.429Z",
+ "fetchedAt": "2026-11-30T02:15:08.344Z",
  "repos": [
+  {
+   "name": "doran",
+   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
+   "url": "https://github.com/jeiel85/doran",
+   "homepage": "https://jeiel85.github.io/doran/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-17T11:37:58Z",
+   "pushedAt": "2026-11-30T02:14:51Z",
+   "archived": false,
+   "sizeKb": 19888,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1248196
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 76058
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 15646
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 15158
+    }
+   ],
+   "topics": [
+    "android",
+    "budget",
+    "cloudflare-workers",
+    "family",
+    "jetpack-compose",
+    "kotlin",
+    "cloudflare-d1",
+    "end-to-end-encryption",
+    "expense-tracker",
+    "family-sharing",
+    "firebase-cloud-messaging",
+    "household-budget",
+    "korean",
+    "notification-listener",
+    "personal-finance",
+    "privacy",
+    "qr-code",
+    "self-update",
+    "sms-parser"
+   ],
+   "releases": 21,
+   "latestRelease": {
+    "tag": "v0.3.18",
+    "date": "2026-11-28T07:38:25Z",
+    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.18"
+   },
+   "commits": 105,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
+     "alt": "홈"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
+     "alt": "달력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
+     "alt": "통계"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
+     "alt": "자산"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
+     "alt": "입력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
+     "alt": "시작"
+    }
+   ],
+   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
+  },
   {
    "name": "caduceus-android",
    "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
@@ -9,21 +106,21 @@
    "stars": 1,
    "forks": 0,
    "createdAt": "2026-11-27T16:45:30Z",
-   "pushedAt": "2026-11-29T01:39:33Z",
+   "pushedAt": "2026-11-30T02:09:14Z",
    "archived": false,
-   "sizeKb": 12840,
+   "sizeKb": 12768,
    "license": "MIT",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 389367
+     "bytes": 461157
     },
     {
      "name": "Python",
      "color": "#3572A5",
-     "bytes": 52699
+     "bytes": 62605
     },
     {
      "name": "HTML",
@@ -47,13 +144,13 @@
     "ssh-tunnel",
     "tailscale"
    ],
-   "releases": 7,
+   "releases": 14,
    "latestRelease": {
-    "tag": "v0.3.0",
-    "date": "2026-11-29T00:17:55Z",
-    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.3.0"
+    "tag": "v0.5.2",
+    "date": "2026-11-30T01:58:20Z",
+    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.5.2"
    },
-   "commits": 26,
+   "commits": 40,
    "workflows": 1,
    "images": [
     {
@@ -83,16 +180,16 @@
    "stars": 162,
    "forks": 17,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-11-29T01:23:12Z",
+   "pushedAt": "2026-11-30T01:43:27Z",
    "archived": false,
-   "sizeKb": 112152,
+   "sizeKb": 112214,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 2882167
+     "bytes": 3175158
     },
     {
      "name": "PowerShell",
@@ -132,7 +229,7 @@
     "date": "2026-11-26T02:10:35Z",
     "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.75.0"
    },
-   "commits": 1196,
+   "commits": 1254,
    "workflows": 5,
    "images": [
     {
@@ -147,6 +244,70 @@
    "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-11-30T00:52:04Z",
+   "archived": false,
+   "sizeKb": 7168,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2242383
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 422783
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 47762
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 285,
+   "latestRelease": {
+    "tag": "v1.76.0",
+    "date": "2026-11-30T00:55:33Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.76.0"
+   },
+   "commits": 670,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
+  {
    "name": "jeiel85",
    "description": "프로필 꾸미기",
    "url": "https://github.com/jeiel85/jeiel85",
@@ -154,9 +315,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-11-28T14:50:33Z",
+   "pushedAt": "2026-11-29T03:45:43Z",
    "archived": false,
-   "sizeKb": 71,
+   "sizeKb": 72,
    "license": null,
    "primaryLanguage": null,
    "languages": [],
@@ -167,6 +328,51 @@
    "workflows": 1,
    "images": [],
    "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-11-29T01:43:02Z",
+   "archived": false,
+   "sizeKb": 17955,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 457006
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 94581
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32037
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 141,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "homebase",
@@ -308,148 +514,6 @@
     }
    ],
    "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
-  },
-  {
-   "name": "doran",
-   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
-   "url": "https://github.com/jeiel85/doran",
-   "homepage": "https://jeiel85.github.io/doran/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-17T11:37:58Z",
-   "pushedAt": "2026-11-28T08:25:15Z",
-   "archived": false,
-   "sizeKb": 19888,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1248196
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 76058
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 15646
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 15158
-    }
-   ],
-   "topics": [
-    "android",
-    "budget",
-    "cloudflare-workers",
-    "family",
-    "jetpack-compose",
-    "kotlin",
-    "cloudflare-d1",
-    "end-to-end-encryption",
-    "expense-tracker",
-    "family-sharing",
-    "firebase-cloud-messaging",
-    "household-budget",
-    "korean",
-    "notification-listener",
-    "personal-finance",
-    "privacy",
-    "qr-code",
-    "self-update",
-    "sms-parser"
-   ],
-   "releases": 21,
-   "latestRelease": {
-    "tag": "v0.3.18",
-    "date": "2026-11-28T07:38:25Z",
-    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.18"
-   },
-   "commits": 105,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
-     "alt": "홈"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
-     "alt": "달력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
-     "alt": "통계"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
-     "alt": "자산"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
-     "alt": "입력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
-     "alt": "시작"
-    }
-   ],
-   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-11-28T02:59:09Z",
-   "archived": false,
-   "sizeKb": 17783,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 455442
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 94581
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32037
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 140,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "flux-hourglass-android",
@@ -1303,70 +1367,6 @@
    "workflows": 2,
    "images": [],
    "excerpt": "Lumina Daily는 Android 전용 명언 · 성찰 앱입니다. v1.4.0부터 매번 AI를 호출하는 방식 대신, 앱에 번들된 1,800개 명언 풀과 JSDelivr 원격 캐시를 함께 사용해 매일 한 번 새로운 명언과 해설을 배달합니다. 오프라인에서도 작동하고, 명언 데이터는 앱 재배포 없이 원격으로 확장할 수 있습니다."
-  },
-  {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-11-27T06:01:59Z",
-   "archived": false,
-   "sizeKb": 6753,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2233717
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 422783
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 47762
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 284,
-   "latestRelease": {
-    "tag": "v1.75.1",
-    "date": "2026-11-27T06:05:31Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.75.1"
-   },
-   "commits": 668,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
   },
   {
    "name": "dusk-patrol",
@@ -10518,7 +10518,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 13426,
+  "total": 13545,
   "days": [
    {
     "date": "2025-11-30",
@@ -11790,7 +11790,7 @@
    },
    {
     "date": "2026-10-13",
-    "count": 207
+    "count": 206
    },
    {
     "date": "2026-10-14",
@@ -11978,7 +11978,11 @@
    },
    {
     "date": "2026-11-29",
-    "count": 17
+    "count": 70
+   },
+   {
+    "date": "2026-11-30",
+    "count": 67
    }
   ]
  }
