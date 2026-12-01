@@ -1,102 +1,69 @@
 {
- "fetchedAt": "2026-11-30T02:15:08.344Z",
+ "fetchedAt": "2026-12-01T09:37:18.349Z",
  "repos": [
   {
-   "name": "doran",
-   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
-   "url": "https://github.com/jeiel85/doran",
-   "homepage": "https://jeiel85.github.io/doran/",
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
    "stars": 0,
    "forks": 0,
-   "createdAt": "2026-11-17T11:37:58Z",
-   "pushedAt": "2026-11-30T02:14:51Z",
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2026-12-01T08:50:34Z",
    "archived": false,
-   "sizeKb": 19888,
-   "license": null,
-   "primaryLanguage": "Kotlin",
+   "sizeKb": 3273,
+   "license": "MIT",
+   "primaryLanguage": "C#",
    "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2728132
+    },
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 1248196
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 76058
+     "bytes": 1343146
     },
     {
      "name": "PowerShell",
      "color": "#012456",
-     "bytes": 17804
+     "bytes": 73765
     },
     {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 15646
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 15158
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4363
     }
    ],
    "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
     "android",
-    "budget",
-    "cloudflare-workers",
-    "family",
     "jetpack-compose",
     "kotlin",
-    "cloudflare-d1",
-    "end-to-end-encryption",
-    "expense-tracker",
-    "family-sharing",
-    "firebase-cloud-messaging",
-    "household-budget",
-    "korean",
-    "notification-listener",
-    "personal-finance",
-    "privacy",
-    "qr-code",
-    "self-update",
-    "sms-parser"
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
    ],
-   "releases": 21,
+   "releases": 100,
    "latestRelease": {
-    "tag": "v0.3.18",
-    "date": "2026-11-28T07:38:25Z",
-    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.18"
+    "tag": "v0.65.1",
+    "date": "2026-12-01T08:58:40Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.65.1"
    },
-   "commits": 105,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
-     "alt": "홈"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
-     "alt": "달력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
-     "alt": "통계"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
-     "alt": "자산"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
-     "alt": "입력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
-     "alt": "시작"
-    }
-   ],
-   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
+   "commits": 150,
+   "workflows": 5,
+   "images": [],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
    "name": "caduceus-android",
@@ -106,21 +73,21 @@
    "stars": 1,
    "forks": 0,
    "createdAt": "2026-11-27T16:45:30Z",
-   "pushedAt": "2026-11-30T02:09:14Z",
+   "pushedAt": "2026-12-01T07:34:51Z",
    "archived": false,
-   "sizeKb": 12768,
+   "sizeKb": 13287,
    "license": "MIT",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 461157
+     "bytes": 823666
     },
     {
      "name": "Python",
      "color": "#3572A5",
-     "bytes": 62605
+     "bytes": 98283
     },
     {
      "name": "HTML",
@@ -144,13 +111,13 @@
     "ssh-tunnel",
     "tailscale"
    ],
-   "releases": 14,
+   "releases": 28,
    "latestRelease": {
-    "tag": "v0.5.2",
-    "date": "2026-11-30T01:58:20Z",
-    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.5.2"
+    "tag": "v0.14.1",
+    "date": "2026-12-01T07:30:25Z",
+    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.14.1"
    },
-   "commits": 40,
+   "commits": 67,
    "workflows": 1,
    "images": [
     {
@@ -177,24 +144,24 @@
    "description": "A lightweight, local-first Markdown note app for Android.",
    "url": "https://github.com/jeiel85/markleaf-android",
    "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 162,
+   "stars": 163,
    "forks": 17,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-11-30T01:43:27Z",
+   "pushedAt": "2026-12-01T07:10:26Z",
    "archived": false,
-   "sizeKb": 112214,
+   "sizeKb": 113148,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 3175158
+     "bytes": 3176851
     },
     {
      "name": "PowerShell",
      "color": "#012456",
-     "bytes": 90054
+     "bytes": 91524
     },
     {
      "name": "Python",
@@ -229,7 +196,7 @@
     "date": "2026-11-26T02:10:35Z",
     "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.75.0"
    },
-   "commits": 1254,
+   "commits": 1262,
    "workflows": 5,
    "images": [
     {
@@ -242,6 +209,286 @@
     }
    ],
    "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "briodo-android",
+   "description": "AI와 Google 캘린더가 손잡은 가장 빠른 할 일 앱 · Smart AI-powered todo manager for Android · Do it with brio.",
+   "url": "https://github.com/jeiel85/briodo-android",
+   "homepage": "https://jeiel85.github.io/briodo-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-03-18T04:44:03Z",
+   "pushedAt": "2026-12-01T03:02:27Z",
+   "archived": false,
+   "sizeKb": 38865,
+   "license": null,
+   "primaryLanguage": "Dart",
+   "languages": [
+    {
+     "name": "Dart",
+     "color": "#00B4AB",
+     "bytes": 485397
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 35788
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 25502
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 19836
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 5579
+    },
+    {
+     "name": "Swift",
+     "color": "#F05138",
+     "bytes": 2928
+    },
+    {
+     "name": "C",
+     "color": "#555555",
+     "bytes": 1488
+    }
+   ],
+   "topics": [
+    "ai",
+    "android",
+    "android-app",
+    "dart",
+    "firebase",
+    "firestore",
+    "flutter",
+    "gemini",
+    "gemini-api",
+    "google-calendar",
+    "korean",
+    "material-you",
+    "offline-first",
+    "productivity",
+    "productivity-app",
+    "riverpod",
+    "task-manager",
+    "todo",
+    "todoapp",
+    "todolist"
+   ],
+   "releases": 23,
+   "latestRelease": {
+    "tag": "v2.0.0",
+    "date": "2026-12-01T03:02:27Z",
+    "url": "https://github.com/jeiel85/briodo-android/releases/tag/v2.0.0"
+   },
+   "commits": 33,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/01_today.png",
+     "alt": "홈 뷰"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/02_smart_input.png",
+     "alt": "AI 입력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/05_growth.png",
+     "alt": "성장"
+    }
+   ],
+   "excerpt": "AI와 Google 캘린더가 손잡은, 가장 빠른 할 일 앱"
+  },
+  {
+   "name": "doran",
+   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
+   "url": "https://github.com/jeiel85/doran",
+   "homepage": "https://jeiel85.github.io/doran/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-17T11:37:58Z",
+   "pushedAt": "2026-12-01T02:48:26Z",
+   "archived": false,
+   "sizeKb": 20381,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1262418
+    },
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 149207
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 79220
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 15814
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 15646
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 15158
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 464
+    }
+   ],
+   "topics": [
+    "android",
+    "budget",
+    "cloudflare-workers",
+    "family",
+    "jetpack-compose",
+    "kotlin",
+    "cloudflare-d1",
+    "end-to-end-encryption",
+    "expense-tracker",
+    "family-sharing",
+    "firebase-cloud-messaging",
+    "household-budget",
+    "korean",
+    "notification-listener",
+    "personal-finance",
+    "privacy",
+    "qr-code",
+    "self-update",
+    "sms-parser"
+   ],
+   "releases": 23,
+   "latestRelease": {
+    "tag": "v0.3.20",
+    "date": "2026-12-01T02:48:27Z",
+    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.20"
+   },
+   "commits": 110,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
+     "alt": "홈"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
+     "alt": "달력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
+     "alt": "통계"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
+     "alt": "자산"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
+     "alt": "입력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
+     "alt": "시작"
+    }
+   ],
+   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-11-30T04:26:33Z",
+   "archived": false,
+   "sizeKb": 73,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-11-30T02:16:11Z",
+   "archived": false,
+   "sizeKb": 17978,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 457166
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 94581
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32037
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 142,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "claude-usage-tray-windows",
@@ -306,137 +553,6 @@
     }
    ],
    "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-11-29T03:45:43Z",
-   "archived": false,
-   "sizeKb": 72,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 60,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-11-29T01:43:02Z",
-   "archived": false,
-   "sizeKb": 17955,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 457006
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 94581
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32037
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 141,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-11-28T14:39:33Z",
-   "archived": false,
-   "sizeKb": 5675,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2498710
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1204734
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 73765
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4363
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 96,
-   "latestRelease": {
-    "tag": "v0.63.0",
-    "date": "2026-11-28T14:47:48Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.63.0"
-   },
-   "commits": 146,
-   "workflows": 5,
-   "images": [],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
    "name": "badasugi",
@@ -850,107 +966,6 @@
     }
    ],
    "excerpt": "이 저장소의 실제 제품 구현은 Android 네이티브 앱입니다 — Kotlin + Jetpack Compose, 소스는 app/, 빌드는 Gradle. Play Console Internal Testing에 v1.0.6 (vc9) 까지 올라가 있습니다."
-  },
-  {
-   "name": "briodo-android",
-   "description": "AI와 Google 캘린더가 손잡은 가장 빠른 할 일 앱 · Smart AI-powered todo manager for Android · Do it with brio.",
-   "url": "https://github.com/jeiel85/briodo-android",
-   "homepage": "https://jeiel85.github.io/briodo-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-03-18T04:44:03Z",
-   "pushedAt": "2026-11-27T09:07:10Z",
-   "archived": false,
-   "sizeKb": 38498,
-   "license": null,
-   "primaryLanguage": "Dart",
-   "languages": [
-    {
-     "name": "Dart",
-     "color": "#00B4AB",
-     "bytes": 351523
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 35788
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 25502
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 19836
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 5579
-    },
-    {
-     "name": "Swift",
-     "color": "#F05138",
-     "bytes": 2928
-    },
-    {
-     "name": "C",
-     "color": "#555555",
-     "bytes": 1488
-    }
-   ],
-   "topics": [
-    "ai",
-    "android",
-    "android-app",
-    "dart",
-    "firebase",
-    "firestore",
-    "flutter",
-    "gemini",
-    "gemini-api",
-    "google-calendar",
-    "korean",
-    "material-you",
-    "offline-first",
-    "productivity",
-    "productivity-app",
-    "riverpod",
-    "task-manager",
-    "todo",
-    "todoapp",
-    "todolist"
-   ],
-   "releases": 22,
-   "latestRelease": {
-    "tag": "v1.5.3",
-    "date": "2026-06-19T02:25:47Z",
-    "url": "https://github.com/jeiel85/briodo-android/releases/tag/v1.5.3"
-   },
-   "commits": 32,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/01_today.png",
-     "alt": "홈 뷰"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/02_smart_input.png",
-     "alt": "AI 입력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/05_growth.png",
-     "alt": "성장"
-    }
-   ],
-   "excerpt": "AI와 Google 캘린더가 손잡은, 가장 빠른 할 일 앱"
   },
   {
    "name": "veritas-bible-android",
@@ -6679,8 +6694,8 @@
    "description": "🎲 HTML 파일 하나로 실행되는 주사위 굴림·슬롯 배치 로그라이크 RPG — 변덕스러운 행운의 여신 포르투나의 던전 쇼에서 살아남아라 (Canvas 3D 주사위 · Web Audio · 외부 에셋 0)",
    "url": "https://github.com/jeiel85/fortuna-dice-show",
    "homepage": "https://jeiel85.github.io/fortuna-dice-show/",
-   "stars": 0,
-   "forks": 0,
+   "stars": 1,
+   "forks": 1,
    "createdAt": "2026-09-23T12:38:03Z",
    "pushedAt": "2026-10-20T05:24:50Z",
    "archived": false,
@@ -10518,7 +10533,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 13545,
+  "total": 13763,
   "days": [
    {
     "date": "2025-11-30",
@@ -11774,7 +11789,7 @@
    },
    {
     "date": "2026-10-09",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-10-10",
@@ -11790,19 +11805,19 @@
    },
    {
     "date": "2026-10-13",
-    "count": 206
+    "count": 205
    },
    {
     "date": "2026-10-14",
-    "count": 151
+    "count": 150
    },
    {
     "date": "2026-10-15",
-    "count": 60
+    "count": 58
    },
    {
     "date": "2026-10-16",
-    "count": 164
+    "count": 161
    },
    {
     "date": "2026-10-17",
@@ -11814,7 +11829,7 @@
    },
    {
     "date": "2026-10-19",
-    "count": 64
+    "count": 62
    },
    {
     "date": "2026-10-20",
@@ -11982,7 +11997,11 @@
    },
    {
     "date": "2026-11-30",
-    "count": 67
+    "count": 172
+   },
+   {
+    "date": "2026-12-01",
+    "count": 121
    }
   ]
  }
