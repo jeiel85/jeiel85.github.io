@@ -1,6 +1,470 @@
 {
- "fetchedAt": "2026-12-01T09:37:18.349Z",
+ "fetchedAt": "2026-12-02T15:35:35.646Z",
  "repos": [
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-02T15:35:19Z",
+   "archived": false,
+   "sizeKb": 18150,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 457412
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 94581
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32037
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 145,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
+  {
+   "name": "paper-type",
+   "description": "⌨️ 한 글자씩 종이에 찍히는 감각을 되살린 로컬 우선 디지털 타자기 — 한글 IME 조합을 1급으로 다루는 웹 타이핑 프로토타입 (React · TypeScript · 라이브 데모)",
+   "url": "https://github.com/jeiel85/paper-type",
+   "homepage": "https://jeiel85.github.io/paper-type/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-10-07T03:58:50Z",
+   "pushedAt": "2026-12-02T15:34:51Z",
+   "archived": false,
+   "sizeKb": 3176,
+   "license": "MIT",
+   "primaryLanguage": "TypeScript",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 102723
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 12290
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 3844
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 3748
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 825
+    }
+   ],
+   "topics": [
+    "distraction-free",
+    "hangul",
+    "ime",
+    "indexeddb",
+    "korean",
+    "local-first",
+    "privacy-first",
+    "react",
+    "typescript",
+    "typewriter",
+    "vite",
+    "web-audio",
+    "writing-app",
+    "typing",
+    "web-app"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v0.1.0",
+    "date": "2026-10-07T05:17:54Z",
+    "url": "https://github.com/jeiel85/paper-type/releases/tag/v0.1.0"
+   },
+   "commits": 7,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/paper-type/main/docs/screenshots/writer-desktop.png",
+     "alt": "데스크톱: 타자기 롤러와 타이프바 부채꼴 위로 종이가 올라오는 타이핑 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/paper-type/main/docs/screenshots/writer-mobile.png",
+     "alt": "모바일: 좁은 화면에 맞춘 타자기 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/paper-type/main/docs/screenshots/writer-strike.png",
+     "alt": "타건 순간: 타이프바가 튀어 올라 리본 너머로 글자를 찍는 장면"
+    }
+   ],
+   "excerpt": "한 글자씩 종이에 찍히는 감각을 되살린, 로컬 우선 디지털 타자기"
+  },
+  {
+   "name": "laundry-time",
+   "description": "🍅 세탁기 돌아가는 걸 보며 집중하고 쉬어가는 3D 뽀모도로 타이머. Three.js로 직접 만든 작은 세탁소 · 코드로 만든 모델과 소리 · No external assets",
+   "url": "https://github.com/jeiel85/laundry-time",
+   "homepage": "https://jeiel85.github.io/laundry-time/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-10-19T02:23:24Z",
+   "pushedAt": "2026-12-02T15:30:42Z",
+   "archived": false,
+   "sizeKb": 966,
+   "license": null,
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 138154
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 12459
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1082
+    }
+   ],
+   "topics": [
+    "creative-coding",
+    "github-pages",
+    "javascript",
+    "pomodoro",
+    "pomodoro-timer",
+    "productivity",
+    "relaxation",
+    "threejs",
+    "vite",
+    "web-audio",
+    "webgl"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 12,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/laundry-time/main/docs/screenshots/desktop.png",
+     "alt": "크림색 세탁기와 토마토 친구들, 25분 타이머가 보이는 PC 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/laundry-time/main/docs/screenshots/mobile.png",
+     "alt": "세탁기와 타이머를 세로로 배치한 모바일 화면"
+    }
+   ],
+   "excerpt": "토마토 친구들이 빙글빙글 도는 작은 세탁소. 집중이 필요할 때도, 그냥 멍 때리고 싶을 때도."
+  },
+  {
+   "name": "caduceus-android",
+   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
+   "url": "https://github.com/jeiel85/caduceus-android",
+   "homepage": "https://jeiel85.github.io/caduceus-android/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-27T16:45:30Z",
+   "pushedAt": "2026-12-02T15:30:35Z",
+   "archived": false,
+   "sizeKb": 13697,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 892263
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 103037
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1660
+    }
+   ],
+   "topics": [
+    "agent-console",
+    "ai-agent",
+    "android",
+    "android-app",
+    "hermes-agent",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "material3",
+    "mobile-client",
+    "nous-research",
+    "self-hosted",
+    "ssh-tunnel",
+    "tailscale"
+   ],
+   "releases": 31,
+   "latestRelease": {
+    "tag": "v0.16.1",
+    "date": "2026-12-02T15:27:09Z",
+    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.16.1"
+   },
+   "commits": 74,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
+     "alt": "Home"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
+     "alt": "Chat"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
+     "alt": "Approval"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
+     "alt": "Automations"
+    }
+   ],
+   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
+  },
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 163,
+   "forks": 17,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2026-12-02T09:50:07Z",
+   "archived": false,
+   "sizeKb": 113710,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3199797
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 91524
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 161,
+   "latestRelease": {
+    "tag": "v2.75.0",
+    "date": "2026-11-26T02:10:35Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.75.0"
+   },
+   "commits": 1282,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "cloudflare-workers-tray",
+   "description": "Windows tray app showing Cloudflare Workers status (Tauri v2)",
+   "url": "https://github.com/jeiel85/cloudflare-workers-tray",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-02T00:12:12Z",
+   "pushedAt": "2026-12-02T00:14:40Z",
+   "archived": false,
+   "sizeKb": 356,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
+   "languages": [
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 72729
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 21219
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 11814
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 6626
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 1874
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "Windows 트레이에 상주하면서 내 Cloudflare 계정의 Workers 상태를 보여 주는 가벼운 데스크톱 앱입니다. 웹 대시보드에서 보던 주요 정보를 한 창에 정리해 보여 줍니다."
+  },
+  {
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-12-01T22:21:17Z",
+   "archived": false,
+   "sizeKb": 7262,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2247979
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 422783
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 47762
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 286,
+   "latestRelease": {
+    "tag": "v1.76.1",
+    "date": "2026-12-01T22:20:06Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.76.1"
+   },
+   "commits": 673,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-01T11:53:35Z",
+   "archived": false,
+   "sizeKb": 73,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
   {
    "name": "homebase",
    "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
@@ -64,151 +528,6 @@
    "workflows": 5,
    "images": [],
    "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
-  },
-  {
-   "name": "caduceus-android",
-   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
-   "url": "https://github.com/jeiel85/caduceus-android",
-   "homepage": "https://jeiel85.github.io/caduceus-android/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-27T16:45:30Z",
-   "pushedAt": "2026-12-01T07:34:51Z",
-   "archived": false,
-   "sizeKb": 13287,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 823666
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 98283
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1660
-    }
-   ],
-   "topics": [
-    "agent-console",
-    "ai-agent",
-    "android",
-    "android-app",
-    "hermes-agent",
-    "jetpack-compose",
-    "kotlin",
-    "llm",
-    "material3",
-    "mobile-client",
-    "nous-research",
-    "self-hosted",
-    "ssh-tunnel",
-    "tailscale"
-   ],
-   "releases": 28,
-   "latestRelease": {
-    "tag": "v0.14.1",
-    "date": "2026-12-01T07:30:25Z",
-    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.14.1"
-   },
-   "commits": 67,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
-     "alt": "Home"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
-     "alt": "Chat"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
-     "alt": "Approval"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
-     "alt": "Automations"
-    }
-   ],
-   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
-  },
-  {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 163,
-   "forks": 17,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-01T07:10:26Z",
-   "archived": false,
-   "sizeKb": 113148,
-   "license": "Apache-2.0",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 3176851
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 91524
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
-    }
-   ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 161,
-   "latestRelease": {
-    "tag": "v2.75.0",
-    "date": "2026-11-26T02:10:35Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.75.0"
-   },
-   "commits": 1262,
-   "workflows": 5,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
-    }
-   ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
    "name": "briodo-android",
@@ -422,137 +741,6 @@
     }
    ],
    "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
-  },
-  {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-11-30T04:26:33Z",
-   "archived": false,
-   "sizeKb": 73,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-11-30T02:16:11Z",
-   "archived": false,
-   "sizeKb": 17978,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 457166
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 94581
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32037
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 142,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-11-30T00:52:04Z",
-   "archived": false,
-   "sizeKb": 7168,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2242383
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 422783
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 47762
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 285,
-   "latestRelease": {
-    "tag": "v1.76.0",
-    "date": "2026-11-30T00:55:33Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.76.0"
-   },
-   "commits": 670,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
   },
   {
    "name": "badasugi",
@@ -2687,65 +2875,6 @@
     }
    ],
    "excerpt": "빙하가 깎아 낸 고산 계곡을 사륜구동으로 오르는, 브라우저 오프로드 원정 게임"
-  },
-  {
-   "name": "laundry-time",
-   "description": "🍅 세탁기 돌아가는 걸 보며 집중하고 쉬어가는 3D 뽀모도로 타이머. Three.js로 직접 만든 작은 세탁소 · 코드로 만든 모델과 소리 · No external assets",
-   "url": "https://github.com/jeiel85/laundry-time",
-   "homepage": "https://jeiel85.github.io/laundry-time/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-10-19T02:23:24Z",
-   "pushedAt": "2026-11-06T06:54:32Z",
-   "archived": false,
-   "sizeKb": 966,
-   "license": null,
-   "primaryLanguage": "JavaScript",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 138154
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 12459
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1082
-    }
-   ],
-   "topics": [
-    "creative-coding",
-    "github-pages",
-    "javascript",
-    "pomodoro",
-    "pomodoro-timer",
-    "productivity",
-    "relaxation",
-    "threejs",
-    "vite",
-    "web-audio",
-    "webgl"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 12,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/laundry-time/main/docs/screenshots/desktop.png",
-     "alt": "크림색 세탁기와 토마토 친구들, 25분 타이머가 보이는 PC 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/laundry-time/main/docs/screenshots/mobile.png",
-     "alt": "세탁기와 타이머를 세로로 배치한 모바일 화면"
-    }
-   ],
-   "excerpt": "토마토 친구들이 빙글빙글 도는 작은 세탁소. 집중이 필요할 때도, 그냥 멍 때리고 싶을 때도."
   },
   {
    "name": "hush-pond",
@@ -7143,87 +7272,6 @@
    "excerpt": "\"14세기 흑사병의 광풍이 지나간 자리, 폐허가 된 강변 영지 '애시본(Ashborne)'에 부임한 영주가 되어 백성들을 이끌고 번영하는 중세 성채를 건설하라.\""
   },
   {
-   "name": "paper-type",
-   "description": "⌨️ 한 글자씩 종이에 찍히는 감각을 되살린 로컬 우선 디지털 타자기 — 한글 IME 조합을 1급으로 다루는 웹 타이핑 프로토타입 (React · TypeScript · 라이브 데모)",
-   "url": "https://github.com/jeiel85/paper-type",
-   "homepage": "https://jeiel85.github.io/paper-type/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-10-07T03:58:50Z",
-   "pushedAt": "2026-10-20T05:19:08Z",
-   "archived": false,
-   "sizeKb": 3176,
-   "license": "MIT",
-   "primaryLanguage": "TypeScript",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 102723
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 12290
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 3844
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 3748
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 825
-    }
-   ],
-   "topics": [
-    "distraction-free",
-    "hangul",
-    "ime",
-    "indexeddb",
-    "korean",
-    "local-first",
-    "privacy-first",
-    "react",
-    "typescript",
-    "typewriter",
-    "vite",
-    "web-audio",
-    "writing-app",
-    "typing",
-    "web-app"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v0.1.0",
-    "date": "2026-10-07T05:17:54Z",
-    "url": "https://github.com/jeiel85/paper-type/releases/tag/v0.1.0"
-   },
-   "commits": 7,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/paper-type/main/docs/screenshots/writer-desktop.png",
-     "alt": "데스크톱: 타자기 롤러와 타이프바 부채꼴 위로 종이가 올라오는 타이핑 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/paper-type/main/docs/screenshots/writer-mobile.png",
-     "alt": "모바일: 좁은 화면에 맞춘 타자기 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/paper-type/main/docs/screenshots/writer-strike.png",
-     "alt": "타건 순간: 타이프바가 튀어 올라 리본 너머로 글자를 찍는 장면"
-    }
-   ],
-   "excerpt": "한 글자씩 종이에 찍히는 감각을 되살린, 로컬 우선 디지털 타자기"
-  },
-  {
    "name": "mournlight-covenant-android",
    "description": "죽은 왕국의 기억이 다음 밤을 바꾸는 모바일 우선 2D 액션 로그라이트 게임 기획/프로토타입.",
    "url": "https://github.com/jeiel85/mournlight-covenant-android",
@@ -10533,7 +10581,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 13763,
+  "total": 13835,
   "days": [
    {
     "date": "2025-11-30",
@@ -11829,15 +11877,15 @@
    },
    {
     "date": "2026-10-19",
-    "count": 62
+    "count": 58
    },
    {
     "date": "2026-10-20",
-    "count": 270
+    "count": 269
    },
    {
     "date": "2026-10-21",
-    "count": 83
+    "count": 82
    },
    {
     "date": "2026-10-22",
@@ -12001,7 +12049,11 @@
    },
    {
     "date": "2026-12-01",
-    "count": 121
+    "count": 141
+   },
+   {
+    "date": "2026-12-02",
+    "count": 58
    }
   ]
  }
