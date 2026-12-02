@@ -1,50 +1,260 @@
 {
- "fetchedAt": "2026-12-02T15:35:35.646Z",
+ "fetchedAt": "2026-12-02T16:27:29.470Z",
  "repos": [
   {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
+   "name": "threads-short-novels",
+   "description": "네 번의 페이지로 읽는 짧은 소설 모음",
+   "url": "https://github.com/jeiel85/threads-short-novels",
+   "homepage": "https://jeiel85.github.io/threads-short-novels/",
+   "stars": 1,
    "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-02T15:35:19Z",
+   "createdAt": "2026-10-19T01:43:12Z",
+   "pushedAt": "2026-12-02T16:27:02Z",
    "archived": false,
-   "sizeKb": 18150,
-   "license": null,
+   "sizeKb": 15323,
+   "license": "NOASSERTION",
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 457412
+     "bytes": 29060
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 4382
     },
     {
      "name": "JavaScript",
      "color": "#f1e05a",
-     "bytes": 94581
+     "bytes": 2372
+    }
+   ],
+   "topics": [
+    "card-news",
+    "creative-commons",
+    "short-stories",
+    "threads",
+    "web-fiction",
+    "korean-novel",
+    "microfiction"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 14,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "👉 웹에서 읽기: https://jeiel85.github.io/threads-short-novels/"
+  },
+  {
+   "name": "building-qr",
+   "description": "링크를 스캔 가능한 3D 빌딩숲 QR 아트로 만드는 생성기 · Turn any link into a scannable QR code that stands up as an isometric city skyline.",
+   "url": "https://github.com/jeiel85/building-qr",
+   "homepage": "https://jeiel85.github.io/building-qr/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-06-18T05:38:28Z",
+   "pushedAt": "2026-12-02T16:25:36Z",
+   "archived": false,
+   "sizeKb": 2282,
+   "license": "MIT",
+   "primaryLanguage": "TypeScript",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 126929
     },
     {
      "name": "CSS",
      "color": "#663399",
-     "bytes": 32037
+     "bytes": 13685
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 10677
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 1294
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 942
     }
    ],
    "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
+    "capacitor",
+    "city-skyline",
+    "generative-art",
+    "isometric",
+    "qr-art",
+    "qr-generator",
+    "react",
+    "threejs",
+    "typescript",
+    "vite",
+    "webgl"
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 145,
+   "commits": 35,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/building-qr/main/docs/assets/hero-og.png",
+     "alt": "Building QR — 링크를 스캔 가능한 3D 빌딩숲 QR 아트로"
+    }
+   ],
+   "excerpt": "링크를 스캔 가능한 3D 빌딩숲(도시 스카이라인) QR 아트로 만들어주는 생성기"
+  },
+  {
+   "name": "subkeep-toss",
+   "description": "",
+   "url": "https://github.com/jeiel85/subkeep-toss",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-06T08:10:09Z",
+   "pushedAt": "2026-12-02T16:24:52Z",
+   "archived": false,
+   "sizeKb": 40,
+   "license": null,
+   "primaryLanguage": "TypeScript",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 14789
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 3481
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 306
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 1,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "SubKeep Toss는 앱인토스(Apps in Toss)용 미니앱 MVP입니다."
+  },
+  {
+   "name": "dopaminelab",
+   "description": "🧠 도파민 충전 & 럭키비키 뇌 연구소 (DopamineLab 2026) - 억까를 행운으로 바꾸는 SNS 트렌드 플레이그라운드",
+   "url": "https://github.com/jeiel85/dopaminelab",
+   "homepage": "https://jeiel85.github.io/dopaminelab/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-08-28T06:28:09Z",
+   "pushedAt": "2026-12-02T16:23:15Z",
+   "archived": false,
+   "sizeKb": 109,
+   "license": null,
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 107469
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1783
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 711
+    }
+   ],
+   "topics": [
+    "dopamine",
+    "meme",
+    "react",
+    "tailwindcss",
+    "vite",
+    "web-audio",
+    "korean-meme",
+    "lucky-vicky"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 6,
    "workflows": 1,
    "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+   "excerpt": "어떤 억까(불행)도 황금빛 행운으로! 2026 SNS 바이럴 트렌드 인터랙티브 플레이그라운드"
+  },
+  {
+   "name": "l-if-e",
+   "description": "갈림 · L:IF:E — 가상의 창작자로 살아가는 한국어 생활 시뮬레이션. 수치·조건부 사건·누적 선택 기록 | MIT code · CC BY 4.0 content",
+   "url": "https://github.com/jeiel85/l-if-e",
+   "homepage": "https://galim-first-life.spicystar16.chatgpt.site",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-10-15T07:36:33Z",
+   "pushedAt": "2026-12-02T16:23:10Z",
+   "archived": false,
+   "sizeKb": 4110,
+   "license": "MIT",
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 12489
+    }
+   ],
+   "topics": [
+    "branching-narrative",
+    "choose-your-own-adventure",
+    "creative-commons",
+    "interactive-fiction",
+    "korean",
+    "mit-license",
+    "narrative-game",
+    "svg",
+    "vanilla-javascript",
+    "web-game",
+    "event-driven",
+    "life-simulation",
+    "resource-management"
+   ],
+   "releases": 3,
+   "latestRelease": {
+    "tag": "v0.3.0",
+    "date": "2026-10-15T08:29:56Z",
+    "url": "https://github.com/jeiel85/l-if-e/releases/tag/v0.3.0"
+   },
+   "commits": 6,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/l-if-e/main/docs/screenshots/life-dashboard.png",
+     "alt": "네 가지 생활 수치와 계속 유지되는 생활 공간"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/l-if-e/main/docs/screenshots/life-event.png",
+     "alt": "생활 공간 위에서 열리는 사건 팝업"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/l-if-e/main/docs/screenshots/life-history.png",
+     "alt": "시간 순서로 남는 행동과 선택 히스토리"
+    }
+   ],
+   "excerpt": "일하고, 배우고, 만들고, 만납니다. 변화하는 생활과 뜻밖의 사건 속에서, 당신만의 삶을 이어갑니다."
   },
   {
    "name": "paper-type",
@@ -54,9 +264,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-07T03:58:50Z",
-   "pushedAt": "2026-12-02T15:34:51Z",
+   "pushedAt": "2026-12-02T16:22:34Z",
    "archived": false,
-   "sizeKb": 3176,
+   "sizeKb": 3233,
    "license": "MIT",
    "primaryLanguage": "TypeScript",
    "languages": [
@@ -109,7 +319,7 @@
     "date": "2026-10-07T05:17:54Z",
     "url": "https://github.com/jeiel85/paper-type/releases/tag/v0.1.0"
    },
-   "commits": 7,
+   "commits": 12,
    "workflows": 2,
    "images": [
     {
@@ -126,6 +336,671 @@
     }
    ],
    "excerpt": "한 글자씩 종이에 찍히는 감각을 되살린, 로컬 우선 디지털 타자기"
+  },
+  {
+   "name": "briodo-android",
+   "description": "AI와 Google 캘린더가 손잡은 가장 빠른 할 일 앱 · Smart AI-powered todo manager for Android · Do it with brio.",
+   "url": "https://github.com/jeiel85/briodo-android",
+   "homepage": "https://jeiel85.github.io/briodo-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-03-18T04:44:03Z",
+   "pushedAt": "2026-12-02T16:22:31Z",
+   "archived": false,
+   "sizeKb": 38865,
+   "license": null,
+   "primaryLanguage": "Dart",
+   "languages": [
+    {
+     "name": "Dart",
+     "color": "#00B4AB",
+     "bytes": 485397
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 35788
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 25502
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 19836
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 5579
+    },
+    {
+     "name": "Swift",
+     "color": "#F05138",
+     "bytes": 2928
+    },
+    {
+     "name": "C",
+     "color": "#555555",
+     "bytes": 1488
+    }
+   ],
+   "topics": [
+    "ai",
+    "android",
+    "android-app",
+    "dart",
+    "firebase",
+    "firestore",
+    "flutter",
+    "gemini",
+    "gemini-api",
+    "google-calendar",
+    "korean",
+    "material-you",
+    "offline-first",
+    "productivity",
+    "productivity-app",
+    "riverpod",
+    "task-manager",
+    "todo",
+    "todoapp",
+    "todolist"
+   ],
+   "releases": 23,
+   "latestRelease": {
+    "tag": "v2.0.0",
+    "date": "2026-12-01T03:02:27Z",
+    "url": "https://github.com/jeiel85/briodo-android/releases/tag/v2.0.0"
+   },
+   "commits": 33,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/01_today.png",
+     "alt": "홈 뷰"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/02_smart_input.png",
+     "alt": "AI 입력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/05_growth.png",
+     "alt": "성장"
+    }
+   ],
+   "excerpt": "AI와 Google 캘린더가 손잡은, 가장 빠른 할 일 앱"
+  },
+  {
+   "name": "caduceus-android",
+   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
+   "url": "https://github.com/jeiel85/caduceus-android",
+   "homepage": "https://jeiel85.github.io/caduceus-android/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-27T16:45:30Z",
+   "pushedAt": "2026-12-02T16:21:17Z",
+   "archived": false,
+   "sizeKb": 13752,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 896513
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 103037
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1660
+    }
+   ],
+   "topics": [
+    "agent-console",
+    "ai-agent",
+    "android",
+    "android-app",
+    "hermes-agent",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "material3",
+    "mobile-client",
+    "nous-research",
+    "self-hosted",
+    "ssh-tunnel",
+    "tailscale"
+   ],
+   "releases": 31,
+   "latestRelease": {
+    "tag": "v0.16.1",
+    "date": "2026-12-02T15:27:09Z",
+    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.16.1"
+   },
+   "commits": 74,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
+     "alt": "Home"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
+     "alt": "Chat"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
+     "alt": "Approval"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
+     "alt": "Automations"
+    }
+   ],
+   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
+  },
+  {
+   "name": "m365-license-check",
+   "description": "Microsoft 365 구독 중인데 Word에 '정기 가입이 취소되었습니다'가 뜰 때 — Office 라이선스를 진단하고 캐시를 초기화하는 Windows 단일 파일 도구 (irm | iex 한 줄 실행)",
+   "url": "https://github.com/jeiel85/m365-license-check",
+   "homepage": "https://jeiel85.github.io/m365-license-check/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-20T02:40:31Z",
+   "pushedAt": "2026-12-02T16:20:05Z",
+   "archived": false,
+   "sizeKb": 56,
+   "license": "MIT",
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 17999
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 13640
+    }
+   ],
+   "topics": [
+    "activation",
+    "batch-script",
+    "korean",
+    "license",
+    "microsoft-365",
+    "office",
+    "office365",
+    "powershell",
+    "troubleshooting",
+    "windows"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 2,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "Microsoft 365(개인·Family)를 구독 중인데 Word·Excel에 \"정기 가입이 취소되었습니다\" 가 뜰 때, 원인을 진단하고 라이선스 캐시를 초기화하는 Windows용 단일 파일 도구입니다."
+  },
+  {
+   "name": "salary-dday-toss",
+   "description": "",
+   "url": "https://github.com/jeiel85/salary-dday-toss",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-06T08:09:54Z",
+   "pushedAt": "2026-12-02T16:15:20Z",
+   "archived": false,
+   "sizeKb": 36,
+   "license": null,
+   "primaryLanguage": "TypeScript",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 13527
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 3165
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 336
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 1,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "월급일까지 남은 날짜를 기준으로 오늘 써도 되는 생활비를 계산해주는 Apps in Toss 미니앱 MVP입니다."
+  },
+  {
+   "name": "canvasleaf",
+   "description": "🍃 Local-First Spatial Markdown Whiteboard with Auto-Wire WikiLinks & Infinite 2D Canvas (Heptabase/Obsidian alternative)",
+   "url": "https://github.com/jeiel85/canvasleaf",
+   "homepage": "https://jeiel85.github.io/canvasleaf/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-09-16T05:18:18Z",
+   "pushedAt": "2026-12-02T16:13:50Z",
+   "archived": false,
+   "sizeKb": 620,
+   "license": "MIT",
+   "primaryLanguage": "TypeScript",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 84683
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 23583
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 4490
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1142
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 902
+    }
+   ],
+   "topics": [
+    "android",
+    "canvas",
+    "infinite-canvas",
+    "jetpack-compose",
+    "local-first",
+    "markdown",
+    "pkm",
+    "react",
+    "second-brain",
+    "typescript",
+    "vite",
+    "whiteboard",
+    "wikilink"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "\"로컬 마크다운 파일이 그대로 캔버스가 됩니다. GPU 가속 60fps 무한 화이트보드와 양방향 자동 연결\" Local Markdown files become an infinite visual canvas. 60fps GPU-accelerated whiteboard with bi-directional Auto-Wire connections."
+  },
+  {
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2026-12-02T16:12:16Z",
+   "archived": false,
+   "sizeKb": 3273,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2728132
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1343146
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 73765
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4363
+    }
+   ],
+   "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
+   ],
+   "releases": 100,
+   "latestRelease": {
+    "tag": "v0.65.1",
+    "date": "2026-12-01T08:58:40Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.65.1"
+   },
+   "commits": 150,
+   "workflows": 5,
+   "images": [],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
+  {
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-12-02T16:04:25Z",
+   "archived": false,
+   "sizeKb": 7262,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2247979
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 422783
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 47762
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 286,
+   "latestRelease": {
+    "tag": "v1.76.1",
+    "date": "2026-12-01T22:20:06Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.76.1"
+   },
+   "commits": 673,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
+  {
+   "name": "scripture-flux-web",
+   "description": "성경 66권의 교차 참조를 Canvas 2D 곡선 네트워크로 시각화하는 정적 웹앱",
+   "url": "https://github.com/jeiel85/scripture-flux-web",
+   "homepage": "https://jeiel85.github.io/scripture-flux-web/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-22T05:03:03Z",
+   "pushedAt": "2026-12-02T15:51:31Z",
+   "archived": false,
+   "sizeKb": 9088,
+   "license": "MIT",
+   "primaryLanguage": "TypeScript",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 98948
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 29382
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 2414
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 1005
+    }
+   ],
+   "topics": [
+    "bible",
+    "bible-study",
+    "canvas",
+    "data-visualization",
+    "github-pages",
+    "react",
+    "scripture",
+    "static-site",
+    "typescript",
+    "vite",
+    "bible-visualization"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 21,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/scripture-flux-web/main/public/scriptureflux_landing.png",
+     "alt": "ScriptureFlux Landing Image"
+    }
+   ],
+   "excerpt": "성경 66권 전체의 긴밀한 상호 연관성(31,106절)을 하나의 수려한 2D 곡선 네트워크로 시각화하는 정적 웹앱(SPA)입니다."
+  },
+  {
+   "name": "morse-path",
+   "description": "Interactive Morse code learning app with English and Hangul support, visual tree exploration, audio practice, and a keyer.",
+   "url": "https://github.com/jeiel85/morse-path",
+   "homepage": "https://jeiel85.github.io/morse-path/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-08-10T14:54:13Z",
+   "pushedAt": "2026-12-02T15:44:49Z",
+   "archived": false,
+   "sizeKb": 165,
+   "license": null,
+   "primaryLanguage": "TypeScript",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 55443
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 12926
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 4443
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 559
+    }
+   ],
+   "topics": [
+    "education",
+    "github-pages",
+    "hangul",
+    "korean",
+    "learning",
+    "morse",
+    "morse-code",
+    "pwa",
+    "react",
+    "typescript",
+    "vite",
+    "web-audio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 2,
+   "images": [],
+   "excerpt": "MorsePath는 시각적인 모스 트리와 소리 기반 연습을 함께 제공하는 웹 앱입니다. 영문 국제 모스 부호와 한글 자모 모스 부호를 지원하며, 브라우저에서 바로 탐색·해독·인코딩·연습·키잉을 할 수 있습니다."
+  },
+  {
+   "name": "laptop-spec-compare",
+   "description": "브라우저에서 6초 만에 내 노트북·휴대폰 성능을 재고, 다른 사람들과 순위를 비교하는 웹 페이지 (설치·로그인 없음)",
+   "url": "https://github.com/jeiel85/laptop-spec-compare",
+   "homepage": "https://jeiel85.github.io/laptop-spec-compare/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-10-23T05:35:34Z",
+   "pushedAt": "2026-12-02T15:43:00Z",
+   "archived": false,
+   "sizeKb": 130,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 175809
+    },
+    {
+     "name": "PLpgSQL",
+     "color": "#336790",
+     "bytes": 4013
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 2204
+    }
+   ],
+   "topics": [
+    "benchmark",
+    "cpu-benchmark",
+    "github-pages",
+    "hardware",
+    "korean",
+    "laptop",
+    "leaderboard",
+    "smartphone",
+    "supabase",
+    "vanilla-js",
+    "web-workers",
+    "webgl",
+    "webgpu"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 11,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/laptop-spec-compare/main/og-image.png",
+     "alt": "내 기기, 남들 사이에서 몇 위일까?"
+    }
+   ],
+   "excerpt": "브라우저에서 6초 만에 노트북·휴대폰·태블릿의 CPU 성능을 재고,다른 사람들이 올린 기록 사이에서 몇 위인지 보여주는 웹 페이지예요."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-02T15:36:42Z",
+   "archived": false,
+   "sizeKb": 18150,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 457412
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 94581
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32037
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 146,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "laundry-time",
@@ -185,80 +1060,6 @@
     }
    ],
    "excerpt": "토마토 친구들이 빙글빙글 도는 작은 세탁소. 집중이 필요할 때도, 그냥 멍 때리고 싶을 때도."
-  },
-  {
-   "name": "caduceus-android",
-   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
-   "url": "https://github.com/jeiel85/caduceus-android",
-   "homepage": "https://jeiel85.github.io/caduceus-android/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-27T16:45:30Z",
-   "pushedAt": "2026-12-02T15:30:35Z",
-   "archived": false,
-   "sizeKb": 13697,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 892263
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 103037
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1660
-    }
-   ],
-   "topics": [
-    "agent-console",
-    "ai-agent",
-    "android",
-    "android-app",
-    "hermes-agent",
-    "jetpack-compose",
-    "kotlin",
-    "llm",
-    "material3",
-    "mobile-client",
-    "nous-research",
-    "self-hosted",
-    "ssh-tunnel",
-    "tailscale"
-   ],
-   "releases": 31,
-   "latestRelease": {
-    "tag": "v0.16.1",
-    "date": "2026-12-02T15:27:09Z",
-    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.16.1"
-   },
-   "commits": 74,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
-     "alt": "Home"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
-     "alt": "Chat"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
-     "alt": "Approval"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
-     "alt": "Automations"
-    }
-   ],
-   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
   },
   {
    "name": "markleaf-android",
@@ -380,70 +1181,6 @@
    "excerpt": "Windows 트레이에 상주하면서 내 Cloudflare 계정의 Workers 상태를 보여 주는 가벼운 데스크톱 앱입니다. 웹 대시보드에서 보던 주요 정보를 한 창에 정리해 보여 줍니다."
   },
   {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-12-01T22:21:17Z",
-   "archived": false,
-   "sizeKb": 7262,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2247979
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 422783
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 47762
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 286,
-   "latestRelease": {
-    "tag": "v1.76.1",
-    "date": "2026-12-01T22:20:06Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.76.1"
-   },
-   "commits": 673,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
    "name": "jeiel85",
    "description": "프로필 꾸미기",
    "url": "https://github.com/jeiel85/jeiel85",
@@ -464,171 +1201,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-01T08:50:34Z",
-   "archived": false,
-   "sizeKb": 3273,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2728132
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1343146
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 73765
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4363
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 100,
-   "latestRelease": {
-    "tag": "v0.65.1",
-    "date": "2026-12-01T08:58:40Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.65.1"
-   },
-   "commits": 150,
-   "workflows": 5,
-   "images": [],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
-  },
-  {
-   "name": "briodo-android",
-   "description": "AI와 Google 캘린더가 손잡은 가장 빠른 할 일 앱 · Smart AI-powered todo manager for Android · Do it with brio.",
-   "url": "https://github.com/jeiel85/briodo-android",
-   "homepage": "https://jeiel85.github.io/briodo-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-03-18T04:44:03Z",
-   "pushedAt": "2026-12-01T03:02:27Z",
-   "archived": false,
-   "sizeKb": 38865,
-   "license": null,
-   "primaryLanguage": "Dart",
-   "languages": [
-    {
-     "name": "Dart",
-     "color": "#00B4AB",
-     "bytes": 485397
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 35788
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 25502
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 19836
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 5579
-    },
-    {
-     "name": "Swift",
-     "color": "#F05138",
-     "bytes": 2928
-    },
-    {
-     "name": "C",
-     "color": "#555555",
-     "bytes": 1488
-    }
-   ],
-   "topics": [
-    "ai",
-    "android",
-    "android-app",
-    "dart",
-    "firebase",
-    "firestore",
-    "flutter",
-    "gemini",
-    "gemini-api",
-    "google-calendar",
-    "korean",
-    "material-you",
-    "offline-first",
-    "productivity",
-    "productivity-app",
-    "riverpod",
-    "task-manager",
-    "todo",
-    "todoapp",
-    "todolist"
-   ],
-   "releases": 23,
-   "latestRelease": {
-    "tag": "v2.0.0",
-    "date": "2026-12-01T03:02:27Z",
-    "url": "https://github.com/jeiel85/briodo-android/releases/tag/v2.0.0"
-   },
-   "commits": 33,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/01_today.png",
-     "alt": "홈 뷰"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/02_smart_input.png",
-     "alt": "AI 입력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/briodo-android/main/docs/screenshots/05_growth.png",
-     "alt": "성장"
-    }
-   ],
-   "excerpt": "AI와 Google 캘린더가 손잡은, 가장 빠른 할 일 앱"
   },
   {
    "name": "doran",
@@ -1802,50 +2374,6 @@
    "excerpt": "16-bit 픽셀 원정 방치형 RPG — 3종 전술 진형 · 실시간 대장간 단조 · 원정대 동료 합류 · 왕국 귀환 설치 없이 브라우저에서 바로 출정하고, 향후 모바일 네이티브 앱까지 확장하는 웹 퍼스트 프로젝트"
   },
   {
-   "name": "m365-license-check",
-   "description": "Microsoft 365 구독 중인데 Word에 '정기 가입이 취소되었습니다'가 뜰 때 — Office 라이선스를 진단하고 캐시를 초기화하는 Windows 단일 파일 도구 (irm | iex 한 줄 실행)",
-   "url": "https://github.com/jeiel85/m365-license-check",
-   "homepage": "https://jeiel85.github.io/m365-license-check/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-20T02:40:31Z",
-   "pushedAt": "2026-11-20T02:50:29Z",
-   "archived": false,
-   "sizeKb": 56,
-   "license": "MIT",
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 17999
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 13640
-    }
-   ],
-   "topics": [
-    "activation",
-    "batch-script",
-    "korean",
-    "license",
-    "microsoft-365",
-    "office",
-    "office365",
-    "powershell",
-    "troubleshooting",
-    "windows"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 2,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "Microsoft 365(개인·Family)를 구독 중인데 Word·Excel에 \"정기 가입이 취소되었습니다\" 가 뜰 때, 원인을 진단하고 라이선스 캐시를 초기화하는 Windows용 단일 파일 도구입니다."
-  },
-  {
    "name": "minebombers-reloaded",
    "description": "Port of the 1995 MS-DOS game Mine Bombers 3.11 to modern systems: a Rust/SDL2 native engine and a browser edition. Code: MIT OR Apache-2.0. Bring your own copy of the game files.",
    "url": "https://github.com/jeiel85/minebombers-reloaded",
@@ -2603,63 +3131,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": "Describe a game. Claude Code asks a few questions, writes a one-page brief, and builds a playable browser game from it."
-  },
-  {
-   "name": "laptop-spec-compare",
-   "description": "브라우저에서 6초 만에 내 노트북·휴대폰 성능을 재고, 다른 사람들과 순위를 비교하는 웹 페이지 (설치·로그인 없음)",
-   "url": "https://github.com/jeiel85/laptop-spec-compare",
-   "homepage": "https://jeiel85.github.io/laptop-spec-compare/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-10-23T05:35:34Z",
-   "pushedAt": "2026-11-09T04:14:34Z",
-   "archived": false,
-   "sizeKb": 130,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 175809
-    },
-    {
-     "name": "PLpgSQL",
-     "color": "#336790",
-     "bytes": 4013
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 2204
-    }
-   ],
-   "topics": [
-    "benchmark",
-    "cpu-benchmark",
-    "github-pages",
-    "hardware",
-    "korean",
-    "laptop",
-    "leaderboard",
-    "smartphone",
-    "supabase",
-    "vanilla-js",
-    "web-workers",
-    "webgl",
-    "webgpu"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 8,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/laptop-spec-compare/main/og-image.png",
-     "alt": "내 기기, 남들 사이에서 몇 위일까?"
-    }
-   ],
-   "excerpt": "브라우저에서 6초 만에 노트북·휴대폰·태블릿의 CPU 성능을 재고,다른 사람들이 올린 기록 사이에서 몇 위인지 보여주는 웹 페이지예요."
   },
   {
    "name": "morning-briefing",
@@ -4432,52 +4903,6 @@
    "excerpt": "최고층 옥상에서 날린 종이비행기 한 장.3D 빌딩 숲을 누비며 지상까지 — 더 멀리, 더 멋지게."
   },
   {
-   "name": "threads-short-novels",
-   "description": "네 번의 페이지로 읽는 짧은 소설 모음",
-   "url": "https://github.com/jeiel85/threads-short-novels",
-   "homepage": "https://jeiel85.github.io/threads-short-novels/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-10-19T01:43:12Z",
-   "pushedAt": "2026-10-29T18:29:01Z",
-   "archived": false,
-   "sizeKb": 15323,
-   "license": "NOASSERTION",
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 29060
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 4382
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2372
-    }
-   ],
-   "topics": [
-    "card-news",
-    "creative-commons",
-    "short-stories",
-    "threads",
-    "web-fiction",
-    "korean-novel",
-    "microfiction"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 11,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "👉 웹에서 읽기: https://jeiel85.github.io/threads-short-novels/"
-  },
-  {
    "name": "royal-siege-engineer",
    "description": "🏰 왕립 공성 공학자: 30 성채의 반란 — 트레뷰셋 탄도학 & 성벽 붕괴 강체 물리 퍼즐 웹게임 (자체 물리 엔진 · HTML5 Canvas · Web Audio, 단일 HTML)",
    "url": "https://github.com/jeiel85/royal-siege-engineer",
@@ -5608,53 +6033,6 @@
    "excerpt": "인디 게임 개발자 Bernie Wick(@partnano)의 Threads 포스트 \"Slowly a game\" 속 레트로 2D 픽셀 아트 리듬 어드벤처 게임을 웹 기반으로 1:1 완벽 구현한 프로젝트입니다."
   },
   {
-   "name": "dopaminelab",
-   "description": "🧠 도파민 충전 & 럭키비키 뇌 연구소 (DopamineLab 2026) - 억까를 행운으로 바꾸는 SNS 트렌드 플레이그라운드",
-   "url": "https://github.com/jeiel85/dopaminelab",
-   "homepage": "https://jeiel85.github.io/dopaminelab/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-08-28T06:28:09Z",
-   "pushedAt": "2026-10-20T05:32:22Z",
-   "archived": false,
-   "sizeKb": 109,
-   "license": null,
-   "primaryLanguage": "JavaScript",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 107469
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1783
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 711
-    }
-   ],
-   "topics": [
-    "dopamine",
-    "meme",
-    "react",
-    "tailwindcss",
-    "vite",
-    "web-audio",
-    "korean-meme",
-    "lucky-vicky"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 4,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "어떤 억까(불행)도 황금빛 행운으로! 2026 SNS 바이럴 트렌드 인터랙티브 플레이그라운드"
-  },
-  {
    "name": "cyber-clash-fps",
    "description": "⚡ Serverless P2P Multiplayer 3D Hero FPS inspired by Overwatch with AI Bots, WebRTC & Three.js",
    "url": "https://github.com/jeiel85/cyber-clash-fps",
@@ -6572,66 +6950,6 @@
    "excerpt": "경기도 광명시를 실제 데이터로 옮겨 줄인 복셀 아트 3D 디오라마"
   },
   {
-   "name": "scripture-flux-web",
-   "description": "성경 66권의 교차 참조를 Canvas 2D 곡선 네트워크로 시각화하는 정적 웹앱",
-   "url": "https://github.com/jeiel85/scripture-flux-web",
-   "homepage": "https://jeiel85.github.io/scripture-flux-web/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-22T05:03:03Z",
-   "pushedAt": "2026-10-20T05:25:10Z",
-   "archived": false,
-   "sizeKb": 9088,
-   "license": "MIT",
-   "primaryLanguage": "TypeScript",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 98948
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 29382
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 2414
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 1005
-    }
-   ],
-   "topics": [
-    "bible",
-    "bible-study",
-    "canvas",
-    "data-visualization",
-    "github-pages",
-    "react",
-    "scripture",
-    "static-site",
-    "typescript",
-    "vite",
-    "bible-visualization"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 21,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/scripture-flux-web/main/public/scriptureflux_landing.png",
-     "alt": "ScriptureFlux Landing Image"
-    }
-   ],
-   "excerpt": "성경 66권 전체의 긴밀한 상호 연관성(31,106절)을 하나의 수려한 2D 곡선 네트워크로 시각화하는 정적 웹앱(SPA)입니다."
-  },
-  {
    "name": "submarine-depth",
    "description": "Abyssal Horizon: Project Hadal - Standalone HTML5/Canvas Deep Sea Submarine Survival Simulation RPG with Procedural Web Audio API",
    "url": "https://github.com/jeiel85/submarine-depth",
@@ -6940,62 +7258,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "수도권 전철 3D 실시간 주행 및 관제 디지털 트윈 Seoul Metropolitan Subway 3D Digital Twin & Live Simulator"
-  },
-  {
-   "name": "morse-path",
-   "description": "Interactive Morse code learning app with English and Hangul support, visual tree exploration, audio practice, and a keyer.",
-   "url": "https://github.com/jeiel85/morse-path",
-   "homepage": "https://jeiel85.github.io/morse-path/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-08-10T14:54:13Z",
-   "pushedAt": "2026-10-20T05:22:48Z",
-   "archived": false,
-   "sizeKb": 165,
-   "license": null,
-   "primaryLanguage": "TypeScript",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 55443
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 12926
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 4443
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 559
-    }
-   ],
-   "topics": [
-    "education",
-    "github-pages",
-    "hangul",
-    "korean",
-    "learning",
-    "morse",
-    "morse-code",
-    "pwa",
-    "react",
-    "typescript",
-    "vite",
-    "web-audio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 3,
-   "workflows": 2,
-   "images": [],
-   "excerpt": "MorsePath는 시각적인 모스 트리와 소리 기반 연습을 함께 제공하는 웹 앱입니다. 영문 국제 모스 부호와 한글 자모 모스 부호를 지원하며, 브라우저에서 바로 탐색·해독·인코딩·연습·키잉을 할 수 있습니다."
   },
   {
    "name": "tesla-roadster",
@@ -8069,68 +8331,6 @@
    "excerpt": "Google OAuth 인증, 실시간 업데이트, 이미지 업로드를 지원하는 Ruby on Rails 소셜 포스팅 애플리케이션입니다."
   },
   {
-   "name": "canvasleaf",
-   "description": "🍃 Local-First Spatial Markdown Whiteboard with Auto-Wire WikiLinks & Infinite 2D Canvas (Heptabase/Obsidian alternative)",
-   "url": "https://github.com/jeiel85/canvasleaf",
-   "homepage": "https://jeiel85.github.io/canvasleaf/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-09-16T05:18:18Z",
-   "pushedAt": "2026-10-20T05:12:37Z",
-   "archived": false,
-   "sizeKb": 620,
-   "license": "MIT",
-   "primaryLanguage": "TypeScript",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 84683
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 23583
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 4490
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1142
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 902
-    }
-   ],
-   "topics": [
-    "android",
-    "canvas",
-    "infinite-canvas",
-    "jetpack-compose",
-    "local-first",
-    "markdown",
-    "pkm",
-    "react",
-    "second-brain",
-    "typescript",
-    "vite",
-    "whiteboard",
-    "wikilink"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 3,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "\"로컬 마크다운 파일이 그대로 캔버스가 됩니다. GPU 가속 60fps 무한 화이트보드와 양방향 자동 연결\" Local Markdown files become an infinite visual canvas. 60fps GPU-accelerated whiteboard with bi-directional Auto-Wire connections."
-  },
-  {
    "name": "shadow-of-mordor-2d",
    "description": "⚔️ 2.5D HD-2D Action RPG featuring the Shadow of War Nemesis System, dynamic Orc hierarchy, fortress sieges, and real-time combat built with Three.js & TypeScript.",
    "url": "https://github.com/jeiel85/shadow-of-mordor-2d",
@@ -8407,65 +8607,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "조용한 물가에 낚싯대를 드리우고, 만난 생명을 기록하고 돌려보내며, 황량했던 물가를 살아 있는 작은 생태계로 되돌리는 힐링 낚시 디오라마 게임입니다."
-  },
-  {
-   "name": "l-if-e",
-   "description": "갈림 · L:IF:E — 가상의 창작자로 살아가는 한국어 생활 시뮬레이션. 수치·조건부 사건·누적 선택 기록 | MIT code · CC BY 4.0 content",
-   "url": "https://github.com/jeiel85/l-if-e",
-   "homepage": "https://galim-first-life.spicystar16.chatgpt.site",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-10-15T07:36:33Z",
-   "pushedAt": "2026-10-15T08:29:55Z",
-   "archived": false,
-   "sizeKb": 4110,
-   "license": "MIT",
-   "primaryLanguage": "JavaScript",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 12489
-    }
-   ],
-   "topics": [
-    "branching-narrative",
-    "choose-your-own-adventure",
-    "creative-commons",
-    "interactive-fiction",
-    "korean",
-    "mit-license",
-    "narrative-game",
-    "svg",
-    "vanilla-javascript",
-    "web-game",
-    "event-driven",
-    "life-simulation",
-    "resource-management"
-   ],
-   "releases": 3,
-   "latestRelease": {
-    "tag": "v0.3.0",
-    "date": "2026-10-15T08:29:56Z",
-    "url": "https://github.com/jeiel85/l-if-e/releases/tag/v0.3.0"
-   },
-   "commits": 4,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/l-if-e/main/docs/screenshots/life-dashboard.png",
-     "alt": "네 가지 생활 수치와 계속 유지되는 생활 공간"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/l-if-e/main/docs/screenshots/life-event.png",
-     "alt": "생활 공간 위에서 열리는 사건 팝업"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/l-if-e/main/docs/screenshots/life-history.png",
-     "alt": "시간 순서로 남는 행동과 선택 히스토리"
-    }
-   ],
-   "excerpt": "일하고, 배우고, 만들고, 만납니다. 변화하는 생활과 뜻밖의 사건 속에서, 당신만의 삶을 이어갑니다."
   },
   {
    "name": "my-farm-flutter",
@@ -9629,71 +9770,6 @@
    "excerpt": "Android 충전 거치대용 시계·달력 대시보드 앱입니다."
   },
   {
-   "name": "building-qr",
-   "description": "링크를 스캔 가능한 3D 빌딩숲 QR 아트로 만드는 생성기 · Turn any link into a scannable QR code that stands up as an isometric city skyline.",
-   "url": "https://github.com/jeiel85/building-qr",
-   "homepage": "https://jeiel85.github.io/building-qr/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-06-18T05:38:28Z",
-   "pushedAt": "2026-06-19T05:21:07Z",
-   "archived": false,
-   "sizeKb": 2282,
-   "license": "MIT",
-   "primaryLanguage": "TypeScript",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 126929
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 13685
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 10677
-    },
-    {
-     "name": "Java",
-     "color": "#b07219",
-     "bytes": 1294
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 942
-    }
-   ],
-   "topics": [
-    "capacitor",
-    "city-skyline",
-    "generative-art",
-    "isometric",
-    "qr-art",
-    "qr-generator",
-    "react",
-    "threejs",
-    "typescript",
-    "vite",
-    "webgl"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 30,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/building-qr/main/docs/assets/hero-og.png",
-     "alt": "Building QR — 링크를 스캔 가능한 3D 빌딩숲 QR 아트로"
-    }
-   ],
-   "excerpt": "링크를 스캔 가능한 3D 빌딩숲(도시 스카이라인) QR 아트로 만들어주는 생성기"
-  },
-  {
    "name": "stargaze-explorer-android",
    "description": "실시간 별자리 탐색, 자이로/카메라 연동 AR 탐험, 나만의 관측 도감 및 사진 일기장, 커뮤니티 공유 및 가볼 만한 관측 장소 가이드 앱 (별자리 탐험)",
    "url": "https://github.com/jeiel85/stargaze-explorer-android",
@@ -10401,44 +10477,6 @@
    "excerpt": ""
   },
   {
-   "name": "subkeep-toss",
-   "description": "",
-   "url": "https://github.com/jeiel85/subkeep-toss",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-06T08:10:09Z",
-   "pushedAt": "2026-05-06T08:21:44Z",
-   "archived": false,
-   "sizeKb": 40,
-   "license": null,
-   "primaryLanguage": "TypeScript",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 14789
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 3481
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 306
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 1,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "SubKeep Toss는 앱인토스(Apps in Toss)용 미니앱 MVP입니다."
-  },
-  {
    "name": "money-habit-check",
    "description": "",
    "url": "https://github.com/jeiel85/money-habit-check",
@@ -10459,44 +10497,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "오늘의 돈 습관 체크는 하루 30초 동안 돈과 관련된 작은 습관을 체크하고, 연속 달성일과 절약 추정 금액을 기록하는 Apps in Toss 미니앱입니다."
-  },
-  {
-   "name": "salary-dday-toss",
-   "description": "",
-   "url": "https://github.com/jeiel85/salary-dday-toss",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-06T08:09:54Z",
-   "pushedAt": "2026-05-06T08:18:54Z",
-   "archived": false,
-   "sizeKb": 36,
-   "license": null,
-   "primaryLanguage": "TypeScript",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 13527
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 3165
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 336
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 1,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "월급일까지 남은 날짜를 기준으로 오늘 써도 되는 생활비를 계산해주는 Apps in Toss 미니앱 MVP입니다."
   },
   {
    "name": "link-dock-windows",
