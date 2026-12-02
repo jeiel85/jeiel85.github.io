@@ -576,6 +576,7 @@ function renderPage(model) {
     <div class="container footer-inner">
       <p>이 페이지는 매일 오전 6시(KST) GitHub Actions가 GitHub와 Google Play에서 데이터를 다시 모아 새로 빌드합니다.</p>
       <p class="footer-meta">마지막 빌드 ${esc(kstTimestamp(model.generatedAt))}${model.snapshotAt ? ` · GitHub 데이터 ${esc(kstTimestamp(model.snapshotAt))}` : ''}</p>
+      <p class="footer-stale" id="build-stale" role="status" hidden></p>
       <p class="footer-links">
         <a href="${esc(developer.github)}" target="_blank" rel="noopener">GitHub</a>
         <a href="${esc(developer.play)}" target="_blank" rel="noopener">Google Play 개발자 페이지</a>
@@ -590,4 +591,4 @@ function renderPage(model) {
 </html>`;
 }
 
-module.exports = { renderPage, renderSkyline, esc };
+module.exports = { renderPage, renderSkyline, serializeModel, esc };

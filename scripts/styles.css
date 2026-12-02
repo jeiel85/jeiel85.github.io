@@ -384,6 +384,7 @@ main { padding-bottom: 120px; }
 .footer { border-top: 1px solid var(--line-soft); padding: 40px 0 56px; color: var(--haze); font-size: 0.85rem; }
 .footer-inner { display: grid; gap: 8px; }
 .footer-meta { font-family: var(--f-mono); font-size: 0.76rem; }
+.footer-stale { color: var(--lamp); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 8px; }
 .footer-links a { color: var(--fog); }
 
