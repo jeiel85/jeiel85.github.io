@@ -32,12 +32,15 @@ Google Play 스토어 페이지 ┘        │
 - **Google Play**: 출시된 앱은 스토어 페이지에서 아이콘·요약·스크린샷·다운로드 수를 읽습니다. 비공개 테스트 앱은 스토어에 공개 페이지가 생기면 자동으로 `production`으로 승격됩니다.
 - **Play 새 앱 발견**: 빌드마다 [개발자 페이지](https://play.google.com/store/apps/dev?id=6375329746023339599)의 출시 앱 목록을 읽습니다. `apps.json`에 없는 앱은 `production`으로 추가하고(이름은 스토어 제목, 아이콘은 `icons/<패키지>.png`로 내려받음), 목록에 있는데 `closed_testing`·`github_only`인 앱은 `production`으로 올립니다. 추가된 앱에는 `githubUrl`이 없으므로 Actions 실행 요약의 경고(`New Play app added`)를 보고 `githubUrl`을 적고 `LOCKED_ANDROID_PACKAGES`에 등록합니다. 비공개 테스트 앱은 공개 목록에 없어 직접 추가해야 합니다. 개발자 페이지를 못 읽으면 경고만 남기고 발견 단계를 건너뜁니다.
 - **비공개 테스트 설치 경로**: 비공개 테스트 앱마다 참여 링크(`https://play.google.com/apps/testing/<패키지>`)와 스토어 링크를 붙입니다. 방문자는 `developer.testerGroup` 그룹에 가입해야 참여할 수 있으므로, Play Console에서 각 비공개 테스트 트랙의 테스터를 **Google 그룹스 → 이 그룹**으로 지정해 두어야 합니다(이메일 목록 방식이면 초대받은 사람만 설치 가능).
-- **실패 처리**: GitHub 또는 Play 호출이 실패하면 경고를 남기고 직전 캐시로 빌드합니다. 캐시도 없으면 해당 섹션만 빠집니다.
+- **이미지 확인 (`scripts/images.js`)**: 페이지에 나갈 이미지(README 이미지, 스토어 스크린샷)마다 빌드 때 HEAD 요청을 한 번 보냅니다. 링크가 깨졌거나(4xx, 이미지 대신 HTML) 3MB를 넘는 이미지는 페이지에서 빼고 빌드 로그에 레포와 URL을 남깁니다(Actions 실행 요약에는 경고 한 줄). 확인 자체가 실패하면(네트워크 오류, 시간 초과, 5xx) 이미지를 그대로 둡니다. 캐시에는 걸러지기 전 목록이 남아 있어서, README를 고치면 다음 빌드에 다시 나옵니다.
+- **실패 처리**: GitHub 또는 Play 호출이 실패하면 경고를 남기고 직전 캐시로 빌드합니다. 캐시도 없으면 해당 섹션만 빠집니다. GitHub GraphQL은 한 번에 레포 10개씩 가져오고(25개씩이면 GitHub의 10초 제한에 걸려 502/504가 났음), 게이트웨이 시간 초과는 한 번 다시 시도합니다.
 - **비공개 레포**: `apps.json`의 `githubUrl`이 공개 레포가 아니면 GitHub 버튼을 숨기고 빌드 로그에 경고를 남깁니다.
 
 ## 자동 배포
 
-`.github/workflows/update-portfolio.yml`이 매일 오전 5시 47분(KST, 정각 혼잡을 피한 시각. GitHub 스케줄은 수십 분 이상 늦게 시작될 수 있음)과 `apps.json`·`scripts/**` 변경 시 빌드하고, 갱신된 `index.html`과 캐시를 커밋한 뒤 GitHub Pages로 배포합니다.
+`.github/workflows/update-portfolio.yml`이 매일 오전 5시 47분(KST, 정각 혼잡을 피한 시각. GitHub 스케줄은 수십 분 이상 늦게 시작될 수 있음)과 `apps.json`·`scripts/**` 변경 시 빌드하고, 갱신된 `index.html`과 캐시를 커밋한 뒤 GitHub Pages로 배포합니다. 빌드 전에 `npm test`(빌드 스크립트 단위 테스트)를 돌리고, 실패하면 빌드와 배포를 하지 않습니다. PR에서는 테스트와 빌드만 확인합니다.
+
+GitHub는 스케줄 실행을 예고 없이 멈추기도 합니다(2026-06-26 이후 몇 달간 실행이 없었던 적이 있음). 그래서 페이지 하단에 마지막 빌드 시각을 보여 주고, 마지막 빌드가 3일보다 오래되면 "자동 갱신이 N일째 멈춰 있습니다" 문구를 띄웁니다(`client.js`의 `STALE_DAYS`). 이 문구가 보이면 Actions 탭에서 워크플로를 수동 실행(`workflow_dispatch`)하거나 스케줄을 다시 켭니다. 외부 감시 도구로 확인하려면 `index.html`의 `#portfolio-data` JSON에 있는 `generatedAt`을 읽으면 됩니다.
 
 ## 로컬 빌드
 
@@ -46,8 +49,11 @@ Node.js 22.12 이상이 필요합니다(`google-play-scraper` 10은 ES 모듈이
 ```bash
 cd scripts
 npm install
+npm test                                   # 빌드 스크립트 단위 테스트 (네트워크 불필요)
 GITHUB_TOKEN=$(gh auth token) node build.js
 ```
+
+테스트는 Node 내장 `node:test`로 쓰여 있고 `scripts/test/`에 있습니다. README 이미지 추출·발췌, 카테고리 분류, 모델 조립(숨김 프로젝트, 비공개 테스트, 공유 레포), 스토어 HTML 폴백 파싱, 이미지 확인, 렌더 경계 조건(세로 스크린샷 1장, 임베드 JSON 이스케이프)을 다룹니다. 이미지 확인 테스트는 `127.0.0.1`에 임시 HTTP 서버를 띄워 확인합니다.
 
 토큰 없이 실행하면 `github-cache.json`의 마지막 스냅샷으로 빌드합니다. 결과물은 루트의 `index.html`이며, 아무 정적 서버로 열면 됩니다(`python -m http.server`).
 
@@ -55,6 +61,8 @@ GITHUB_TOKEN=$(gh auth token) node build.js
 | --- | --- |
 | `scripts/build.js` | 검증 → GitHub·Play 수집 → 모델 조립 → 렌더 |
 | `scripts/github.js` | GitHub GraphQL 수집, README 이미지·발췌 추출, 캐시 |
+| `scripts/images.js` | 빌드 시 이미지 확인(깨진 링크, 3MB 초과) |
+| `scripts/test/*.test.js` | 단위 테스트(`npm test`) |
 | `scripts/render.js` | 정적 HTML 렌더(스카이라인 SVG 포함) |
 | `scripts/styles.css`, `scripts/client.js` | 빌드 시 `index.html`에 인라인되는 스타일·스크립트(탐색기, 상세 창, 툴팁) |
 

@@ -5,6 +5,7 @@ const path = require('path');
 const https = require('https');
 
 const { getGitHubSnapshot } = require('./github');
+const { MAX_IMAGE_BYTES, checkImages } = require('./images');
 const { renderPage } = require('./render');
 
 // ─── Paths ───────────────────────────────────────────
@@ -97,27 +98,33 @@ async function scrapeApp(packageName) {
   try {
     console.log(`  Scraping: ${packageName}...`);
     const data = await gplay.app({ appId: packageName, lang: 'ko', country: 'kr' });
-    return {
-      title: data.title,
-      summary: data.summary || '',
-      icon: data.icon,
-      score: data.score,
-      scoreText: data.scoreText,
-      ratings: data.ratings,
-      reviews: data.reviews,
-      installs: data.installs,
-      minInstalls: data.minInstalls,
-      free: data.free,
-      genre: data.genre,
-      url: data.url,
-      updated: data.updated,
-      version: data.version,
-      screenshots: Array.isArray(data.screenshots) ? data.screenshots.slice(0, 8) : [],
-    };
+    return fromLibraryApp(data);
   } catch (err) {
     console.warn(`  ⚠ Failed to scrape ${packageName}: ${err.message}`);
     return null;
   }
+}
+
+// Keeps the fields the page uses from a google-play-scraper app() result.
+function fromLibraryApp(data) {
+  return {
+    title: data.title,
+    summary: data.summary || '',
+    icon: data.icon,
+    score: data.score,
+    scoreText: data.scoreText,
+    ratings: data.ratings,
+    reviews: data.reviews,
+    installs: data.installs,
+    minInstalls: data.minInstalls,
+    free: data.free,
+    genre: data.genre,
+    url: data.url,
+    updated: data.updated,
+    version: data.version,
+    // The store sometimes lists the same screenshot more than once.
+    screenshots: Array.isArray(data.screenshots) ? [...new Set(data.screenshots)].slice(0, 8) : [],
+  };
 }
 
 function fetchPage(url, redirectCount = 0) {
@@ -154,38 +161,58 @@ async function scrapePlayStoreHTML(packageName, options = {}) {
       if (!quiet) console.warn(`  ⚠ Play Store returned ${status} for ${packageName}`);
       return null;
     }
-
-    const result = {};
-    const iconMatches = html.match(/https:\/\/play-lh\.googleusercontent\.com\/[^"'\s\])>]+/gi) || [];
-    if (iconMatches.length > 0) {
-      result.icon = iconMatches[0].split('=')[0] + '=w240-h240-rw';
-    }
-    const titleMatch = html.match(/property=["']og:title["']\s+content=["']([^"']+)["']/i)
-      || html.match(/content=["']([^"']+)["']\s+property=["']og:title["']/i);
-    if (titleMatch) result.title = titleMatch[1];
-    const descMatch = html.match(/property=["']og:description["']\s+content=["']([^"']+)["']/i)
-      || html.match(/content=["']([^"']+)["']\s+property=["']og:description["']/i);
-    if (descMatch) result.summary = descMatch[1];
-
-    // Store screenshots carry data-screenshot-index; each appears twice (gallery + lightbox).
-    const shots = [];
-    const shotRe = /<img\b[^>]*\bsrc="(https:\/\/play-lh\.googleusercontent\.com\/[^"=]+)[^"]*"[^>]*data-screenshot-index="\d+"/gi;
-    let m;
-    while ((m = shotRe.exec(html)) && shots.length < 8) {
-      if (!shots.includes(m[1])) shots.push(m[1]);
-    }
-    if (shots.length) result.screenshots = shots;
-
-    const installs = html.match(/>([\d.,]+(?:천|만|억)?\+)<\/div><div[^>]*>다운로드/);
-    if (installs) result.installs = installs[1];
-    const rating = html.match(/aria-label="별표 5개 만점에 ([\d.]+)개/);
-    if (rating) result.score = Number(rating[1]);
-
-    return Object.keys(result).length > 0 ? result : null;
+    return parsePlayStoreHTML(html);
   } catch (err) {
     if (!quiet) console.warn(`  ⚠ Fallback scraping failed for ${packageName}: ${err.message}`);
     return null;
   }
+}
+
+function decodeEntities(text) {
+  return text
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+}
+
+function metaContent(html, property) {
+  const m = html.match(new RegExp(`property=["']${property}["']\\s+content=["']([^"']+)["']`, 'i'))
+    || html.match(new RegExp(`content=["']([^"']+)["']\\s+property=["']${property}["']`, 'i'));
+  return m ? decodeEntities(m[1]) : null;
+}
+
+// Reads what the page needs from a Play store details page. Returns null when
+// nothing recognisable is found (no public listing, or the markup changed).
+function parsePlayStoreHTML(html) {
+  const result = {};
+  // og:image is the app icon; otherwise take the first store image on the page.
+  const icon = metaContent(html, 'og:image');
+  const iconMatches = html.match(/https:\/\/play-lh\.googleusercontent\.com\/[^"'\s\])>]+/gi) || [];
+  const iconUrl = icon && /^https:\/\/play-lh\.googleusercontent\.com\//.test(icon) ? icon : iconMatches[0];
+  if (iconUrl) result.icon = iconUrl.split('=')[0] + '=w240-h240-rw';
+  const title = metaContent(html, 'og:title');
+  if (title) result.title = title.replace(/\s+-\s+Google Play\s*(앱|Apps)$/i, '');
+  const summary = metaContent(html, 'og:description');
+  if (summary) result.summary = summary;
+
+  // Store screenshots carry data-screenshot-index; each appears twice (gallery + lightbox).
+  const shots = [];
+  const shotRe = /<img\b[^>]*\bsrc="(https:\/\/play-lh\.googleusercontent\.com\/[^"=]+)[^"]*"[^>]*data-screenshot-index="\d+"/gi;
+  let m;
+  while ((m = shotRe.exec(html)) && shots.length < 8) {
+    if (!shots.includes(m[1])) shots.push(m[1]);
+  }
+  if (shots.length) result.screenshots = shots;
+
+  const installs = html.match(/>([\d.,]+(?:천|만|억)?\+)<\/div><div[^>]*>다운로드/);
+  if (installs) result.installs = installs[1];
+  const rating = html.match(/aria-label="별표 5개 만점에 ([\d.]+)개/);
+  if (rating) result.score = Number(rating[1]);
+
+  return Object.keys(result).length > 0 ? result : null;
 }
 
 async function promotePublishedTestingApps(config, cache) {
@@ -638,6 +665,26 @@ function buildModel(config, playCache, snapshot) {
   };
 }
 
+// ─── Image check ─────────────────────────────────────
+// Drops images (README images, store screenshots) that are gone or too large
+// before they reach the page. The caches keep the unfiltered lists, so a fixed
+// link comes back on the next build.
+async function filterImages(projects) {
+  const total = projects.reduce((s, p) => s + p.images.length, 0);
+  if (!total) return projects;
+  console.log(`🖼  Checking ${total} image(s) shown on the page...`);
+  const { items: filtered, report } = await checkImages(projects);
+  for (const item of report.broken) console.log(`  ✗ broken  ${item.id}: ${item.url} (${item.reason})`);
+  for (const item of report.oversized) console.log(`  ✗ too big ${item.id}: ${item.url} (${item.reason})`);
+  const excluded = report.broken.length + report.oversized.length;
+  console.log(`  ${report.checked} unique URL(s): ${report.ok} ok, ${report.unknown} unverified (kept); `
+    + `${excluded} image(s) left out (${report.broken.length} broken, ${report.oversized.length} over ${MAX_IMAGE_BYTES / 1024 / 1024} MB).\n`);
+  if (excluded && process.env.GITHUB_ACTIONS) {
+    console.log(`::warning title=Images left out::${report.broken.length} broken and ${report.oversized.length} oversized image(s) are not shown. The build log lists each one.`);
+  }
+  return filtered;
+}
+
 // ─── Main ────────────────────────────────────────────
 async function main() {
   console.log('📱 Building portfolio...\n');
@@ -673,6 +720,7 @@ async function main() {
 
   console.log('🎨 Generating HTML...');
   const model = buildModel(config, cache, snapshot);
+  model.projects = await filterImages(model.projects);
   const html = renderPage(model).replace(/[ \t]+$/gm, '');
   fs.writeFileSync(OUTPUT_HTML, html, 'utf-8');
 
@@ -687,4 +735,13 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildModel, categorize, repoDisplayName };
+module.exports = {
+  buildModel,
+  buildProject,
+  categorize,
+  fromLibraryApp,
+  parsePlayStoreHTML,
+  repoDisplayName,
+  repoNameFromUrl,
+  validateAndroidPackages,
+};

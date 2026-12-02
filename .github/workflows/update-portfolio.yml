@@ -49,6 +49,10 @@ jobs:
         working-directory: scripts
         run: npm install
 
+      - name: Test build scripts
+        working-directory: scripts
+        run: npm test
+
       - name: Build portfolio
         working-directory: scripts
         env:
@@ -76,6 +80,10 @@ jobs:
       - name: Install dependencies
         working-directory: scripts
         run: npm install
+
+      - name: Test build scripts
+        working-directory: scripts
+        run: npm test
 
       - name: Build portfolio
         working-directory: scripts

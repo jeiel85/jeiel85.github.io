@@ -444,6 +444,17 @@
     });
   }
 
+  // ─── build freshness ─────────────────────────────
+  // A scheduled workflow rebuilds the page daily, but GitHub can stop running
+  // schedules without notice. Say so when the data is older than STALE_DAYS.
+  var STALE_DAYS = 3;
+  var staleEl = document.getElementById('build-stale');
+  var ageDays = (Date.now() - Date.parse(DATA.generatedAt)) / 86400000;
+  if (staleEl && ageDays > STALE_DAYS) {
+    staleEl.textContent = '자동 갱신이 ' + Math.floor(ageDays) + '일째 멈춰 있습니다. 위 숫자는 마지막 빌드 시점 기준입니다.';
+    staleEl.hidden = false;
+  }
+
   hydrateTimes();
   render();
   syncHash();

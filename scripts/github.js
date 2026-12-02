@@ -10,7 +10,10 @@ const fs = require('fs');
 const path = require('path');
 
 const CACHE_PATH = path.join(__dirname, 'github-cache.json');
-const PAGE_SIZE = 25;
+// GitHub aborts a GraphQL query after about 10 seconds (502/504). README text
+// and commit counts make each repository expensive: 25 per page took 7-11 s
+// and failed intermittently, 10 per page takes 3-7 s.
+const PAGE_SIZE = 10;
 const MAX_IMAGES = 8;
 const EXCERPT_LENGTH = 320;
 
@@ -172,12 +175,20 @@ function extractExcerpt(markdown) {
     .split(/\r?\n/);
 
   // Prose lines only: headings, HTML, images, link rows, tables, lists and
-  // admonitions ("> [!NOTE]") end a paragraph. Plain blockquotes count as prose.
+  // admonitions ("> [!NOTE]" and the quoted lines under it) end a paragraph.
+  // Plain blockquotes count as prose.
   const paragraphs = [];
   let current = [];
+  let inAdmonition = false;
   const flush = () => { if (current.length) { paragraphs.push(current.join(' ')); current = []; } };
   for (const line of lines) {
     let t = line.trim();
+    if (/^>\s*\[!/.test(t)) inAdmonition = true;
+    else if (!t.startsWith('>')) inAdmonition = false;
+    if (inAdmonition) {
+      flush();
+      continue;
+    }
     if (/^>\s*[^\s[!]/.test(t)) t = t.replace(/^>\s*/, '');
     if (!t || /^(#|<|!\[|\[!\[|\||[-*+]\s|\d+\.\s|>|---|===)/.test(t)) {
       flush();
@@ -235,11 +246,23 @@ function normalizeRepo(node, owner) {
   };
 }
 
+// Retries once when GitHub's gateway times out; other errors fail at once.
+async function graphqlWithRetry(query, variables, token, retryDelayMs = 3000) {
+  try {
+    return await graphql(query, variables, token);
+  } catch (err) {
+    if (!/GraphQL HTTP 50[234]/.test(err.message)) throw err;
+    console.warn(`  ⚠ ${err.message.split(':')[0]}, retrying once...`);
+    await new Promise(resolve => setTimeout(resolve, retryDelayMs));
+    return graphql(query, variables, token);
+  }
+}
+
 async function fetchRepos(login, token) {
   const repos = [];
   let after = null;
-  for (let page = 0; page < 40; page++) {
-    const data = await graphql(REPO_QUERY, { login, after }, token);
+  for (let page = 0; page < 100; page++) {
+    const data = await graphqlWithRetry(REPO_QUERY, { login, after }, token);
     const conn = data.user.repositories;
     repos.push(...conn.nodes.map(node => normalizeRepo(node, login)));
     if (!conn.pageInfo.hasNextPage) break;
