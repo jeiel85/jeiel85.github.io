@@ -1,6 +1,80 @@
 {
- "fetchedAt": "2026-12-03T20:46:17.455Z",
+ "fetchedAt": "2026-12-04T10:27:31.733Z",
  "repos": [
+  {
+   "name": "caduceus-android",
+   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
+   "url": "https://github.com/jeiel85/caduceus-android",
+   "homepage": "https://jeiel85.github.io/caduceus-android/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-27T16:45:30Z",
+   "pushedAt": "2026-12-04T07:31:53Z",
+   "archived": false,
+   "sizeKb": 13702,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1032709
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 106500
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1660
+    }
+   ],
+   "topics": [
+    "agent-console",
+    "ai-agent",
+    "android",
+    "android-app",
+    "hermes-agent",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "material3",
+    "mobile-client",
+    "nous-research",
+    "self-hosted",
+    "ssh-tunnel",
+    "tailscale"
+   ],
+   "releases": 36,
+   "latestRelease": {
+    "tag": "v0.18.0",
+    "date": "2026-12-04T07:28:51Z",
+    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.18.0"
+   },
+   "commits": 86,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
+     "alt": "Home"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
+     "alt": "Chat"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
+     "alt": "Approval"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
+     "alt": "Automations"
+    }
+   ],
+   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
+  },
   {
    "name": "markleaf-android",
    "description": "A lightweight, local-first Markdown note app for Android.",
@@ -9,9 +83,9 @@
    "stars": 163,
    "forks": 17,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-03T15:01:49Z",
+   "pushedAt": "2026-12-04T06:34:35Z",
    "archived": false,
-   "sizeKb": 114063,
+   "sizeKb": 112577,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -71,6 +145,73 @@
     }
    ],
    "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-03T22:07:47Z",
+   "archived": false,
+   "sizeKb": 74,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-03T20:47:42Z",
+   "archived": false,
+   "sizeKb": 18604,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 457951
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 132468
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32075
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 148,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "homebase",
@@ -1155,80 +1296,6 @@
    "workflows": 3,
    "images": [],
    "excerpt": "1995년 MS-DOS 아케이드 게임 Mine Bombers 3.11(Skitso Productions)을 최신 Windows와 Linux에서 DOSBox 없이 실행하기 위한 Rust 엔진입니다. OpenRCT2와 같은 방식으로, 이 프로젝트는 엔진이고 게임 데이터는 사용자가 자기 사본을 준비합니다. 원작 3.11은 무료(프리웨어)입니다. 브라우저에서 실행하는 부가 에디션도 있습니다."
-  },
-  {
-   "name": "caduceus-android",
-   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
-   "url": "https://github.com/jeiel85/caduceus-android",
-   "homepage": "https://jeiel85.github.io/caduceus-android/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-27T16:45:30Z",
-   "pushedAt": "2026-12-03T07:08:08Z",
-   "archived": false,
-   "sizeKb": 13625,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1008709
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 106500
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1660
-    }
-   ],
-   "topics": [
-    "agent-console",
-    "ai-agent",
-    "android",
-    "android-app",
-    "hermes-agent",
-    "jetpack-compose",
-    "kotlin",
-    "llm",
-    "material3",
-    "mobile-client",
-    "nous-research",
-    "self-hosted",
-    "ssh-tunnel",
-    "tailscale"
-   ],
-   "releases": 35,
-   "latestRelease": {
-    "tag": "v0.17.2",
-    "date": "2026-12-03T07:04:37Z",
-    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.17.2"
-   },
-   "commits": 84,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
-     "alt": "Home"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
-     "alt": "Chat"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
-     "alt": "Approval"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
-     "alt": "Automations"
-    }
-   ],
-   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
   },
   {
    "name": "zephyr-sky-android",
@@ -4251,28 +4318,6 @@
    "excerpt": "날씨와 계절, 가게 냄새와 길고양이로 손님 흐름을 읽는 작은 골목 경영 시뮬레이션"
   },
   {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-02T18:15:06Z",
-   "archived": false,
-   "sizeKb": 73,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
    "name": "dusk-kart",
    "description": "🏁 브라우저 3D 카트 레이싱 — 헬멧 액션캠 1인칭, 솔리드 액슬·후륜 브레이크 카트 물리, 서버 없는 WebRTC P2P 온라인 대전 (three.js, 에셋 100% 절차 생성)",
    "url": "https://github.com/jeiel85/dusk-kart",
@@ -4651,51 +4696,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "👉 웹에서 읽기: https://jeiel85.github.io/threads-short-novels/"
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-02T16:28:42Z",
-   "archived": false,
-   "sizeKb": 18403,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 457090
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 132468
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32075
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 147,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "dopaminelab",
@@ -10586,7 +10586,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 14320,
+  "total": 14340,
   "days": [
    {
     "date": "2025-11-30",
@@ -11914,7 +11914,7 @@
    },
    {
     "date": "2026-10-27",
-    "count": 25
+    "count": 24
    },
    {
     "date": "2026-10-28",
@@ -12063,6 +12063,10 @@
    {
     "date": "2026-12-03",
     "count": 486
+   },
+   {
+    "date": "2026-12-04",
+    "count": 21
    }
   ]
  }
