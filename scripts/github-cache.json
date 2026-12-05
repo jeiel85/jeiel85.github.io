@@ -1,6 +1,163 @@
 {
- "fetchedAt": "2026-12-05T02:41:56.631Z",
+ "fetchedAt": "2026-12-05T15:23:43.633Z",
  "repos": [
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-05T15:23:22Z",
+   "archived": false,
+   "sizeKb": 18799,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 458107
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 132468
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32075
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 153,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
+  {
+   "name": "doran",
+   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
+   "url": "https://github.com/jeiel85/doran",
+   "homepage": "https://jeiel85.github.io/doran/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-17T11:37:58Z",
+   "pushedAt": "2026-12-05T15:16:47Z",
+   "archived": false,
+   "sizeKb": 20926,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1326607
+    },
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 158216
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 85522
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 15814
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 15646
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 15158
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 464
+    }
+   ],
+   "topics": [
+    "android",
+    "budget",
+    "cloudflare-workers",
+    "family",
+    "jetpack-compose",
+    "kotlin",
+    "cloudflare-d1",
+    "end-to-end-encryption",
+    "expense-tracker",
+    "family-sharing",
+    "firebase-cloud-messaging",
+    "household-budget",
+    "korean",
+    "notification-listener",
+    "personal-finance",
+    "privacy",
+    "qr-code",
+    "self-update",
+    "sms-parser"
+   ],
+   "releases": 25,
+   "latestRelease": {
+    "tag": "v0.3.22",
+    "date": "2026-12-05T14:18:44Z",
+    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.22"
+   },
+   "commits": 120,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
+     "alt": "홈"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
+     "alt": "달력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
+     "alt": "통계"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
+     "alt": "자산"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
+     "alt": "입력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
+     "alt": "시작"
+    }
+   ],
+   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
+  },
   {
    "name": "markleaf-android",
    "description": "A lightweight, local-first Markdown note app for Android.",
@@ -9,9 +166,9 @@
    "stars": 163,
    "forks": 18,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-05T00:29:28Z",
+   "pushedAt": "2026-12-05T14:39:33Z",
    "archived": false,
-   "sizeKb": 112639,
+   "sizeKb": 112688,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -73,71 +230,255 @@
    "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
+   "name": "badasugi",
+   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
+   "url": "https://github.com/jeiel85/badasugi",
+   "homepage": "https://jeiel85.github.io/badasugi/",
+   "stars": 1,
    "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-04T11:33:01Z",
+   "createdAt": "2026-11-12T09:49:33Z",
+   "pushedAt": "2026-12-05T13:10:06Z",
    "archived": false,
-   "sizeKb": 74,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-04T10:28:45Z",
-   "archived": false,
-   "sizeKb": 18599,
-   "license": null,
-   "primaryLanguage": "HTML",
+   "sizeKb": 8429,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
    "languages": [
     {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 457982
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 1373448
     },
     {
      "name": "JavaScript",
      "color": "#f1e05a",
-     "bytes": 132468
+     "bytes": 305864
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 192662
     },
     {
      "name": "CSS",
      "color": "#663399",
-     "bytes": 32075
+     "bytes": 85927
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 62888
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 15003
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6302
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1322
+    }
+   ],
+   "topics": [
+    "dictation",
+    "korean",
+    "meeting-notes",
+    "onnx",
+    "rust",
+    "silero-vad",
+    "speaker-diarization",
+    "speech-to-text",
+    "stt",
+    "tauri",
+    "transcription",
+    "tray-app",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+   ],
+   "releases": 56,
+   "latestRelease": {
+    "tag": "v0.5.0",
+    "date": "2026-12-05T13:10:06Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.5.0"
+   },
+   "commits": 80,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
+     "alt": "받아쓰기 화면 (어두운 테마)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
+     "alt": "받아쓰기 화면 (밝은 테마)"
+    }
+   ],
+   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+  },
+  {
+   "name": "zephyr-sky-android",
+   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
+   "url": "https://github.com/jeiel85/zephyr-sky-android",
+   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-20T02:03:18Z",
+   "pushedAt": "2026-12-05T11:30:25Z",
+   "archived": false,
+   "sizeKb": 1624,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 130225
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 20918
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 19167
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13693
+    },
+    {
+     "name": "Dart",
+     "color": "#00B4AB",
+     "bytes": 5328
     }
    ],
    "topics": [
     "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
+    "github-pages",
+    "gradle",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "open-meteo",
     "play-store",
-    "portfolio"
+    "weather-app"
    ],
+   "releases": 14,
+   "latestRelease": {
+    "tag": "v2.0.6",
+    "date": "2026-05-27T06:01:03Z",
+    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v2.0.6"
+   },
+   "commits": 147,
+   "workflows": 4,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
+     "alt": "Zephyr Sky feature graphic"
+    }
+   ],
+   "excerpt": "Zephyr Sky는 도시명 검색 또는 선택형 현재 위치로 실시간 날씨, 시간별 예보, 대기질 정보를 정제된 그라데이션 UI에 담아 보여주는 Android 날씨 앱입니다. Kotlin, Jetpack Compose, Material 3 기반으로 작성되었고, Open-Meteo의 무료 API를 사용합니다."
+  },
+  {
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-12-05T09:19:02Z",
+   "archived": false,
+   "sizeKb": 7728,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2256913
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 435182
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 47762
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 287,
+   "latestRelease": {
+    "tag": "v1.77.0",
+    "date": "2026-12-05T09:16:45Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.77.0"
+   },
+   "commits": 677,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
+  {
+   "name": "mvp-list",
+   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2026-12-05T08:06:48Z",
+   "archived": false,
+   "sizeKb": 113,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 8897
+    }
+   ],
+   "topics": [],
    "releases": 0,
    "latestRelease": null,
-   "commits": 149,
-   "workflows": 1,
+   "commits": 5,
+   "workflows": 0,
    "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+   "excerpt": "hermes-a1의 새벽 MVP 봇(nightly-mvp)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-05 17:06 KST"
   },
   {
    "name": "caduceus-android",
@@ -147,16 +488,16 @@
    "stars": 1,
    "forks": 0,
    "createdAt": "2026-11-27T16:45:30Z",
-   "pushedAt": "2026-12-04T07:31:53Z",
+   "pushedAt": "2026-12-05T07:20:16Z",
    "archived": false,
-   "sizeKb": 13702,
+   "sizeKb": 13750,
    "license": "MIT",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 1032709
+     "bytes": 1034176
     },
     {
      "name": "Python",
@@ -185,13 +526,13 @@
     "ssh-tunnel",
     "tailscale"
    ],
-   "releases": 36,
+   "releases": 37,
    "latestRelease": {
-    "tag": "v0.18.0",
-    "date": "2026-12-04T07:28:51Z",
-    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.18.0"
+    "tag": "v0.18.1",
+    "date": "2026-12-05T06:06:54Z",
+    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.18.1"
    },
-   "commits": 86,
+   "commits": 92,
    "workflows": 1,
    "images": [
     {
@@ -212,6 +553,180 @@
     }
    ],
    "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
+  },
+  {
+   "name": "mvp-parallax-photo-studio",
+   "description": "사진입체 스튜디오 — 새벽 MVP 봇이 만든 MVP",
+   "url": "https://github.com/jeiel85/mvp-parallax-photo-studio",
+   "homepage": "https://jeiel85.github.io/mvp-parallax-photo-studio/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T07:11:35Z",
+   "pushedAt": "2026-12-05T07:11:41Z",
+   "archived": false,
+   "sizeKb": 19,
+   "license": null,
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 46255
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 8752
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 7506
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 1,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "정지 사진 한 장에 깊이를 칠하고, 짧은 패럴랙스 루프 영상(WebM)으로 내려받는 브라우저 앱입니다. 사진과 깊이 데이터는 기기 안에서만 처리되며 서버·로그인·추적이 없습니다."
+  },
+  {
+   "name": "mvp-pocket-ledger",
+   "description": "살림장부 — 새벽 MVP 봇이 만든 MVP",
+   "url": "https://github.com/jeiel85/mvp-pocket-ledger",
+   "homepage": "https://jeiel85.github.io/mvp-pocket-ledger/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T07:11:24Z",
+   "pushedAt": "2026-12-05T07:11:31Z",
+   "archived": false,
+   "sizeKb": 14,
+   "license": null,
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 31236
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 9502
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 6958
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 1,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "수입과 지출을 빠르게 적고, 이번 달 합계와 전체 잔액을 한눈에 확인하는 가벼운 가계부입니다. 서버나 로그인 없이 브라우저 안에서만 동작하고, 기록은 이 브라우저의 localStorage에 저장됩니다."
+  },
+  {
+   "name": "mvp-sight-reading-sprint",
+   "description": "보표런 — 새벽 MVP 봇이 만든 MVP",
+   "url": "https://github.com/jeiel85/mvp-sight-reading-sprint",
+   "homepage": "https://jeiel85.github.io/mvp-sight-reading-sprint/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T07:11:13Z",
+   "pushedAt": "2026-12-05T07:11:19Z",
+   "archived": false,
+   "sizeKb": 20,
+   "license": null,
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 38924
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 11431
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 6769
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 1,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "피아노 입문자를 위한 60초 악보 읽기 스프린트입니다. 화면의 큰 오선보에 표시된 음을 읽고, 화면 건반이나 컴퓨터 키보드로 눌러 정확도를 측정합니다. 빌드 단계도, npm 패키지도, 외부 요청도 없습니다. app/ 폴더를 정적 파일 서버로 열기만 하면 됩니다."
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-05T04:24:39Z",
+   "archived": false,
+   "sizeKb": 74,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "mvp-knit-chart-studio",
+   "description": "뜨개차트 — 새벽 MVP 봇이 만든 MVP",
+   "url": "https://github.com/jeiel85/mvp-knit-chart-studio",
+   "homepage": "https://jeiel85.github.io/mvp-knit-chart-studio/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-03T17:04:26Z",
+   "pushedAt": "2026-12-03T17:11:14Z",
+   "archived": false,
+   "sizeKb": 29,
+   "license": null,
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 65769
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 12921
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 12599
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 2,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "이름이나 짧은 문구를 입력하면 뜨개·십자수용 픽셀 도안과 단별 코 안내를 만들어 주는 브라우저 도구입니다. 설치, 로그인, 인터넷 연결 없이 동작하고 데이터는 이 기기의 브라우저 저장소에만 남습니다."
   },
   {
    "name": "homebase",
@@ -1298,73 +1813,6 @@
    "excerpt": "1995년 MS-DOS 아케이드 게임 Mine Bombers 3.11(Skitso Productions)을 최신 Windows와 Linux에서 DOSBox 없이 실행하기 위한 Rust 엔진입니다. OpenRCT2와 같은 방식으로, 이 프로젝트는 엔진이고 게임 데이터는 사용자가 자기 사본을 준비합니다. 원작 3.11은 무료(프리웨어)입니다. 브라우저에서 실행하는 부가 에디션도 있습니다."
   },
   {
-   "name": "zephyr-sky-android",
-   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
-   "url": "https://github.com/jeiel85/zephyr-sky-android",
-   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-20T02:03:18Z",
-   "pushedAt": "2026-12-03T06:21:46Z",
-   "archived": false,
-   "sizeKb": 1623,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 110108
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 20918
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 19167
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 13693
-    },
-    {
-     "name": "Dart",
-     "color": "#00B4AB",
-     "bytes": 5328
-    }
-   ],
-   "topics": [
-    "android",
-    "github-pages",
-    "gradle",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "open-meteo",
-    "play-store",
-    "weather-app"
-   ],
-   "releases": 14,
-   "latestRelease": {
-    "tag": "v2.0.6",
-    "date": "2026-05-27T06:01:03Z",
-    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v2.0.6"
-   },
-   "commits": 144,
-   "workflows": 4,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
-     "alt": "Zephyr Sky feature graphic"
-    }
-   ],
-   "excerpt": "Zephyr Sky는 도시명 검색 또는 선택형 현재 위치로 실시간 날씨, 시간별 예보, 대기질 정보를 정제된 그라데이션 UI에 담아 보여주는 Android 날씨 앱입니다. Kotlin, Jetpack Compose, Material 3 기반으로 작성되었고, Open-Meteo의 무료 API를 사용합니다."
-  },
-  {
    "name": "paper-type",
    "description": "⌨️ 한 글자씩 종이에 찍히는 감각을 되살린 로컬 우선 디지털 타자기 — 한글 IME 조합을 1급으로 다루는 웹 타이핑 프로토타입 (React · TypeScript · 라이브 데모)",
    "url": "https://github.com/jeiel85/paper-type",
@@ -1721,118 +2169,6 @@
     }
    ],
    "excerpt": "별자리 마법 농경 × 콤보 슬라이싱 던전 × 로컬 협동 — 90년대 아니메풍 픽셀 라이프 RPG"
-  },
-  {
-   "name": "doran",
-   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
-   "url": "https://github.com/jeiel85/doran",
-   "homepage": "https://jeiel85.github.io/doran/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-17T11:37:58Z",
-   "pushedAt": "2026-12-03T05:21:56Z",
-   "archived": false,
-   "sizeKb": 20637,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1273034
-    },
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 158216
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 85522
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 15814
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 15646
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 15158
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 464
-    }
-   ],
-   "topics": [
-    "android",
-    "budget",
-    "cloudflare-workers",
-    "family",
-    "jetpack-compose",
-    "kotlin",
-    "cloudflare-d1",
-    "end-to-end-encryption",
-    "expense-tracker",
-    "family-sharing",
-    "firebase-cloud-messaging",
-    "household-budget",
-    "korean",
-    "notification-listener",
-    "personal-finance",
-    "privacy",
-    "qr-code",
-    "self-update",
-    "sms-parser"
-   ],
-   "releases": 24,
-   "latestRelease": {
-    "tag": "v0.3.21",
-    "date": "2026-12-03T05:21:56Z",
-    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.21"
-   },
-   "commits": 117,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
-     "alt": "홈"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
-     "alt": "달력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
-     "alt": "통계"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
-     "alt": "자산"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
-     "alt": "입력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
-     "alt": "시작"
-    }
-   ],
-   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
   },
   {
    "name": "gm-city",
@@ -3846,70 +4182,6 @@
    "excerpt": "직접 고른 아기 사진으로 만드는 가족 사진 월드컵 A family photo tournament made from baby photos you choose."
   },
   {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-12-02T23:56:56Z",
-   "archived": false,
-   "sizeKb": 7407,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2250596
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 422783
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 47762
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 286,
-   "latestRelease": {
-    "tag": "v1.76.1",
-    "date": "2026-12-01T22:20:06Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.76.1"
-   },
-   "commits": 675,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
    "name": "powder-line",
    "description": "🏂 브라우저에서 바로 즐기는 3D 스노보드 게임 — 라이더·보드 꾸미기, 트랙 3종, 스핀·플립·그랩 트릭 (three.js, 빌드 없음)",
    "url": "https://github.com/jeiel85/powder-line",
@@ -4800,83 +5072,6 @@
     }
    ],
    "excerpt": "브라우저에서 6초 만에 노트북·휴대폰·태블릿의 CPU 성능을 재고,다른 사람들이 올린 기록 사이에서 몇 위인지 보여주는 웹 페이지예요."
-  },
-  {
-   "name": "badasugi",
-   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
-   "url": "https://github.com/jeiel85/badasugi",
-   "homepage": "https://jeiel85.github.io/badasugi/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-11-28T13:30:38Z",
-   "archived": false,
-   "sizeKb": 6726,
-   "license": "MIT",
-   "primaryLanguage": "Rust",
-   "languages": [
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 1331817
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 300860
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 84477
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 61562
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 13741
-    }
-   ],
-   "topics": [
-    "dictation",
-    "korean",
-    "meeting-notes",
-    "onnx",
-    "rust",
-    "silero-vad",
-    "speaker-diarization",
-    "speech-to-text",
-    "stt",
-    "tauri",
-    "transcription",
-    "tray-app",
-    "whisper",
-    "whisper-cpp",
-    "windows"
-   ],
-   "releases": 55,
-   "latestRelease": {
-    "tag": "v0.4.43",
-    "date": "2026-11-28T13:30:38Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.4.43"
-   },
-   "commits": 71,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
-     "alt": "받아쓰기 화면 (어두운 테마)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
-     "alt": "받아쓰기 화면 (밝은 테마)"
-    }
-   ],
-   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
   },
   {
    "name": "bangchi-knight",
@@ -10586,7 +10781,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 14342,
+  "total": 14437,
   "days": [
    {
     "date": "2025-11-30",
@@ -11922,7 +12117,7 @@
    },
    {
     "date": "2026-10-29",
-    "count": 49
+    "count": 46
    },
    {
     "date": "2026-10-30",
@@ -11930,7 +12125,7 @@
    },
    {
     "date": "2026-10-31",
-    "count": 14
+    "count": 12
    },
    {
     "date": "2026-11-01",
@@ -11942,7 +12137,7 @@
    },
    {
     "date": "2026-11-03",
-    "count": 131
+    "count": 127
    },
    {
     "date": "2026-11-04",
@@ -12062,7 +12257,7 @@
    },
    {
     "date": "2026-12-03",
-    "count": 486
+    "count": 489
    },
    {
     "date": "2026-12-04",
@@ -12070,7 +12265,7 @@
    },
    {
     "date": "2026-12-05",
-    "count": 2
+    "count": 103
    }
   ]
  }
