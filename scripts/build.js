@@ -7,12 +7,14 @@ const https = require('https');
 const { getGitHubSnapshot } = require('./github');
 const { MAX_IMAGE_BYTES, checkImages } = require('./images');
 const { renderPage } = require('./render');
+const { LOCALES } = require('./i18n');
 
 // ─── Paths ───────────────────────────────────────────
 const ROOT = path.resolve(__dirname, '..');
 const APPS_JSON = path.join(ROOT, 'apps.json');
 const CACHE_JSON = path.join(__dirname, 'cache.json');
-const OUTPUT_HTML = path.join(ROOT, 'index.html');
+// One page per language: English at the site root, Korean under ko/.
+const outputPath = locale => path.join(ROOT, LOCALES[locale].dir, 'index.html');
 
 // Repositories that are not projects (profile README, this site, tooling).
 const EXPLORER_EXCLUDED_REPOS = new Set([
@@ -428,9 +430,9 @@ function buildProject({ project, repo, scraped, developer, sharedRepo = false })
 
   const images = [];
   if (scraped && Array.isArray(scraped.screenshots)) {
-    scraped.screenshots.filter(isHttpsUrl).forEach(url => images.push({ url: playScreenshotUrl(url), alt: `${title} 스크린샷`, portrait: true }));
+    scraped.screenshots.filter(isHttpsUrl).forEach(url => images.push({ url: playScreenshotUrl(url), alt: '', portrait: true }));
   }
-  if (repo) repo.images.filter(img => isHttpsUrl(img.url)).forEach(img => images.push({ url: img.url, alt: img.alt || `${title} 미리보기` }));
+  if (repo) repo.images.filter(img => isHttpsUrl(img.url)).forEach(img => images.push({ url: img.url, alt: img.alt || '' }));
 
   const homepage = (project && project.url) || (repo && repo.homepage) || '';
   const live = isHttpsUrl(homepage) && !/github\.com\//i.test(homepage) ? homepage : '';
@@ -647,6 +649,7 @@ function buildModel(config, playCache, snapshot) {
       name: developer.name,
       role: developer.description || 'Developer',
       tagline: developer.tagline || '',
+      taglineEn: developer.taglineEn || '',
       github: `https://github.com/${developer.githubUsername}`,
       githubUsername: developer.githubUsername,
       play: `https://play.google.com/store/apps/dev?id=${developer.accountId}`,
@@ -721,10 +724,12 @@ async function main() {
   console.log('🎨 Generating HTML...');
   const model = buildModel(config, cache, snapshot);
   model.projects = await filterImages(model.projects);
-  const html = renderPage(model).replace(/[ \t]+$/gm, '');
-  fs.writeFileSync(OUTPUT_HTML, html, 'utf-8');
-
-  console.log(`✅ Portfolio saved: ${OUTPUT_HTML}`);
+  for (const locale of Object.keys(LOCALES)) {
+    const file = outputPath(locale);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, renderPage(model, locale).replace(/[ \t]+$/gm, ''), 'utf-8');
+    console.log(`✅ Portfolio saved (${locale}): ${file}`);
+  }
   console.log(`   Projects in explorer: ${model.projects.length} (${model.projects.filter(p => p.curated).length} curated)`);
 }
 

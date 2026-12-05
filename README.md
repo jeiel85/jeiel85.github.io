@@ -2,7 +2,7 @@
 
 EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다.
 
-- **사이트:** https://jeiel85.github.io
+- **사이트:** https://jeiel85.github.io (영어, 기본) · https://jeiel85.github.io/ko/ (한국어)
 - **Google Play 개발자 페이지:** https://play.google.com/store/apps/dev?id=6375329746023339599
 
 ## 페이지 구성
@@ -18,12 +18,20 @@ EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 
 
 상세 창은 `#project/<레포이름>` 주소로 바로 열 수 있습니다(예: `https://jeiel85.github.io/#project/markleaf-android`).
 
+## 언어
+
+기본 페이지(`/`)는 영어이고, 한국어 페이지는 `/ko/`에 따로 만듭니다. 두 페이지는 같은 데이터로 한 번에 빌드되며, 내비게이션 오른쪽과 푸터의 링크(`한국어` / `English`)로 서로 오갑니다. 방문자 브라우저 언어로 자동 이동하지는 않습니다.
+
+- 화면 문구는 전부 `scripts/i18n.js`의 언어별 표에 있습니다. 문구를 고치거나 언어를 더할 때는 이 파일만 바꾸면 되고, 모든 언어가 같은 키를 갖는지 테스트가 확인합니다.
+- 프로젝트 이름·설명·README 발췌·Play 요약처럼 레포와 스토어에서 가져오는 내용은 번역하지 않고 원문 그대로 두 페이지에 같이 나옵니다.
+- 히어로 소개 문구는 `apps.json`의 `developer.taglineEn`(영어)과 `developer.tagline`(한국어)을 씁니다. `taglineEn`이 없으면 영어 페이지에도 `tagline`이 나옵니다.
+
 ## 데이터 파이프라인
 
 ```text
-apps.json ──────────────┐
-GitHub GraphQL ─────────┼─▶ scripts/build.js ─▶ index.html (정적 페이지 한 장)
-Google Play 스토어 페이지 ┘        │
+apps.json ──────────────┐                         ┌─▶ index.html     (영어)
+GitHub GraphQL ─────────┼─▶ scripts/build.js ─────┤
+Google Play 스토어 페이지 ┘        │                 └─▶ ko/index.html  (한국어)
                                    ├─ scripts/github-cache.json  (GitHub 스냅샷)
                                    └─ scripts/cache.json         (Play 스토어 데이터)
 ```
@@ -38,7 +46,7 @@ Google Play 스토어 페이지 ┘        │
 
 ## 자동 배포
 
-`.github/workflows/update-portfolio.yml`이 매일 오전 5시 47분(KST, 정각 혼잡을 피한 시각. GitHub 스케줄은 수십 분 이상 늦게 시작될 수 있음)과 `apps.json`·`scripts/**` 변경 시 빌드하고, 갱신된 `index.html`과 캐시를 커밋한 뒤 GitHub Pages로 배포합니다. 빌드 전에 `npm test`(빌드 스크립트 단위 테스트)를 돌리고, 실패하면 빌드와 배포를 하지 않습니다. PR에서는 테스트와 빌드만 확인합니다.
+`.github/workflows/update-portfolio.yml`이 매일 오전 5시 47분(KST, 정각 혼잡을 피한 시각. GitHub 스케줄은 수십 분 이상 늦게 시작될 수 있음)과 `apps.json`·`scripts/**` 변경 시 빌드하고, 갱신된 `index.html`·`ko/index.html`과 캐시를 커밋한 뒤 GitHub Pages로 배포합니다. 빌드 전에 `npm test`(빌드 스크립트 단위 테스트)를 돌리고, 실패하면 빌드와 배포를 하지 않습니다. PR에서는 테스트와 빌드만 확인합니다.
 
 GitHub는 스케줄 실행을 예고 없이 멈추기도 합니다(2026-06-26 이후 몇 달간 실행이 없었던 적이 있음). 그래서 페이지 하단에 마지막 빌드 시각을 보여 주고, 마지막 빌드가 3일보다 오래되면 "자동 갱신이 N일째 멈춰 있습니다" 문구를 띄웁니다(`client.js`의 `STALE_DAYS`). 이 문구가 보이면 Actions 탭에서 워크플로를 수동 실행(`workflow_dispatch`)하거나 스케줄을 다시 켭니다. 외부 감시 도구로 확인하려면 `index.html`의 `#portfolio-data` JSON에 있는 `generatedAt`을 읽으면 됩니다.
 
@@ -53,9 +61,9 @@ npm test                                   # 빌드 스크립트 단위 테스�
 GITHUB_TOKEN=$(gh auth token) node build.js
 ```
 
-테스트는 Node 내장 `node:test`로 쓰여 있고 `scripts/test/`에 있습니다. README 이미지 추출·발췌, 카테고리 분류, 모델 조립(숨김 프로젝트, 비공개 테스트, 공유 레포), 스토어 HTML 폴백 파싱, 이미지 확인, 렌더 경계 조건(세로 스크린샷 1장, 임베드 JSON 이스케이프)을 다룹니다. 이미지 확인 테스트는 `127.0.0.1`에 임시 HTTP 서버를 띄워 확인합니다.
+테스트는 Node 내장 `node:test`로 쓰여 있고 `scripts/test/`에 있습니다. README 이미지 추출·발췌, 카테고리 분류, 모델 조립(숨김 프로젝트, 비공개 테스트, 공유 레포), 스토어 HTML 폴백 파싱, 이미지 확인, 렌더 경계 조건(세로 스크린샷 1장, 임베드 JSON 이스케이프), 언어별 페이지(언어 표의 키 일치, 영어 페이지에 한국어 문구 없음, 한국어 페이지의 `../` 경로)를 다룹니다. 이미지 확인 테스트는 `127.0.0.1`에 임시 HTTP 서버를 띄워 확인합니다.
 
-토큰 없이 실행하면 `github-cache.json`의 마지막 스냅샷으로 빌드합니다. 결과물은 루트의 `index.html`이며, 아무 정적 서버로 열면 됩니다(`python -m http.server`).
+토큰 없이 실행하면 `github-cache.json`의 마지막 스냅샷으로 빌드합니다. 결과물은 루트의 `index.html`(영어)과 `ko/index.html`(한국어)이며, 저장소 루트에서 아무 정적 서버로 열면 됩니다(`python -m http.server`). 한국어 페이지는 아이콘·브랜드 파일을 `../`로 참조하므로 파일을 직접 여는 대신 서버로 엽니다.
 
 | 파일 | 역할 |
 | --- | --- |
@@ -63,7 +71,8 @@ GITHUB_TOKEN=$(gh auth token) node build.js
 | `scripts/github.js` | GitHub GraphQL 수집, README 이미지·발췌 추출, 캐시 |
 | `scripts/images.js` | 빌드 시 이미지 확인(깨진 링크, 3MB 초과) |
 | `scripts/test/*.test.js` | 단위 테스트(`npm test`) |
-| `scripts/render.js` | 정적 HTML 렌더(스카이라인 SVG 포함) |
+| `scripts/render.js` | 정적 HTML 렌더(스카이라인 SVG 포함). 언어마다 한 번씩 호출 |
+| `scripts/i18n.js` | 화면 문구의 언어별 표(영어 기본, 한국어). `client.js`에도 페이지에 넣어 전달 |
 | `scripts/styles.css`, `scripts/client.js` | 빌드 시 `index.html`에 인라인되는 스타일·스크립트(탐색기, 상세 창, 툴팁) |
 
 ## `apps.json` 관리
@@ -78,7 +87,8 @@ GitHub의 공개 레포는 `apps.json`에 없어도 전체 프로젝트 목록�
     "githubUsername": "jeiel85",
     "testerGroup": "sitdory-tester@googlegroups.com",
     "description": "Android, Web & Desktop Developer",
-    "tagline": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 ..."
+    "tagline": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 ...",
+    "taglineEn": "By day, a 9-to-6 office worker and dad of two boys. ..."
   },
   "hiddenRepos": ["숨기고-싶은-레포"],
   "projects": [
@@ -105,6 +115,7 @@ GitHub의 공개 레포는 `apps.json`에 없어도 전체 프로젝트 목록�
 | `featured` | 대표작 섹션에 크게 노출 |
 | `description` | 직접 쓴 한 줄 설명. 없으면 Play 요약 → 레포 설명 순으로 씁니다 |
 | `hidden` | 목록에서 숨김 |
+| `developer.tagline`, `developer.taglineEn` | 히어로 소개 문구. 한국어 페이지는 `tagline`, 영어 페이지는 `taglineEn`(없으면 `tagline`) |
 | `developer.testerGroup` | 비공개 테스트 트랙에 연결한, 누구나 가입할 수 있는 Google 그룹 주소(`@googlegroups.com`). 페이지의 "그룹 가입하기" 링크가 됩니다 |
 | `hiddenRepos` (최상위) | `apps.json`에 없는 공개 레포 중 목록에서 뺄 레포 이름 |
 

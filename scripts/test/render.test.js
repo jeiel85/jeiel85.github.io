@@ -2,7 +2,8 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 
 const { buildModel } = require('../build');
-const { renderPage, renderSkyline, serializeModel } = require('../render');
+const { renderPage, renderSkyline, serializeModel, pageHref } = require('../render');
+const { LOCALES } = require('../i18n');
 
 test.beforeEach(t => {
   t.mock.method(console, 'log', () => {});
@@ -23,9 +24,9 @@ function repo(name, overrides = {}) {
 const shot = n => `https://play-lh.googleusercontent.com/${n}`;
 const readmeImg = n => ({ url: `https://raw.githubusercontent.com/me/app/main/${n}.png`, alt: n });
 
-function render(projects, { cache = {}, repos = [repo('app')], calendar = null } = {}) {
-  const model = buildModel({ developer: DEVELOPER, projects }, cache, { repos, calendar, fetchedAt: '2026-12-01T00:00:00Z' });
-  return { model, html: renderPage(model) };
+function render(projects, { cache = {}, repos = [repo('app')], calendar = null, locale = 'en', developer = DEVELOPER } = {}) {
+  const model = buildModel({ developer, projects }, cache, { repos, calendar, fetchedAt: '2026-12-01T00:00:00Z' });
+  return { model, html: renderPage(model, locale) };
 }
 
 function featuredSection(html) {
@@ -108,12 +109,75 @@ test('skyline: empty calendar renders nothing; a calendar renders one window per
   const svg = renderSkyline({ total: 40, days });
   assert.equal((svg.match(/class="win /g) || []).length, 40);
   assert.equal((svg.match(/<g class="bldg/g) || []).length, 2);
-  assert.match(svg, /’26 10월/);
-  assert.match(svg, />11월</);
+  assert.match(svg, /’26 Oct/);
+  assert.match(svg, />Nov</);
+  const ko = renderSkyline({ total: 40, days }, LOCALES.ko);
+  assert.match(ko, /’26 10월/);
+  assert.match(ko, />11월</);
 });
 
 test('footer carries the build time and a hidden staleness notice for client.js', () => {
   const { html } = render([featuredApp]);
   assert.match(html, /<p class="footer-stale" id="build-stale" role="status" hidden><\/p>/);
-  assert.match(html, /마지막 빌드 \d{4}\.\d{2}\.\d{2} \d{2}:\d{2} KST/);
+  assert.match(html, /Last build \d{4}-\d{2}-\d{2} \d{2}:\d{2} KST/);
+  const { html: ko } = render([featuredApp], { locale: 'ko' });
+  assert.match(ko, /마지막 빌드 \d{4}\.\d{2}\.\d{2} \d{2}:\d{2} KST/);
+});
+
+// ─── Languages ─────────────────────────────────────
+const HANGUL = /[가-힣]/;
+
+test('locales: every language defines the same keys', () => {
+  const keys = Object.keys(LOCALES.en).sort();
+  for (const [code, table] of Object.entries(LOCALES)) {
+    assert.deepEqual(Object.keys(table).sort(), keys, `${code} keys differ from en`);
+  }
+});
+
+test('english page: lang="en", no Korean wording outside project data, links to the Korean page', () => {
+  const { html } = render([featuredApp], { cache: { 'com.me.app': { screenshots: [shot('a'), shot('b')] } } });
+  assert.match(html, /<html lang="en">/);
+  // Strip the embedded JSON's Korean switch label and the Korean link text; nothing else may be Korean.
+  const visible = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/>한국어</g, '><');
+  assert.doesNotMatch(visible, HANGUL);
+  assert.match(html, /<a class="nav-lang" href="ko\/" hreflang="ko" lang="ko">한국어<\/a>/);
+  assert.match(html, /<link rel="alternate" hreflang="ko" href="https:\/\/me\.github\.io\/ko\/" \/>/);
+  assert.match(html, /<link rel="alternate" hreflang="x-default" href="https:\/\/me\.github\.io\/" \/>/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/me\.github\.io\/" \/>/);
+  assert.match(html, /alt="App screenshot"/);
+});
+
+test('korean page: lang="ko", Korean wording, assets one folder up, links back to English', () => {
+  const app = { ...featuredApp, iconUrl: 'icons/com.me.app.png' };
+  const { model, html } = render([app], { locale: 'ko' });
+  assert.match(html, /<html lang="ko">/);
+  assert.match(html, /먼저 보여드리고 싶은 것들/);
+  assert.match(html, /<a class="nav-lang" href="\.\.\/" hreflang="en" lang="en">English<\/a>/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/me\.github\.io\/ko\/" \/>/);
+  assert.match(html, /href="\.\.\/brand\/el-studio-mark\.svg"/);
+  assert.doesNotMatch(html, /src="brand\//);
+  // Remote icons are left alone; site-relative ones get the prefix (also in the client JSON).
+  const remote = { ...model, projects: model.projects.map(p => ({ ...p, icon: 'https://example.com/i.png' })) };
+  assert.equal(JSON.parse(serializeModel(remote, LOCALES.ko)).projects[0].icon, 'https://example.com/i.png');
+  const local = { ...model, projects: model.projects.map(p => ({ ...p, icon: 'icons/com.me.app.png' })) };
+  assert.equal(JSON.parse(serializeModel(local, LOCALES.ko)).projects[0].icon, '../icons/com.me.app.png');
+  assert.equal(JSON.parse(serializeModel(local, LOCALES.en)).projects[0].icon, 'icons/com.me.app.png');
+});
+
+test('hero tagline: English page uses taglineEn when given, Korean page keeps tagline', () => {
+  const developer = { ...DEVELOPER, tagline: '한국어 소개', taglineEn: 'English intro' };
+  assert.match(render([featuredApp], { developer }).html, /<p class="hero-tagline">English intro<\/p>/);
+  assert.match(render([featuredApp], { developer, locale: 'ko' }).html, /<p class="hero-tagline">한국어 소개<\/p>/);
+  const noEn = { ...DEVELOPER, tagline: 'only one' };
+  assert.match(render([featuredApp], { developer: noEn }).html, /<p class="hero-tagline">only one<\/p>/);
+});
+
+test('pageHref: relative links between the language pages', () => {
+  assert.equal(pageHref(LOCALES.en, LOCALES.ko), 'ko/');
+  assert.equal(pageHref(LOCALES.ko, LOCALES.en), '../');
+});
+
+test('renderPage rejects an unknown locale', () => {
+  const { model } = render([featuredApp]);
+  assert.throws(() => renderPage(model, 'fr'), /Unknown locale: fr/);
 });
