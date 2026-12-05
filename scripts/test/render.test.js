@@ -140,7 +140,7 @@ test('english page: lang="en", no Korean wording outside project data, links to 
   // Strip the embedded JSON's Korean switch label and the Korean link text; nothing else may be Korean.
   const visible = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/>한국어</g, '><');
   assert.doesNotMatch(visible, HANGUL);
-  assert.match(html, /<a class="nav-lang" href="ko\/" hreflang="ko" lang="ko" data-lang-switch>한국어<\/a>/);
+  assert.match(html, /<a class="nav-lang" href="ko\/" hreflang="ko" lang="ko">한국어<\/a>/);
   assert.match(html, /<link rel="alternate" hreflang="ko" href="https:\/\/me\.github\.io\/ko\/" \/>/);
   assert.match(html, /<link rel="alternate" hreflang="x-default" href="https:\/\/me\.github\.io\/" \/>/);
   assert.match(html, /<link rel="canonical" href="https:\/\/me\.github\.io\/" \/>/);
@@ -152,7 +152,7 @@ test('korean page: lang="ko", Korean wording, assets one folder up, links back t
   const { model, html } = render([app], { locale: 'ko' });
   assert.match(html, /<html lang="ko">/);
   assert.match(html, /먼저 보여드리고 싶은 것들/);
-  assert.match(html, /<a class="nav-lang" href="\.\.\/" hreflang="en" lang="en" data-lang-switch>English<\/a>/);
+  assert.match(html, /<a class="nav-lang" href="\.\.\/" hreflang="en" lang="en">English<\/a>/);
   assert.match(html, /<link rel="canonical" href="https:\/\/me\.github\.io\/ko\/" \/>/);
   assert.match(html, /href="\.\.\/brand\/el-studio-mark\.svg"/);
   assert.doesNotMatch(html, /src="brand\//);

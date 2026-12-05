@@ -547,7 +547,7 @@ function renderPage(model, locale = DEFAULT_LOCALE) {
     .map(lc => `<link rel="alternate" hreflang="${LOCALES[lc].htmlLang}" href="${esc(pageUrl(lc))}" />`)
     .concat(`<link rel="alternate" hreflang="x-default" href="${esc(pageUrl(DEFAULT_LOCALE))}" />`)
     .join('\n  ');
-  const switchLink = cls => `<a class="${cls}" href="${esc(pageHref(t, other))}" hreflang="${other.htmlLang}" lang="${other.htmlLang}" data-lang-switch>${esc(t.switchLabel)}</a>`;
+  const switchLink = cls => `<a class="${cls}" href="${esc(pageHref(t, other))}" hreflang="${other.htmlLang}" lang="${other.htmlLang}">${esc(t.switchLabel)}</a>`;
 
   return `<!DOCTYPE html>
 <html lang="${t.htmlLang}">

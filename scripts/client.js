@@ -466,15 +466,6 @@
     staleEl.hidden = false;
   }
 
-  // ─── language switch: keep an open project open ───
-  document.querySelectorAll('[data-lang-switch]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      if (!/^#project\//.test(location.hash) || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      e.preventDefault();
-      location.href = a.getAttribute('href') + location.hash;
-    });
-  });
-
   hydrateTimes();
   render();
   syncHash();
