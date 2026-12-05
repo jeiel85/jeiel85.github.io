@@ -8,6 +8,7 @@
   var CAT = DATA.labels.category;
   var CHANNEL = DATA.labels.channel;
   var TESTER_GROUP = DATA.testerGroup;
+  var T = DATA.locale;
   var byId = {};
   PROJECTS.forEach(function (p) { byId[p.id] = p; });
 
@@ -20,18 +21,28 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;').replace(/'/g, '&#039;');
   }
-  function num(n) { return Number(n || 0).toLocaleString('ko-KR'); }
-  function dateDot(iso) { return iso ? iso.slice(0, 10).replace(/-/g, '.') : ''; }
+  // Fills {name} placeholders in a string from the language table.
+  function fmt(template, vars) {
+    return String(template).replace(/\{(\w+)\}/g, function (m, key) {
+      return vars && Object.prototype.hasOwnProperty.call(vars, key) ? String(vars[key]) : m;
+    });
+  }
+  function num(n) { return Number(n || 0).toLocaleString(T.numberLocale); }
+  function dateDot(iso) { return iso ? iso.slice(0, 10).replace(/-/g, T.dateSep) : ''; }
+  var relFormat = typeof Intl !== 'undefined' && Intl.RelativeTimeFormat
+    ? new Intl.RelativeTimeFormat(T.htmlLang, { numeric: 'always' })
+    : null;
   function rel(iso) {
     var diff = (Date.now() - Date.parse(iso)) / 1000;
     if (!isFinite(diff)) return '';
-    if (diff < 3600) return Math.max(1, Math.round(diff / 60)) + '분 전';
-    if (diff < 86400) return Math.round(diff / 3600) + '시간 전';
+    if (!relFormat) return dateDot(iso);
+    if (diff < 3600) return relFormat.format(-Math.max(1, Math.round(diff / 60)), 'minute');
+    if (diff < 86400) return relFormat.format(-Math.round(diff / 3600), 'hour');
     var days = Math.round(diff / 86400);
-    if (days < 31) return days + '일 전';
+    if (days < 31) return relFormat.format(-days, 'day');
     var months = Math.round(days / 30.4);
-    if (months < 12) return months + '개월 전';
-    return Math.round(months / 12) + '년 전';
+    if (months < 12) return relFormat.format(-months, 'month');
+    return relFormat.format(-Math.round(months / 12), 'year');
   }
   function hydrateTimes(root) {
     (root || document).querySelectorAll('time[data-rel]').forEach(function (t) {
@@ -42,7 +53,7 @@
 
   function badge(p) {
     if (p.channels.indexOf('play') >= 0) return '<span class="cover-badge b-play">Google Play</span>';
-    if (p.channels.indexOf('testing') >= 0) return '<span class="cover-badge b-testing">비공개 테스트</span>';
+    if (p.channels.indexOf('testing') >= 0) return '<span class="cover-badge b-testing">' + esc(T.badgeTesting) + '</span>';
     if (p.latestRelease) return '<span class="cover-badge">' + esc(p.latestRelease.tag) + '</span>';
     if (p.links.live) return '<span class="cover-badge">Live</span>';
     return '';
@@ -63,7 +74,7 @@
 
   function coverHTML(p) {
     var portrait = p.images.filter(function (i) { return i.portrait; });
-    var shots = p.images.length > 1 ? '<span class="cover-shots">스크린샷 ' + p.images.length + '</span>' : '';
+    var shots = p.images.length > 1 ? '<span class="cover-shots">' + esc(fmt(T.cardShots, { n: num(p.images.length) })) + '</span>' : '';
     if (portrait.length >= 2) {
       return '<div class="cover cover--phones">' + badge(p) + portrait.slice(0, 3).map(function (i) {
         return '<img src="' + esc(i.url) + '" alt="" loading="lazy" />';
@@ -83,12 +94,12 @@
   function cardHTML(p) {
     var meta = [langDot(p)];
     if (p.stars) meta.push('<span>★ ' + num(p.stars) + '</span>');
-    if (p.commits) meta.push('<span>커밋 ' + num(p.commits) + '</span>');
+    if (p.commits) meta.push('<span>' + esc(fmt(T.cardCommits, { n: num(p.commits) })) + '</span>');
     if (p.pushedAt) meta.push('<span title="' + dateDot(p.pushedAt) + '">' + rel(p.pushedAt) + '</span>');
     return '<a class="card cat-' + p.category + '" href="#project/' + esc(p.id) + '" data-open="' + esc(p.id) + '">'
       + coverHTML(p)
       + '<div class="card-body">'
-      + '<p class="card-kicker"><i class="cat-dot"></i>' + esc(CAT[p.category]) + (p.archived ? ' · 보관됨' : '') + '</p>'
+      + '<p class="card-kicker"><i class="cat-dot"></i>' + esc(CAT[p.category]) + (p.archived ? ' · ' + esc(T.archived) : '') + '</p>'
       + '<h3 class="card-title">' + esc(p.title) + '</h3>'
       + (p.description ? '<p class="card-desc">' + esc(p.description) + '</p>' : '')
       + '<p class="card-meta">' + meta.join('') + '</p>'
@@ -140,8 +151,8 @@
 
   function renderActive() {
     var chips = [];
-    if (state.topic) chips.push('<button type="button" class="chip-x" data-clear="topic">토픽: ' + esc(state.topic) + ' ✕</button>');
-    if (state.lang) chips.push('<button type="button" class="chip-x" data-clear="lang">언어: ' + esc(state.lang) + ' ✕</button>');
+    if (state.topic) chips.push('<button type="button" class="chip-x" data-clear="topic">' + esc(fmt(T.chipTopic, { v: state.topic })) + '</button>');
+    if (state.lang) chips.push('<button type="button" class="chip-x" data-clear="lang">' + esc(fmt(T.chipLang, { v: state.lang })) + '</button>');
     activeEl.innerHTML = chips.join('');
     activeEl.hidden = !chips.length;
   }
@@ -152,13 +163,13 @@
     var shown = list.slice(0, state.limit);
     grid.innerHTML = shown.length
       ? shown.map(cardHTML).join('')
-      : '<p class="empty">조건에 맞는 프로젝트가 없습니다. 검색어를 지우거나 다른 분류를 골라 보세요.</p>';
+      : '<p class="empty">' + esc(T.empty) + '</p>';
     countEl.textContent = list.length === PROJECTS.length
-      ? '프로젝트 ' + num(list.length) + '개'
-      : '프로젝트 ' + num(PROJECTS.length) + '개 중 ' + num(list.length) + '개';
+      ? fmt(T.countAll, { n: num(list.length) })
+      : fmt(T.countSome, { n: num(list.length), total: num(PROJECTS.length) });
     var left = list.length - shown.length;
     moreBtn.hidden = left <= 0;
-    moreBtn.textContent = '더 보기 (' + num(left) + '개 남음)';
+    moreBtn.textContent = fmt(T.moreLeft, { n: num(left) });
     renderActive();
   }
 
@@ -222,19 +233,19 @@
 
   function metricsHTML(p) {
     var rows = [];
-    if (p.play && p.play.installs) rows.push(['설치', esc(p.play.installs)]);
-    if (p.play && p.play.score) rows.push(['평점', p.play.score.toFixed(1) + ' / 5']);
-    if (p.stars) rows.push(['GitHub ★', num(p.stars)]);
-    if (p.commits) rows.push(['커밋', num(p.commits)]);
-    if (p.releases) rows.push(['릴리스', num(p.releases) + '회']);
-    if (p.latestRelease) rows.push(['최신 버전', esc(p.latestRelease.tag)]);
-    else if (p.play && p.play.version) rows.push(['최신 버전', esc(p.play.version)]);
-    if (p.workflows) rows.push(['CI 워크플로', p.workflows + '개']);
-    if (p.createdAt) rows.push(['시작', dateDot(p.createdAt)]);
-    if (p.pushedAt) rows.push(['마지막 커밋', rel(p.pushedAt)]);
-    if (p.license) rows.push(['라이선스', esc(p.license)]);
+    if (p.play && p.play.installs) rows.push([T.mInstalls, esc(p.play.installs)]);
+    if (p.play && p.play.score) rows.push([T.mRating, p.play.score.toFixed(1) + ' / 5']);
+    if (p.stars) rows.push([T.mStars, num(p.stars)]);
+    if (p.commits) rows.push([T.mCommits, num(p.commits)]);
+    if (p.releases) rows.push([T.mReleases, esc(fmt(T.mReleasesValue, { n: num(p.releases) }))]);
+    if (p.latestRelease) rows.push([T.mLatest, esc(p.latestRelease.tag)]);
+    else if (p.play && p.play.version) rows.push([T.mLatest, esc(p.play.version)]);
+    if (p.workflows) rows.push([T.mWorkflows, esc(fmt(T.mWorkflowsValue, { n: num(p.workflows) }))]);
+    if (p.createdAt) rows.push([T.mStarted, dateDot(p.createdAt)]);
+    if (p.pushedAt) rows.push([T.mLastCommit, rel(p.pushedAt)]);
+    if (p.license) rows.push([T.mLicense, esc(p.license)]);
     if (!rows.length) return '';
-    return '<dl class="metrics">' + rows.map(function (r) { return '<div><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>'; }).join('') + '</dl>';
+    return '<dl class="metrics">' + rows.map(function (r) { return '<div><dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd></div>'; }).join('') + '</dl>';
   }
 
   function langBarHTML(p) {
@@ -252,32 +263,33 @@
     var out = [];
     var android = p.platform === 'android' || p.category === 'android';
     if (p.links.optIn) {
-      out.push('<a class="btn btn-lamp" href="' + esc(p.links.optIn) + '" target="_blank" rel="noopener">테스트 참여하기</a>');
-      out.push('<a class="btn btn-ghost" href="' + esc(p.links.play) + '" target="_blank" rel="noopener">Play에서 설치</a>');
+      out.push('<a class="btn btn-lamp" href="' + esc(p.links.optIn) + '" target="_blank" rel="noopener">' + esc(T.joinTest) + '</a>');
+      out.push('<a class="btn btn-ghost" href="' + esc(p.links.play) + '" target="_blank" rel="noopener">' + esc(T.installPlay) + '</a>');
     } else if (p.links.play) {
-      out.push('<a class="btn btn-lamp" href="' + esc(p.links.play) + '" target="_blank" rel="noopener">Google Play에서 설치</a>');
+      out.push('<a class="btn btn-lamp" href="' + esc(p.links.play) + '" target="_blank" rel="noopener">' + esc(T.installGooglePlay) + '</a>');
     }
     if (p.links.live) {
-      var label = android ? '소개 페이지' : p.category === 'game' ? '바로 플레이' : p.category === 'desktop' ? '홈페이지' : '라이브 데모 열기';
-      out.push('<a class="btn ' + (out.length ? 'btn-ghost' : 'btn-lamp') + '" href="' + esc(p.links.live) + '" target="_blank" rel="noopener">' + label + '</a>');
+      var label = android ? T.liveAndroid : p.category === 'game' ? T.liveGame : p.category === 'desktop' ? T.liveDesktop : T.liveWeb;
+      out.push('<a class="btn ' + (out.length ? 'btn-ghost' : 'btn-lamp') + '" href="' + esc(p.links.live) + '" target="_blank" rel="noopener">' + esc(label) + '</a>');
     }
-    if (p.links.releases) out.push('<a class="btn btn-ghost" href="' + esc(p.links.releases) + '" target="_blank" rel="noopener">' + (p.latestRelease ? esc(p.latestRelease.tag) + ' 내려받기' : '릴리스') + '</a>');
-    if (p.links.github) out.push('<a class="btn btn-ghost" href="' + esc(p.links.github) + '" target="_blank" rel="noopener">GitHub 레포</a>');
+    if (p.links.releases) out.push('<a class="btn btn-ghost" href="' + esc(p.links.releases) + '" target="_blank" rel="noopener">' + esc(p.latestRelease ? fmt(T.download, { tag: p.latestRelease.tag }) : T.releasesLink) + '</a>');
+    if (p.links.github) out.push('<a class="btn btn-ghost" href="' + esc(p.links.github) + '" target="_blank" rel="noopener">' + esc(T.githubRepo) + '</a>');
     return out.length ? testingNote(p) + '<div class="actions">' + out.join('') + '</div>' : '';
   }
 
   // Closed testing installs need the tester group first; say so next to the buttons.
   function testingNote(p) {
     if (!p.links.optIn) return '';
-    if (!TESTER_GROUP) return '<p class="testing-note">비공개 테스트 중입니다. 초대받은 테스터 계정으로만 설치할 수 있습니다.</p>';
-    return '<p class="testing-note">비공개 테스트 중입니다. 먼저 <a href="' + esc(TESTER_GROUP.joinUrl) + '" target="_blank" rel="noopener">테스터 그룹</a>에 가입한 뒤, 같은 계정으로 테스트에 참여하면 Play에서 설치할 수 있습니다.</p>';
+    if (!TESTER_GROUP) return '<p class="testing-note">' + esc(T.testingNote) + '</p>';
+    var link = '<a href="' + esc(TESTER_GROUP.joinUrl) + '" target="_blank" rel="noopener">' + esc(T.testerGroup) + '</a>';
+    return '<p class="testing-note">' + fmt(esc(T.testingNoteGroup), { group: link }) + '</p>';
   }
 
   function galleryHTML(p) {
     if (!p.images.length) return '';
     var first = p.images[0];
     var thumbs = p.images.length > 1 ? '<div class="detail-thumbs">' + p.images.map(function (img, i) {
-      return '<button type="button" class="thumb' + (i === 0 ? ' is-active' : '') + '" data-i="' + i + '" aria-label="' + (i + 1) + '번째 이미지 보기"><img src="' + esc(img.url) + '" alt="" loading="lazy" /></button>';
+      return '<button type="button" class="thumb' + (i === 0 ? ' is-active' : '') + '" data-i="' + i + '" aria-label="' + esc(fmt(T.showImage, { n: i + 1 })) + '"><img src="' + esc(img.url) + '" alt="" loading="lazy" /></button>';
     }).join('') + '</div>' : '';
     return '<div class="detail-gallery"><div class="detail-stage' + (first.portrait ? ' detail-stage--phone' : '') + '">'
       + '<img src="' + esc(first.url) + '" alt="' + esc(first.alt) + '" /></div>' + thumbs + '</div>';
@@ -291,7 +303,7 @@
     var topics = p.topics.length ? '<div class="detail-topics">' + p.topics.map(function (t) {
       return '<button type="button" class="topic" data-filter-topic="' + esc(t) + '">' + esc(t) + '</button>';
     }).join('') + '</div>' : '';
-    dialogInner.innerHTML = '<button type="button" class="detail-close" aria-label="닫기">✕</button>'
+    dialogInner.innerHTML = '<button type="button" class="detail-close" aria-label="' + esc(T.close) + '">✕</button>'
       + galleryHTML(p)
       + '<div class="detail-body cat-' + p.category + '">'
       + '<p class="kicker"><i class="cat-dot"></i>' + esc(CAT[p.category]) + (p.repo ? ' · ' + esc(p.repo) : '') + '</p>'
@@ -377,7 +389,6 @@
   if (sky) {
     var scroller = sky.querySelector('.skyline-scroll');
     var tip = sky.querySelector('.skyline-tip');
-    var WEEKDAY = ['일', '월', '화', '수', '목', '금', '토'];
     // The newest weeks are on the right; start there on narrow screens.
     scroller.scrollLeft = scroller.scrollWidth;
     var hot = null;
@@ -389,8 +400,8 @@
       w.classList.add('is-hot');
       var d = w.getAttribute('data-d');
       var n = Number(w.getAttribute('data-n'));
-      var wd = WEEKDAY[new Date(d + 'T00:00:00Z').getUTCDay()];
-      tip.textContent = dateDot(d) + ' (' + wd + ') · ' + (n ? '기여 ' + num(n) + '회' : '불 꺼진 날');
+      var wd = new Date(d + 'T00:00:00Z').toLocaleDateString(T.htmlLang, { weekday: 'short', timeZone: 'UTC' });
+      tip.textContent = fmt(n ? T.tip : T.tipOff, { date: dateDot(d), weekday: wd, n: num(n) });
       var box = sky.getBoundingClientRect();
       var r = w.getBoundingClientRect();
       tip.style.left = (r.left + r.width / 2 - box.left) + 'px';
@@ -451,9 +462,18 @@
   var staleEl = document.getElementById('build-stale');
   var ageDays = (Date.now() - Date.parse(DATA.generatedAt)) / 86400000;
   if (staleEl && ageDays > STALE_DAYS) {
-    staleEl.textContent = '자동 갱신이 ' + Math.floor(ageDays) + '일째 멈춰 있습니다. 위 숫자는 마지막 빌드 시점 기준입니다.';
+    staleEl.textContent = fmt(T.stale, { n: num(Math.floor(ageDays)) });
     staleEl.hidden = false;
   }
+
+  // ─── language switch: keep an open project open ───
+  document.querySelectorAll('[data-lang-switch]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (!/^#project\//.test(location.hash) || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      location.href = a.getAttribute('href') + location.hash;
+    });
+  });
 
   hydrateTimes();
   render();
