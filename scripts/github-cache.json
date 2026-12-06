@@ -1,162 +1,69 @@
 {
- "fetchedAt": "2026-12-05T15:23:43.633Z",
+ "fetchedAt": "2026-12-06T01:55:20.742Z",
  "repos": [
   {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
    "stars": 0,
    "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-05T15:23:22Z",
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2026-12-06T00:18:25Z",
    "archived": false,
-   "sizeKb": 18799,
-   "license": null,
-   "primaryLanguage": "HTML",
+   "sizeKb": 3904,
+   "license": "MIT",
+   "primaryLanguage": "C#",
    "languages": [
     {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 458107
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2813279
     },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 132468
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32075
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 153,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
-   "name": "doran",
-   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
-   "url": "https://github.com/jeiel85/doran",
-   "homepage": "https://jeiel85.github.io/doran/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-17T11:37:58Z",
-   "pushedAt": "2026-12-05T15:16:47Z",
-   "archived": false,
-   "sizeKb": 20926,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 1326607
-    },
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 158216
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 85522
+     "bytes": 1377858
     },
     {
      "name": "PowerShell",
      "color": "#012456",
-     "bytes": 17804
+     "bytes": 75491
     },
     {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 15814
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 15646
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 15158
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 464
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4363
     }
    ],
    "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
     "android",
-    "budget",
-    "cloudflare-workers",
-    "family",
     "jetpack-compose",
     "kotlin",
-    "cloudflare-d1",
-    "end-to-end-encryption",
-    "expense-tracker",
-    "family-sharing",
-    "firebase-cloud-messaging",
-    "household-budget",
-    "korean",
-    "notification-listener",
-    "personal-finance",
-    "privacy",
-    "qr-code",
-    "self-update",
-    "sms-parser"
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
    ],
-   "releases": 25,
+   "releases": 105,
    "latestRelease": {
-    "tag": "v0.3.22",
-    "date": "2026-12-05T14:18:44Z",
-    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.22"
+    "tag": "v0.66.0",
+    "date": "2026-12-06T00:27:39Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.66.0"
    },
-   "commits": 120,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
-     "alt": "홈"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
-     "alt": "달력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
-     "alt": "통계"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
-     "alt": "자산"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
-     "alt": "입력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
-     "alt": "시작"
-    }
-   ],
-   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
+   "commits": 197,
+   "workflows": 5,
+   "images": [],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
    "name": "markleaf-android",
@@ -166,9 +73,9 @@
    "stars": 163,
    "forks": 18,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-05T14:39:33Z",
+   "pushedAt": "2026-12-06T00:14:20Z",
    "archived": false,
-   "sizeKb": 112688,
+   "sizeKb": 112801,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -228,6 +135,191 @@
     }
    ],
    "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "mvp-list",
+   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2026-12-05T17:05:35Z",
+   "archived": false,
+   "sizeKb": 113,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 8897
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 6,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 새벽 MVP 봇(nightly-mvp)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-06 02:05 KST"
+  },
+  {
+   "name": "doran",
+   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
+   "url": "https://github.com/jeiel85/doran",
+   "homepage": "https://jeiel85.github.io/doran/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-17T11:37:58Z",
+   "pushedAt": "2026-12-05T16:19:58Z",
+   "archived": false,
+   "sizeKb": 21176,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1339714
+    },
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 168375
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 85522
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 15814
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 15646
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 15158
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 464
+    }
+   ],
+   "topics": [
+    "android",
+    "budget",
+    "cloudflare-workers",
+    "family",
+    "jetpack-compose",
+    "kotlin",
+    "cloudflare-d1",
+    "end-to-end-encryption",
+    "expense-tracker",
+    "family-sharing",
+    "firebase-cloud-messaging",
+    "household-budget",
+    "korean",
+    "notification-listener",
+    "personal-finance",
+    "privacy",
+    "qr-code",
+    "self-update",
+    "sms-parser"
+   ],
+   "releases": 26,
+   "latestRelease": {
+    "tag": "v0.3.23",
+    "date": "2026-12-05T16:19:58Z",
+    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.23"
+   },
+   "commits": 122,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
+     "alt": "홈"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
+     "alt": "달력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
+     "alt": "통계"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
+     "alt": "자산"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
+     "alt": "입력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
+     "alt": "시작"
+    }
+   ],
+   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-05T15:24:37Z",
+   "archived": false,
+   "sizeKb": 19174,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 936780
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 154,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "badasugi",
@@ -451,34 +543,6 @@
     }
    ],
    "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
-   "name": "mvp-list",
-   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-05T08:06:48Z",
-   "archived": false,
-   "sizeKb": 113,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 8897
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 5,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 새벽 MVP 봇(nightly-mvp)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-05 17:06 KST"
   },
   {
    "name": "caduceus-android",
@@ -727,70 +791,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": "이름이나 짧은 문구를 입력하면 뜨개·십자수용 픽셀 도안과 단별 코 안내를 만들어 주는 브라우저 도구입니다. 설치, 로그인, 인터넷 연결 없이 동작하고 데이터는 이 기기의 브라우저 저장소에만 남습니다."
-  },
-  {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-03T14:06:06Z",
-   "archived": false,
-   "sizeKb": 3591,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2753398
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1343569
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 73765
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4363
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 104,
-   "latestRelease": {
-    "tag": "v0.65.5",
-    "date": "2026-12-03T14:15:21Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.65.5"
-   },
-   "commits": 163,
-   "workflows": 5,
-   "images": [],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
    "name": "veritas-bible-android",
@@ -10780,37 +10780,9 @@
  ],
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
-  "followers": 19,
-  "total": 14437,
+  "followers": 18,
+  "total": 14489,
   "days": [
-   {
-    "date": "2025-11-30",
-    "count": 0
-   },
-   {
-    "date": "2025-12-01",
-    "count": 0
-   },
-   {
-    "date": "2025-12-02",
-    "count": 0
-   },
-   {
-    "date": "2025-12-03",
-    "count": 0
-   },
-   {
-    "date": "2025-12-04",
-    "count": 0
-   },
-   {
-    "date": "2025-12-05",
-    "count": 0
-   },
-   {
-    "date": "2025-12-06",
-    "count": 0
-   },
    {
     "date": "2025-12-07",
     "count": 0
@@ -12266,6 +12238,10 @@
    {
     "date": "2026-12-05",
     "count": 103
+   },
+   {
+    "date": "2026-12-06",
+    "count": 52
    }
   ]
  }
