@@ -1,6 +1,402 @@
 {
- "fetchedAt": "2026-12-06T01:55:20.742Z",
+ "fetchedAt": "2026-12-07T02:06:48.605Z",
  "repos": [
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 163,
+   "forks": 18,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2026-12-07T02:00:22Z",
+   "archived": false,
+   "sizeKb": 113482,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3280911
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 91524
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 162,
+   "latestRelease": {
+    "tag": "v2.76.0",
+    "date": "2026-12-03T13:04:06Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.76.0"
+   },
+   "commits": 1346,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "badasugi",
+   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
+   "url": "https://github.com/jeiel85/badasugi",
+   "homepage": "https://jeiel85.github.io/badasugi/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-12T09:49:33Z",
+   "pushedAt": "2026-12-07T01:24:42Z",
+   "archived": false,
+   "sizeKb": 8887,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
+   "languages": [
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 1380929
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 312487
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 192662
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 86059
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 63489
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 15003
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6302
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1322
+    }
+   ],
+   "topics": [
+    "dictation",
+    "korean",
+    "meeting-notes",
+    "onnx",
+    "rust",
+    "silero-vad",
+    "speaker-diarization",
+    "speech-to-text",
+    "stt",
+    "tauri",
+    "transcription",
+    "tray-app",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+   ],
+   "releases": 56,
+   "latestRelease": {
+    "tag": "v0.5.0",
+    "date": "2026-12-05T13:10:06Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.5.0"
+   },
+   "commits": 82,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
+     "alt": "받아쓰기 화면 (어두운 테마)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
+     "alt": "받아쓰기 화면 (밝은 테마)"
+    }
+   ],
+   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+  },
+  {
+   "name": "caduceus-android",
+   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
+   "url": "https://github.com/jeiel85/caduceus-android",
+   "homepage": "https://jeiel85.github.io/caduceus-android/",
+   "stars": 3,
+   "forks": 0,
+   "createdAt": "2026-11-27T16:45:30Z",
+   "pushedAt": "2026-12-07T01:08:55Z",
+   "archived": false,
+   "sizeKb": 14009,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1059743
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 106500
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1660
+    }
+   ],
+   "topics": [
+    "agent-console",
+    "ai-agent",
+    "android",
+    "android-app",
+    "hermes-agent",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "material3",
+    "mobile-client",
+    "nous-research",
+    "self-hosted",
+    "ssh-tunnel",
+    "tailscale"
+   ],
+   "releases": 39,
+   "latestRelease": {
+    "tag": "v0.19.1",
+    "date": "2026-12-07T01:04:14Z",
+    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.19.1"
+   },
+   "commits": 105,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
+     "alt": "Home"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
+     "alt": "Chat"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
+     "alt": "Approval"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
+     "alt": "Automations"
+    }
+   ],
+   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
+  },
+  {
+   "name": "mvp-list",
+   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2026-12-06T17:11:40Z",
+   "archived": false,
+   "sizeKb": 117,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 8897
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 7,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 새벽 MVP 봇(nightly-mvp)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-07 02:11 KST"
+  },
+  {
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-12-06T09:15:30Z",
+   "archived": false,
+   "sizeKb": 4419,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2522849
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 525356
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 51672
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 289,
+   "latestRelease": {
+    "tag": "v1.79.0",
+    "date": "2026-12-06T09:18:24Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.79.0"
+   },
+   "commits": 726,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-06T03:58:55Z",
+   "archived": false,
+   "sizeKb": 74,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-06T01:56:29Z",
+   "archived": false,
+   "sizeKb": 19413,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 935363
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 155,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
   {
    "name": "homebase",
    "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
@@ -64,105 +460,6 @@
    "workflows": 5,
    "images": [],
    "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
-  },
-  {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 163,
-   "forks": 18,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-06T00:14:20Z",
-   "archived": false,
-   "sizeKb": 112801,
-   "license": "Apache-2.0",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 3212713
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 91524
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
-    }
-   ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 162,
-   "latestRelease": {
-    "tag": "v2.76.0",
-    "date": "2026-12-03T13:04:06Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.76.0"
-   },
-   "commits": 1289,
-   "workflows": 5,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
-    }
-   ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
-  },
-  {
-   "name": "mvp-list",
-   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-05T17:05:35Z",
-   "archived": false,
-   "sizeKb": 113,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 8897
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 6,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 새벽 MVP 봇(nightly-mvp)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-06 02:05 KST"
   },
   {
    "name": "doran",
@@ -277,143 +574,6 @@
    "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
   },
   {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-05T15:24:37Z",
-   "archived": false,
-   "sizeKb": 19174,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 936780
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 154,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
-   "name": "badasugi",
-   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
-   "url": "https://github.com/jeiel85/badasugi",
-   "homepage": "https://jeiel85.github.io/badasugi/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-12-05T13:10:06Z",
-   "archived": false,
-   "sizeKb": 8429,
-   "license": "MIT",
-   "primaryLanguage": "Rust",
-   "languages": [
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 1373448
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 305864
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 192662
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 85927
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 62888
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 15003
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6302
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1322
-    }
-   ],
-   "topics": [
-    "dictation",
-    "korean",
-    "meeting-notes",
-    "onnx",
-    "rust",
-    "silero-vad",
-    "speaker-diarization",
-    "speech-to-text",
-    "stt",
-    "tauri",
-    "transcription",
-    "tray-app",
-    "whisper",
-    "whisper-cpp",
-    "windows"
-   ],
-   "releases": 56,
-   "latestRelease": {
-    "tag": "v0.5.0",
-    "date": "2026-12-05T13:10:06Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.5.0"
-   },
-   "commits": 80,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
-     "alt": "받아쓰기 화면 (어두운 테마)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
-     "alt": "받아쓰기 화면 (밝은 테마)"
-    }
-   ],
-   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
-  },
-  {
    "name": "zephyr-sky-android",
    "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
    "url": "https://github.com/jeiel85/zephyr-sky-android",
@@ -479,144 +639,6 @@
     }
    ],
    "excerpt": "Zephyr Sky는 도시명 검색 또는 선택형 현재 위치로 실시간 날씨, 시간별 예보, 대기질 정보를 정제된 그라데이션 UI에 담아 보여주는 Android 날씨 앱입니다. Kotlin, Jetpack Compose, Material 3 기반으로 작성되었고, Open-Meteo의 무료 API를 사용합니다."
-  },
-  {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-12-05T09:19:02Z",
-   "archived": false,
-   "sizeKb": 7728,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2256913
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 435182
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 47762
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 287,
-   "latestRelease": {
-    "tag": "v1.77.0",
-    "date": "2026-12-05T09:16:45Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.77.0"
-   },
-   "commits": 677,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
-   "name": "caduceus-android",
-   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
-   "url": "https://github.com/jeiel85/caduceus-android",
-   "homepage": "https://jeiel85.github.io/caduceus-android/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-27T16:45:30Z",
-   "pushedAt": "2026-12-05T07:20:16Z",
-   "archived": false,
-   "sizeKb": 13750,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1034176
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 106500
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1660
-    }
-   ],
-   "topics": [
-    "agent-console",
-    "ai-agent",
-    "android",
-    "android-app",
-    "hermes-agent",
-    "jetpack-compose",
-    "kotlin",
-    "llm",
-    "material3",
-    "mobile-client",
-    "nous-research",
-    "self-hosted",
-    "ssh-tunnel",
-    "tailscale"
-   ],
-   "releases": 37,
-   "latestRelease": {
-    "tag": "v0.18.1",
-    "date": "2026-12-05T06:06:54Z",
-    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.18.1"
-   },
-   "commits": 92,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
-     "alt": "Home"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
-     "alt": "Chat"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
-     "alt": "Approval"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
-     "alt": "Automations"
-    }
-   ],
-   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
   },
   {
    "name": "mvp-parallax-photo-studio",
@@ -731,28 +753,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": "피아노 입문자를 위한 60초 악보 읽기 스프린트입니다. 화면의 큰 오선보에 표시된 음을 읽고, 화면 건반이나 컴퓨터 키보드로 눌러 정확도를 측정합니다. 빌드 단계도, npm 패키지도, 외부 요청도 없습니다. app/ 폴더를 정적 파일 서버로 열기만 하면 됩니다."
-  },
-  {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-05T04:24:39Z",
-   "archived": false,
-   "sizeKb": 74,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
   },
   {
    "name": "mvp-knit-chart-studio",
@@ -1585,7 +1585,7 @@
    "description": "Offline-first Android mesh chat with Wi-Fi local discovery, E2EE payloads, and multi-hop relay simulation.",
    "url": "https://github.com/jeiel85/offline-chat",
    "homepage": "https://jeiel85.github.io/offline-chat/",
-   "stars": 0,
+   "stars": 1,
    "forks": 1,
    "createdAt": "2026-07-09T05:51:56Z",
    "pushedAt": "2026-12-03T07:35:54Z",
@@ -9519,7 +9519,7 @@
    "description": "End-to-end encrypted offline P2P emergency messaging for Android. BLE mesh. No internet required. HPKE + Ed25519. BPv7. Rust core + Kotlin.",
    "url": "https://github.com/jeiel85/disaster-mesh",
    "homepage": "https://jeiel85.github.io/disaster-mesh/",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "createdAt": "2026-06-25T07:35:28Z",
    "pushedAt": "2026-07-24T06:05:23Z",
@@ -9818,7 +9818,7 @@
    "description": "Elixir/OTP disaster BLE mesh DTN routing simulator",
    "url": "https://github.com/jeiel85/mesh-sim",
    "homepage": "https://jeiel85.github.io/mesh-sim/",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "createdAt": "2026-06-26T16:37:00Z",
    "pushedAt": "2026-06-27T14:18:44Z",
@@ -10781,7 +10781,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 18,
-  "total": 14489,
+  "total": 14633,
   "days": [
    {
     "date": "2025-12-07",
@@ -12109,7 +12109,7 @@
    },
    {
     "date": "2026-11-03",
-    "count": 127
+    "count": 124
    },
    {
     "date": "2026-11-04",
@@ -12229,19 +12229,23 @@
    },
    {
     "date": "2026-12-03",
-    "count": 489
+    "count": 495
    },
    {
     "date": "2026-12-04",
-    "count": 26
+    "count": 33
    },
    {
     "date": "2026-12-05",
-    "count": 103
+    "count": 113
    },
    {
     "date": "2026-12-06",
-    "count": 52
+    "count": 158
+   },
+   {
+    "date": "2026-12-07",
+    "count": 18
    }
   ]
  }
