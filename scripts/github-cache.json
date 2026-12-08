@@ -1,29 +1,371 @@
 {
- "fetchedAt": "2026-12-07T02:06:48.605Z",
+ "fetchedAt": "2026-12-08T06:55:10.887Z",
  "repos": [
+  {
+   "name": "badasugi",
+   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
+   "url": "https://github.com/jeiel85/badasugi",
+   "homepage": "https://jeiel85.github.io/badasugi/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-12T09:49:33Z",
+   "pushedAt": "2026-12-08T06:54:34Z",
+   "archived": false,
+   "sizeKb": 10217,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
+   "languages": [
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 1401506
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 314420
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 263699
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 86317
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 64050
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 19613
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6302
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1322
+    }
+   ],
+   "topics": [
+    "dictation",
+    "korean",
+    "meeting-notes",
+    "onnx",
+    "rust",
+    "silero-vad",
+    "speaker-diarization",
+    "speech-to-text",
+    "stt",
+    "tauri",
+    "transcription",
+    "tray-app",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+   ],
+   "releases": 60,
+   "latestRelease": {
+    "tag": "v0.7.2",
+    "date": "2026-12-08T05:49:44Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.7.2"
+   },
+   "commits": 90,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
+     "alt": "받아쓰기 화면 (어두운 테마)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
+     "alt": "받아쓰기 화면 (밝은 테마)"
+    }
+   ],
+   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+  },
+  {
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2026-12-08T04:06:08Z",
+   "archived": false,
+   "sizeKb": 4391,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2792311
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1375154
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 75466
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4363
+    }
+   ],
+   "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
+   ],
+   "releases": 107,
+   "latestRelease": {
+    "tag": "v0.67.0",
+    "date": "2026-12-08T04:14:10Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.67.0"
+   },
+   "commits": 202,
+   "workflows": 5,
+   "images": [],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
+  {
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-12-08T03:44:10Z",
+   "archived": false,
+   "sizeKb": 5969,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2492879
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 523255
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 51672
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 292,
+   "latestRelease": {
+    "tag": "v1.80.0",
+    "date": "2026-12-08T03:48:27Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.80.0"
+   },
+   "commits": 737,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
+  {
+   "name": "mvp-list",
+   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2026-12-08T03:16:08Z",
+   "archived": false,
+   "sizeKb": 272,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13488
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 15,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-08 12:16 KST"
+  },
+  {
+   "name": "find-my-wife-phone",
+   "description": "포너디 — “폰 어디?” 소파 밑 폰도 버튼 한 번에. 무음·방해 금지여도 울리고, 찾으면 원래대로. 받는 사람이 거절할 수 있는 가족용 Android 앱 (E2E 암호화, Cloudflare Worker + FCM)",
+   "url": "https://github.com/jeiel85/find-my-wife-phone",
+   "homepage": "https://jeiel85.github.io/find-my-wife-phone/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-15T06:18:39Z",
+   "pushedAt": "2026-12-08T02:01:39Z",
+   "archived": false,
+   "sizeKb": 5098,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 409400
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 43162
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 31021
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 11573
+    }
+   ],
+   "topics": [
+    "android",
+    "cloudflare-workers",
+    "do-not-disturb",
+    "end-to-end-encryption",
+    "family",
+    "find-my-phone",
+    "firebase-cloud-messaging",
+    "jetpack-compose",
+    "korean",
+    "kotlin",
+    "privacy",
+    "qr-code"
+   ],
+   "releases": 15,
+   "latestRelease": {
+    "tag": "v0.6.0",
+    "date": "2026-12-08T02:01:39Z",
+    "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v0.6.0"
+   },
+   "commits": 78,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/home.webp",
+     "alt": "홈: 울리기 버튼"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/ringing.webp",
+     "alt": "단계별 진행 상황"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/countdown.webp",
+     "alt": "10초 거절 창"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/found-me.webp",
+     "alt": "여기 있어요"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/map.webp",
+     "alt": "위치 지도"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/history.webp",
+     "alt": "기록"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/empty.webp",
+     "alt": "처음 화면"
+    }
+   ],
+   "excerpt": "“폰 어디?” — 소파 밑에 있어도, 버튼 한 번이면 울려요. 무음·방해 금지여도 크게 울리고, 찾으면 소리 설정이 원래대로 돌아가는 가족용 Android 앱."
+  },
   {
    "name": "markleaf-android",
    "description": "A lightweight, local-first Markdown note app for Android.",
    "url": "https://github.com/jeiel85/markleaf-android",
    "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 163,
-   "forks": 18,
+   "stars": 164,
+   "forks": 19,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-07T02:00:22Z",
+   "pushedAt": "2026-12-08T00:33:25Z",
    "archived": false,
-   "sizeKb": 113482,
+   "sizeKb": 114756,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 3280911
+     "bytes": 3281606
     },
     {
      "name": "PowerShell",
      "color": "#012456",
-     "bytes": 91524
+     "bytes": 92268
     },
     {
      "name": "Python",
@@ -58,7 +400,7 @@
     "date": "2026-12-03T13:04:06Z",
     "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.76.0"
    },
-   "commits": 1346,
+   "commits": 1352,
    "workflows": 5,
    "images": [
     {
@@ -73,96 +415,151 @@
    "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
-   "name": "badasugi",
-   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
-   "url": "https://github.com/jeiel85/badasugi",
-   "homepage": "https://jeiel85.github.io/badasugi/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-12-07T01:24:42Z",
+   "name": "flux-hourglass-android",
+   "description": "Ultra-minimalist particle-physics hourglass timer for Android. Real sand falls and slumps under the device's own gravity. Black-and-white, no network, no analytics, no ads.",
+   "url": "https://github.com/jeiel85/flux-hourglass-android",
+   "homepage": "https://jeiel85.github.io/flux-hourglass-android/",
+   "stars": 16,
+   "forks": 2,
+   "createdAt": "2026-05-27T08:36:10Z",
+   "pushedAt": "2026-12-07T05:09:07Z",
    "archived": false,
-   "sizeKb": 8887,
-   "license": "MIT",
-   "primaryLanguage": "Rust",
+   "sizeKb": 15922,
+   "license": null,
+   "primaryLanguage": "Kotlin",
    "languages": [
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 1380929
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 312487
-    },
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 192662
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 86059
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 63489
+     "bytes": 143348
     },
     {
      "name": "PowerShell",
      "color": "#012456",
-     "bytes": 15003
+     "bytes": 30127
     },
     {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6302
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 18830
     },
     {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1322
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 16058
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 3079
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 2489
     }
    ],
    "topics": [
-    "dictation",
-    "korean",
-    "meeting-notes",
-    "onnx",
-    "rust",
-    "silero-vad",
-    "speaker-diarization",
-    "speech-to-text",
-    "stt",
-    "tauri",
-    "transcription",
-    "tray-app",
-    "whisper",
-    "whisper-cpp",
-    "windows"
+    "accelerometer",
+    "android",
+    "android-app",
+    "canvas",
+    "compose",
+    "focus-timer",
+    "hourglass",
+    "jetpack-compose",
+    "kotlin",
+    "meditation-app",
+    "minimalism",
+    "no-tracking",
+    "open-source",
+    "particle-physics",
+    "pomodoro",
+    "privacy-friendly",
+    "timer"
    ],
-   "releases": 56,
+   "releases": 12,
    "latestRelease": {
-    "tag": "v0.5.0",
-    "date": "2026-12-05T13:10:06Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.5.0"
+    "tag": "v1.11.0",
+    "date": "2026-12-07T05:14:50Z",
+    "url": "https://github.com/jeiel85/flux-hourglass-android/releases/tag/v1.11.0"
    },
-   "commits": 82,
-   "workflows": 0,
+   "commits": 35,
+   "workflows": 4,
    "images": [
     {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
-     "alt": "받아쓰기 화면 (어두운 테마)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
-     "alt": "받아쓰기 화면 (밝은 테마)"
+     "url": "https://raw.githubusercontent.com/jeiel85/flux-hourglass-android/main/docs/assets/setup.png",
+     "alt": "Flux Hourglass setup screen"
     }
    ],
-   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+   "excerpt": "An ultra-minimalist particle-physics hourglass timer — for Android and the web. Pure black-and-white, no analytics, no ads."
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-07T04:18:27Z",
+   "archived": false,
+   "sizeKb": 74,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-07T02:07:49Z",
+   "archived": false,
+   "sizeKb": 19530,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 935492
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 156,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "caduceus-android",
@@ -237,229 +634,6 @@
     }
    ],
    "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
-  },
-  {
-   "name": "mvp-list",
-   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-06T17:11:40Z",
-   "archived": false,
-   "sizeKb": 117,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 8897
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 7,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 새벽 MVP 봇(nightly-mvp)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-07 02:11 KST"
-  },
-  {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-12-06T09:15:30Z",
-   "archived": false,
-   "sizeKb": 4419,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2522849
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 525356
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 51672
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 289,
-   "latestRelease": {
-    "tag": "v1.79.0",
-    "date": "2026-12-06T09:18:24Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.79.0"
-   },
-   "commits": 726,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-06T03:58:55Z",
-   "archived": false,
-   "sizeKb": 74,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-06T01:56:29Z",
-   "archived": false,
-   "sizeKb": 19413,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 935363
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 155,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-06T00:18:25Z",
-   "archived": false,
-   "sizeKb": 3904,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2813279
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1377858
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 75491
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4363
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 105,
-   "latestRelease": {
-    "tag": "v0.66.0",
-    "date": "2026-12-06T00:27:39Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.66.0"
-   },
-   "commits": 197,
-   "workflows": 5,
-   "images": [],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)·Tailscale·Cloudflare Tunnel(outbound) 중 되는 경로로 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
    "name": "doran",
@@ -2381,7 +2555,7 @@
    "url": "https://github.com/jeiel85/eiketsuden-reloaded",
    "homepage": "https://jeiel85.github.io/eiketsuden-reloaded/",
    "stars": 5,
-   "forks": 0,
+   "forks": 1,
    "createdAt": "2026-09-26T11:15:29Z",
    "pushedAt": "2026-12-03T05:07:37Z",
    "archived": false,
@@ -3568,86 +3742,6 @@
    "excerpt": "폰 카메라로 상대를 비추고, 화면을 터치해 쏘는 설치 없는 AR 슈팅 게임"
   },
   {
-   "name": "flux-hourglass-android",
-   "description": "Ultra-minimalist particle-physics hourglass timer for Android. Real sand falls and slumps under the device's own gravity. Black-and-white, no network, no analytics, no ads.",
-   "url": "https://github.com/jeiel85/flux-hourglass-android",
-   "homepage": "https://jeiel85.github.io/flux-hourglass-android/",
-   "stars": 16,
-   "forks": 2,
-   "createdAt": "2026-05-27T08:36:10Z",
-   "pushedAt": "2026-12-02T23:57:54Z",
-   "archived": false,
-   "sizeKb": 15808,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 143348
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 30127
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 18830
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 4635
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 3079
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 2489
-    }
-   ],
-   "topics": [
-    "accelerometer",
-    "android",
-    "android-app",
-    "canvas",
-    "compose",
-    "focus-timer",
-    "hourglass",
-    "jetpack-compose",
-    "kotlin",
-    "meditation-app",
-    "minimalism",
-    "no-tracking",
-    "open-source",
-    "particle-physics",
-    "pomodoro",
-    "privacy-friendly",
-    "timer"
-   ],
-   "releases": 11,
-   "latestRelease": {
-    "tag": "v1.10.0",
-    "date": "2026-08-10T14:07:41Z",
-    "url": "https://github.com/jeiel85/flux-hourglass-android/releases/tag/v1.10.0"
-   },
-   "commits": 32,
-   "workflows": 4,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/flux-hourglass-android/main/docs/assets/setup.png",
-     "alt": "Flux Hourglass setup screen"
-    }
-   ],
-   "excerpt": "An ultra-minimalist particle-physics hourglass timer — for Android and the web. Pure black-and-white, no analytics, no ads."
-  },
-  {
    "name": "habitbridge-android",
    "description": "🌉 HabitBridge: Intentional Friction & Micro-Swap — 차단 대신 1분 스트레칭·단어·메모·감정 체크인으로 스왑하는 로컬 우선 안드로이드 스크린타임 앱 설계서(PRD/SDD v1.1) + 정책 엔진·개입 UX를 체험하는 브라우저 폰 시뮬레이터 | Don't just block dopamine, swap it: local-first screen-time app design + web prototype",
    "url": "https://github.com/jeiel85/habitbridge-android",
@@ -3865,100 +3959,6 @@
     }
    ],
    "excerpt": "폰에서 바로 하는 3D 드리프트 레이싱 1:1 대결 게임. 모바일 우선으로 설계했고, 브라우저·홈 화면 설치(PWA)·Android 앱(APK)으로 실행돼요. 엄지 두 개로 코너에서 미끄러지며 니트로를 모으고, AI 라이벌을 꺾으세요."
-  },
-  {
-   "name": "find-my-wife-phone",
-   "description": "포너디 — “폰 어디?” 소파 밑 폰도 버튼 한 번에. 무음·방해 금지여도 울리고, 찾으면 원래대로. 받는 사람이 거절할 수 있는 가족용 Android 앱 (E2E 암호화, Cloudflare Worker + FCM)",
-   "url": "https://github.com/jeiel85/find-my-wife-phone",
-   "homepage": "https://jeiel85.github.io/find-my-wife-phone/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-15T06:18:39Z",
-   "pushedAt": "2026-12-02T23:57:30Z",
-   "archived": false,
-   "sizeKb": 4982,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 392942
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 43162
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 30265
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 11573
-    }
-   ],
-   "topics": [
-    "android",
-    "cloudflare-workers",
-    "do-not-disturb",
-    "end-to-end-encryption",
-    "family",
-    "find-my-phone",
-    "firebase-cloud-messaging",
-    "jetpack-compose",
-    "korean",
-    "kotlin",
-    "privacy",
-    "qr-code"
-   ],
-   "releases": 14,
-   "latestRelease": {
-    "tag": "v0.5.2",
-    "date": "2026-11-22T11:15:33Z",
-    "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v0.5.2"
-   },
-   "commits": 73,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/home.webp",
-     "alt": "홈: 울리기 버튼"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/ringing.webp",
-     "alt": "단계별 진행 상황"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/countdown.webp",
-     "alt": "10초 거절 창"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/found-me.webp",
-     "alt": "여기 있어요"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/map.webp",
-     "alt": "위치 지도"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/history.webp",
-     "alt": "기록"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/empty.webp",
-     "alt": "처음 화면"
-    }
-   ],
-   "excerpt": "“폰 어디?” — 소파 밑에 있어도, 버튼 한 번이면 울려요. 무음·방해 금지여도 크게 울리고, 찾으면 소리 설정이 원래대로 돌아가는 가족용 Android 앱."
   },
   {
    "name": "my-farm-flutter",
@@ -10781,7 +10781,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 18,
-  "total": 14633,
+  "total": 14809,
   "days": [
    {
     "date": "2025-12-07",
@@ -12109,11 +12109,11 @@
    },
    {
     "date": "2026-11-03",
-    "count": 124
+    "count": 123
    },
    {
     "date": "2026-11-04",
-    "count": 84
+    "count": 80
    },
    {
     "date": "2026-11-05",
@@ -12241,11 +12241,15 @@
    },
    {
     "date": "2026-12-06",
-    "count": 158
+    "count": 162
    },
    {
     "date": "2026-12-07",
-    "count": 18
+    "count": 124
+   },
+   {
+    "date": "2026-12-08",
+    "count": 71
    }
   ]
  }
