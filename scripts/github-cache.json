@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-11T10:40:11.671Z",
+ "fetchedAt": "2026-12-12T10:46:56.908Z",
  "repos": [
   {
    "name": "mvp-list",
@@ -9,9 +9,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-11T09:16:53Z",
+   "pushedAt": "2026-12-12T09:13:48Z",
    "archived": false,
-   "sizeKb": 577,
+   "sizeKb": 657,
    "license": null,
    "primaryLanguage": "Python",
    "languages": [
@@ -24,10 +24,10 @@
    "topics": [],
    "releases": 0,
    "latestRelease": null,
-   "commits": 25,
+   "commits": 28,
    "workflows": 0,
    "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-11 18:16 KST"
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-12 18:13 KST"
   },
   {
    "name": "markleaf-android",
@@ -37,16 +37,16 @@
    "stars": 167,
    "forks": 19,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-11T06:03:58Z",
+   "pushedAt": "2026-12-12T01:10:24Z",
    "archived": false,
-   "sizeKb": 114002,
+   "sizeKb": 114055,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 3341410
+     "bytes": 3343685
     },
     {
      "name": "PowerShell",
@@ -86,7 +86,7 @@
     "date": "2026-12-10T01:49:33Z",
     "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.77.0"
    },
-   "commits": 1378,
+   "commits": 1380,
    "workflows": 5,
    "images": [
     {
@@ -99,6 +99,73 @@
     }
    ],
    "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-11T12:03:41Z",
+   "archived": false,
+   "sizeKb": 62,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-11T10:41:17Z",
+   "archived": false,
+   "sizeKb": 15841,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 941716
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 160,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "oci-compute-tray",
@@ -229,73 +296,6 @@
    "workflows": 5,
    "images": [],
    "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
-  },
-  {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-10T11:18:04Z",
-   "archived": false,
-   "sizeKb": 62,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-10T09:05:57Z",
-   "archived": false,
-   "sizeKb": 19892,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 938667
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 159,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "doran",
@@ -783,7 +783,7 @@
    "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
    "url": "https://github.com/jeiel85/caduceus-android",
    "homepage": "https://jeiel85.github.io/caduceus-android/",
-   "stars": 3,
+   "stars": 4,
    "forks": 0,
    "createdAt": "2026-11-27T16:45:30Z",
    "pushedAt": "2026-12-07T01:08:55Z",
@@ -10886,7 +10886,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 15087,
+  "total": 15098,
   "days": [
    {
     "date": "2025-12-07",
@@ -12366,7 +12366,11 @@
    },
    {
     "date": "2026-12-11",
-    "count": 32
+    "count": 37
+   },
+   {
+    "date": "2026-12-12",
+    "count": 6
    }
   ]
  }
