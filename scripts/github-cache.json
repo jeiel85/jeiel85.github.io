@@ -1,6 +1,70 @@
 {
- "fetchedAt": "2026-12-12T10:46:56.908Z",
+ "fetchedAt": "2026-12-13T08:55:07.082Z",
  "repos": [
+  {
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2026-12-13T06:57:59Z",
+   "archived": false,
+   "sizeKb": 4780,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2918299
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1450920
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 75466
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4363
+    }
+   ],
+   "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
+   ],
+   "releases": 117,
+   "latestRelease": {
+    "tag": "v0.74.0",
+    "date": "2026-12-11T02:05:31Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.74.0"
+   },
+   "commits": 239,
+   "workflows": 5,
+   "images": [],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
   {
    "name": "mvp-list",
    "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
@@ -9,9 +73,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-12T09:13:48Z",
+   "pushedAt": "2026-12-13T03:15:31Z",
    "archived": false,
-   "sizeKb": 657,
+   "sizeKb": 702,
    "license": null,
    "primaryLanguage": "Python",
    "languages": [
@@ -24,10 +88,10 @@
    "topics": [],
    "releases": 0,
    "latestRelease": null,
-   "commits": 28,
+   "commits": 30,
    "workflows": 0,
    "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-12 18:13 KST"
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-13 12:15 KST"
   },
   {
    "name": "markleaf-android",
@@ -37,9 +101,9 @@
    "stars": 167,
    "forks": 19,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-12T01:10:24Z",
+   "pushedAt": "2026-12-12T20:59:24Z",
    "archived": false,
-   "sizeKb": 114055,
+   "sizeKb": 114056,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -108,7 +172,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-11T12:03:41Z",
+   "pushedAt": "2026-12-12T12:20:04Z",
    "archived": false,
    "sizeKb": 62,
    "license": null,
@@ -130,16 +194,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-11T10:41:17Z",
+   "pushedAt": "2026-12-12T10:47:58Z",
    "archived": false,
-   "sizeKb": 15841,
+   "sizeKb": 15843,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 941716
+     "bytes": 941966
     },
     {
      "name": "JavaScript",
@@ -162,7 +226,7 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 160,
+   "commits": 161,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
@@ -232,70 +296,6 @@
    "workflows": 2,
    "images": [],
    "excerpt": "Windows 트레이에 상주하면서 내 OCI(Oracle Cloud Infrastructure) 계정의 Compute 인스턴스 상태를 보여 주는 가벼운 데스크톱 앱입니다."
-  },
-  {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-11T01:57:29Z",
-   "archived": false,
-   "sizeKb": 4776,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2918299
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1450920
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 75466
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4363
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 117,
-   "latestRelease": {
-    "tag": "v0.74.0",
-    "date": "2026-12-11T02:05:31Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.74.0"
-   },
-   "commits": 237,
-   "workflows": 5,
-   "images": [],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
    "name": "doran",
@@ -10885,37 +10885,9 @@
  ],
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
-  "followers": 20,
-  "total": 15098,
+  "followers": 21,
+  "total": 15111,
   "days": [
-   {
-    "date": "2025-12-07",
-    "count": 0
-   },
-   {
-    "date": "2025-12-08",
-    "count": 0
-   },
-   {
-    "date": "2025-12-09",
-    "count": 0
-   },
-   {
-    "date": "2025-12-10",
-    "count": 0
-   },
-   {
-    "date": "2025-12-11",
-    "count": 0
-   },
-   {
-    "date": "2025-12-12",
-    "count": 0
-   },
-   {
-    "date": "2025-12-13",
-    "count": 0
-   },
    {
     "date": "2025-12-14",
     "count": 0
@@ -12238,7 +12210,7 @@
    },
    {
     "date": "2026-11-09",
-    "count": 76
+    "count": 74
    },
    {
     "date": "2026-11-10",
@@ -12370,7 +12342,11 @@
    },
    {
     "date": "2026-12-12",
-    "count": 6
+    "count": 11
+   },
+   {
+    "date": "2026-12-13",
+    "count": 10
    }
   ]
  }
