@@ -1,6 +1,172 @@
 {
- "fetchedAt": "2026-12-13T08:55:07.082Z",
+ "fetchedAt": "2026-12-14T09:12:53.992Z",
  "repos": [
+  {
+   "name": "mvp-list",
+   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2026-12-14T03:21:47Z",
+   "archived": false,
+   "sizeKb": 783,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13488
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 33,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-14 12:21 KST"
+  },
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 168,
+   "forks": 19,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2026-12-14T00:04:39Z",
+   "archived": false,
+   "sizeKb": 114101,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3359395
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 92268
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 163,
+   "latestRelease": {
+    "tag": "v2.77.0",
+    "date": "2026-12-10T01:49:33Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.77.0"
+   },
+   "commits": 1388,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-13T10:00:09Z",
+   "archived": false,
+   "sizeKb": 62,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-13T08:56:06Z",
+   "archived": false,
+   "sizeKb": 15969,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 940466
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 162,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
   {
    "name": "homebase",
    "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
@@ -64,172 +230,6 @@
    "workflows": 5,
    "images": [],
    "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
-  },
-  {
-   "name": "mvp-list",
-   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-13T03:15:31Z",
-   "archived": false,
-   "sizeKb": 702,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 13488
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 30,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-13 12:15 KST"
-  },
-  {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 167,
-   "forks": 19,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-12T20:59:24Z",
-   "archived": false,
-   "sizeKb": 114056,
-   "license": "Apache-2.0",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 3343685
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 92268
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
-    }
-   ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 163,
-   "latestRelease": {
-    "tag": "v2.77.0",
-    "date": "2026-12-10T01:49:33Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.77.0"
-   },
-   "commits": 1380,
-   "workflows": 5,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
-    }
-   ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
-  },
-  {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-12T12:20:04Z",
-   "archived": false,
-   "sizeKb": 62,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-12T10:47:58Z",
-   "archived": false,
-   "sizeKb": 15843,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 941966
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 161,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "oci-compute-tray",
@@ -10886,7 +10886,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 21,
-  "total": 15111,
+  "total": 15132,
   "days": [
    {
     "date": "2025-12-14",
@@ -12210,7 +12210,7 @@
    },
    {
     "date": "2026-11-09",
-    "count": 74
+    "count": 72
    },
    {
     "date": "2026-11-10",
@@ -12346,7 +12346,11 @@
    },
    {
     "date": "2026-12-13",
-    "count": 10
+    "count": 27
+   },
+   {
+    "date": "2026-12-14",
+    "count": 6
    }
   ]
  }
