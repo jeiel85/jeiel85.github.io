@@ -1,24 +1,52 @@
 {
- "fetchedAt": "2026-12-15T15:08:57.842Z",
+ "fetchedAt": "2026-12-16T09:21:36.897Z",
  "repos": [
+  {
+   "name": "mvp-list",
+   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2026-12-16T09:10:41Z",
+   "archived": false,
+   "sizeKb": 953,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13488
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 40,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-16 18:10 KST"
+  },
   {
    "name": "markleaf-android",
    "description": "A lightweight, local-first Markdown note app for Android.",
    "url": "https://github.com/jeiel85/markleaf-android",
    "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 168,
+   "stars": 169,
    "forks": 19,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-15T14:51:22Z",
+   "pushedAt": "2026-12-16T01:29:10Z",
    "archived": false,
-   "sizeKb": 114944,
+   "sizeKb": 114410,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 3401444
+     "bytes": 3420412
     },
     {
      "name": "PowerShell",
@@ -58,7 +86,7 @@
     "date": "2026-12-10T01:49:33Z",
     "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.77.0"
    },
-   "commits": 1401,
+   "commits": 1402,
    "workflows": 5,
    "images": [
     {
@@ -73,34 +101,6 @@
    "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
-   "name": "mvp-list",
-   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-15T09:12:56Z",
-   "archived": false,
-   "sizeKb": 896,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 13488
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 37,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-15 18:12 KST"
-  },
-  {
    "name": "jeiel85",
    "description": "프로필 꾸미기",
    "url": "https://github.com/jeiel85/jeiel85",
@@ -108,7 +108,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-14T10:46:58Z",
+   "pushedAt": "2026-12-15T16:50:07Z",
    "archived": false,
    "sizeKb": 62,
    "license": null,
@@ -130,16 +130,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-14T09:14:05Z",
+   "pushedAt": "2026-12-15T15:10:20Z",
    "archived": false,
-   "sizeKb": 16086,
+   "sizeKb": 16205,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 940716
+     "bytes": 940970
     },
     {
      "name": "JavaScript",
@@ -162,7 +162,7 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 163,
+   "commits": 164,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
@@ -10886,7 +10886,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 21,
-  "total": 15177,
+  "total": 15179,
   "days": [
    {
     "date": "2025-12-14",
@@ -12354,7 +12354,11 @@
    },
    {
     "date": "2026-12-15",
-    "count": 38
+    "count": 39
+   },
+   {
+    "date": "2026-12-16",
+    "count": 1
    }
   ]
  }
