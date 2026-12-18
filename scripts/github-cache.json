@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T23:56:37.330Z",
+ "fetchedAt": "2026-12-18T23:56:24.561Z",
  "repos": [
   {
    "name": "mvp-list",
@@ -9,9 +9,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-17T21:22:00Z",
+   "pushedAt": "2026-12-18T21:19:31Z",
    "archived": false,
-   "sizeKb": 1087,
+   "sizeKb": 1187,
    "license": null,
    "primaryLanguage": "Python",
    "languages": [
@@ -24,10 +24,10 @@
    "topics": [],
    "releases": 0,
    "latestRelease": null,
-   "commits": 44,
+   "commits": 47,
    "workflows": 0,
    "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-18 06:21 KST"
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-19 06:19 KST"
   },
   {
    "name": "markleaf-android",
@@ -37,9 +37,9 @@
    "stars": 170,
    "forks": 19,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-17T11:53:02Z",
+   "pushedAt": "2026-12-18T11:34:07Z",
    "archived": false,
-   "sizeKb": 114274,
+   "sizeKb": 114281,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -108,7 +108,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-17T03:17:16Z",
+   "pushedAt": "2026-12-18T02:23:29Z",
    "archived": false,
    "sizeKb": 62,
    "license": null,
@@ -130,16 +130,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-17T01:39:21Z",
+   "pushedAt": "2026-12-17T23:57:50Z",
    "archived": false,
-   "sizeKb": 16444,
+   "sizeKb": 16563,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 941472
+     "bytes": 941474
     },
     {
      "name": "JavaScript",
@@ -162,7 +162,7 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 166,
+   "commits": 167,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
@@ -10886,7 +10886,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 15211,
+  "total": 15252,
   "days": [
    {
     "date": "2025-12-14",
@@ -12214,7 +12214,7 @@
    },
    {
     "date": "2026-11-10",
-    "count": 57
+    "count": 56
    },
    {
     "date": "2026-11-11",
@@ -12362,7 +12362,11 @@
    },
    {
     "date": "2026-12-17",
-    "count": 21
+    "count": 22
+   },
+   {
+    "date": "2026-12-18",
+    "count": 41
    }
   ]
  }
