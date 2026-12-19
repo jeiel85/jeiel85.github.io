@@ -1,34 +1,6 @@
 {
- "fetchedAt": "2026-12-18T23:56:24.561Z",
+ "fetchedAt": "2026-12-19T23:36:11.199Z",
  "repos": [
-  {
-   "name": "mvp-list",
-   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-18T21:19:31Z",
-   "archived": false,
-   "sizeKb": 1187,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 13488
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 47,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-19 06:19 KST"
-  },
   {
    "name": "markleaf-android",
    "description": "A lightweight, local-first Markdown note app for Android.",
@@ -37,16 +9,16 @@
    "stars": 170,
    "forks": 19,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-18T11:34:07Z",
+   "pushedAt": "2026-12-19T23:16:07Z",
    "archived": false,
-   "sizeKb": 114281,
+   "sizeKb": 114491,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 3420412
+     "bytes": 3450452
     },
     {
      "name": "PowerShell",
@@ -86,7 +58,7 @@
     "date": "2026-12-17T01:51:02Z",
     "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.78.0"
    },
-   "commits": 1404,
+   "commits": 1413,
    "workflows": 5,
    "images": [
     {
@@ -101,6 +73,34 @@
    "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
+   "name": "mvp-list",
+   "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2026-12-19T21:15:56Z",
+   "archived": false,
+   "sizeKb": 1219,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13488
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 50,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-20 06:15 KST"
+  },
+  {
    "name": "jeiel85",
    "description": "프로필 꾸미기",
    "url": "https://github.com/jeiel85/jeiel85",
@@ -108,9 +108,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-18T02:23:29Z",
+   "pushedAt": "2026-12-19T02:15:38Z",
    "archived": false,
-   "sizeKb": 62,
+   "sizeKb": 63,
    "license": null,
    "primaryLanguage": null,
    "languages": [],
@@ -130,16 +130,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-17T23:57:50Z",
+   "pushedAt": "2026-12-18T23:57:31Z",
    "archived": false,
-   "sizeKb": 16563,
+   "sizeKb": 16683,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 941474
+     "bytes": 941726
     },
     {
      "name": "JavaScript",
@@ -162,7 +162,7 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 167,
+   "commits": 168,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
@@ -10886,7 +10886,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 15252,
+  "total": 15270,
   "days": [
    {
     "date": "2025-12-14",
@@ -12214,11 +12214,11 @@
    },
    {
     "date": "2026-11-10",
-    "count": 56
+    "count": 55
    },
    {
     "date": "2026-11-11",
-    "count": 62
+    "count": 61
    },
    {
     "date": "2026-11-12",
@@ -12367,6 +12367,10 @@
    {
     "date": "2026-12-18",
     "count": 41
+   },
+   {
+    "date": "2026-12-19",
+    "count": 20
    }
   ]
  }
