@@ -1,6 +1,269 @@
 {
- "fetchedAt": "2026-12-20T23:57:15.118Z",
+ "fetchedAt": "2026-12-22T02:26:48.308Z",
  "repos": [
+  {
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2026-12-22T02:26:46Z",
+   "archived": false,
+   "sizeKb": 5620,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2951506
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1458553
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 75466
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4507
+    }
+   ],
+   "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
+   ],
+   "releases": 119,
+   "latestRelease": {
+    "tag": "v0.74.2",
+    "date": "2026-12-22T01:28:42Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.74.2"
+   },
+   "commits": 251,
+   "workflows": 5,
+   "images": [],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
+  {
+   "name": "badasugi",
+   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
+   "url": "https://github.com/jeiel85/badasugi",
+   "homepage": "https://jeiel85.github.io/badasugi/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-12T09:49:33Z",
+   "pushedAt": "2026-12-22T02:14:55Z",
+   "archived": false,
+   "sizeKb": 7962,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
+   "languages": [
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 1438084
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 417970
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 315566
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 86317
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 64607
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 26285
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6302
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1322
+    }
+   ],
+   "topics": [
+    "dictation",
+    "korean",
+    "meeting-notes",
+    "onnx",
+    "rust",
+    "silero-vad",
+    "speaker-diarization",
+    "speech-to-text",
+    "stt",
+    "tauri",
+    "transcription",
+    "tray-app",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+   ],
+   "releases": 67,
+   "latestRelease": {
+    "tag": "v0.9.4",
+    "date": "2026-12-10T07:10:23Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.4"
+   },
+   "commits": 99,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
+     "alt": "받아쓰기 화면 (어두운 테마)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
+     "alt": "받아쓰기 화면 (밝은 테마)"
+    }
+   ],
+   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+  },
+  {
+   "name": "sunday-school-audiobooks",
+   "description": "말씀 그림책 · 온 가족이 함께 듣는 주일학교 성경 이야기",
+   "url": "https://github.com/jeiel85/sunday-school-audiobooks",
+   "homepage": "https://jeiel85.github.io/sunday-school-audiobooks/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-21T04:59:55Z",
+   "pushedAt": "2026-12-22T02:14:33Z",
+   "archived": false,
+   "sizeKb": 88521,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 38551285
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 6724
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 5552
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "주일학교 설교를 가족이 함께 듣는 짧은 오디오 그림책으로 엮었습니다. 제목, 성경 본문, 주제로 검색하고 각 이야기의 주소를 공유할 수 있습니다."
+  },
+  {
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-12-22T01:21:37Z",
+   "archived": false,
+   "sizeKb": 6706,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2561010
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 530087
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 51672
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7603
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 294,
+   "latestRelease": {
+    "tag": "v1.81.1",
+    "date": "2026-12-22T01:25:37Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.81.1"
+   },
+   "commits": 741,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
   {
    "name": "mvp-list",
    "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
@@ -9,9 +272,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-20T21:16:22Z",
+   "pushedAt": "2026-12-21T21:18:21Z",
    "archived": false,
-   "sizeKb": 1308,
+   "sizeKb": 1424,
    "license": null,
    "primaryLanguage": "Python",
    "languages": [
@@ -24,10 +287,10 @@
    "topics": [],
    "releases": 0,
    "latestRelease": null,
-   "commits": 53,
+   "commits": 56,
    "workflows": 0,
    "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-21 06:16 KST"
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-22 06:18 KST"
   },
   {
    "name": "markleaf-android",
@@ -37,9 +300,9 @@
    "stars": 170,
    "forks": 19,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-20T11:04:40Z",
+   "pushedAt": "2026-12-21T13:28:07Z",
    "archived": false,
-   "sizeKb": 114493,
+   "sizeKb": 114500,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -108,7 +371,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-20T01:57:28Z",
+   "pushedAt": "2026-12-21T02:11:52Z",
    "archived": false,
    "sizeKb": 63,
    "license": null,
@@ -130,16 +393,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-19T23:37:16Z",
+   "pushedAt": "2026-12-20T23:58:19Z",
    "archived": false,
-   "sizeKb": 16802,
+   "sizeKb": 16928,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 941978
+     "bytes": 940480
     },
     {
      "name": "JavaScript",
@@ -162,74 +425,10 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 169,
+   "commits": 170,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-13T06:57:59Z",
-   "archived": false,
-   "sizeKb": 4780,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2918299
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1450920
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 75466
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4363
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 117,
-   "latestRelease": {
-    "tag": "v0.74.0",
-    "date": "2026-12-11T02:05:31Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.74.0"
-   },
-   "commits": 239,
-   "workflows": 5,
-   "images": [],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
    "name": "oci-compute-tray",
@@ -410,98 +609,6 @@
    "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
   },
   {
-   "name": "badasugi",
-   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
-   "url": "https://github.com/jeiel85/badasugi",
-   "homepage": "https://jeiel85.github.io/badasugi/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-12-10T07:14:07Z",
-   "archived": false,
-   "sizeKb": 7962,
-   "license": "MIT",
-   "primaryLanguage": "Rust",
-   "languages": [
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 1438084
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 417970
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 315566
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 86317
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 64607
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 26285
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6302
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1322
-    }
-   ],
-   "topics": [
-    "dictation",
-    "korean",
-    "meeting-notes",
-    "onnx",
-    "rust",
-    "silero-vad",
-    "speaker-diarization",
-    "speech-to-text",
-    "stt",
-    "tauri",
-    "transcription",
-    "tray-app",
-    "whisper",
-    "whisper-cpp",
-    "windows"
-   ],
-   "releases": 67,
-   "latestRelease": {
-    "tag": "v0.9.4",
-    "date": "2026-12-10T07:10:23Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.4"
-   },
-   "commits": 97,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
-     "alt": "받아쓰기 화면 (어두운 테마)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
-     "alt": "받아쓰기 화면 (밝은 테마)"
-    }
-   ],
-   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
-  },
-  {
    "name": "find-my-wife-phone",
    "description": "포너디 — “폰 어디?” 소파 밑 폰도 버튼 한 번에. 무음·방해 금지여도 울리고, 찾으면 원래대로. 받는 사람이 거절할 수 있는 가족용 Android 앱 (E2E 암호화, Cloudflare Worker + FCM)",
    "url": "https://github.com/jeiel85/find-my-wife-phone",
@@ -594,70 +701,6 @@
     }
    ],
    "excerpt": "“폰 어디?” — 소파 밑에 있어도, 버튼 한 번이면 울려요. 무음·방해 금지여도 크게 울리고, 찾으면 소리 설정이 원래대로 돌아가는 가족용 Android 앱."
-  },
-  {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-12-10T06:22:10Z",
-   "archived": false,
-   "sizeKb": 6222,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2522160
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 523255
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 51672
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 293,
-   "latestRelease": {
-    "tag": "v1.81.0",
-    "date": "2026-12-10T06:26:51Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.81.0"
-   },
-   "commits": 739,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
   },
   {
    "name": "rclick-monitor",
@@ -2032,7 +2075,7 @@
    "description": "Port of the 1995 MS-DOS game Mine Bombers 3.11 to modern systems: a Rust/SDL2 native engine and a browser edition. Code: MIT OR Apache-2.0. Bring your own copy of the game files.",
    "url": "https://github.com/jeiel85/minebombers-reloaded",
    "homepage": "https://jeiel85.github.io/minebombers-reloaded/",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "createdAt": "2026-09-20T07:44:52Z",
    "pushedAt": "2026-12-03T07:35:40Z",
@@ -4420,7 +4463,7 @@
    "url": "https://github.com/jeiel85/red-mesa-rally",
    "homepage": "https://jeiel85.github.io/red-mesa-rally/",
    "stars": 0,
-   "forks": 0,
+   "forks": 1,
    "createdAt": "2026-11-03T05:38:46Z",
    "pushedAt": "2026-12-02T23:19:58Z",
    "archived": false,
@@ -10886,7 +10929,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 15289,
+  "total": 15350,
   "days": [
    {
     "date": "2025-12-21",
@@ -12190,11 +12233,11 @@
    },
    {
     "date": "2026-11-11",
-    "count": 61
+    "count": 60
    },
    {
     "date": "2026-11-12",
-    "count": 66
+    "count": 63
    },
    {
     "date": "2026-11-13",
@@ -12347,6 +12390,14 @@
    {
     "date": "2026-12-20",
     "count": 19
+   },
+   {
+    "date": "2026-12-21",
+    "count": 32
+   },
+   {
+    "date": "2026-12-22",
+    "count": 33
    }
   ]
  }
