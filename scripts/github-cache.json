@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T12:21:48.993Z",
+ "fetchedAt": "2026-12-23T22:22:17.367Z",
  "repos": [
   {
    "name": "jeiel85.github.io",
@@ -9,16 +9,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-23T12:19:43Z",
+   "pushedAt": "2026-12-23T22:21:57Z",
    "archived": false,
-   "sizeKb": 17170,
+   "sizeKb": 17292,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 946380
+     "bytes": 953584
     },
     {
      "name": "JavaScript",
@@ -41,60 +41,53 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 173,
+   "commits": 175,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
-   "name": "clear-pdf-local",
-   "description": "Fast, private, and lightweight offline PDF reader & document scanner. Built with Kotlin and Jetpack Compose.",
-   "url": "https://github.com/jeiel85/clear-pdf-local",
-   "homepage": "https://jeiel85.github.io/clear-pdf-local/",
+   "name": "pangnova",
+   "description": "팡노바 - 딱 한 번 터치로 전부 터뜨리는 연쇄 폭발 게임",
+   "url": "https://github.com/jeiel85/pangnova",
+   "homepage": "",
    "stars": 0,
    "forks": 0,
-   "createdAt": "2026-06-16T06:58:59Z",
-   "pushedAt": "2026-12-23T10:29:29Z",
+   "createdAt": "2026-12-23T13:04:35Z",
+   "pushedAt": "2026-12-23T13:08:21Z",
    "archived": false,
-   "sizeKb": 34716,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
+   "sizeKb": 23141,
+   "license": null,
+   "primaryLanguage": "JavaScript",
    "languages": [
     {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 243491
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "document-scanner",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "offline-app",
-    "pdf-merger",
-    "pdf-reader",
-    "pdf-splitter",
-    "privacy"
-   ],
-   "releases": 8,
-   "latestRelease": {
-    "tag": "v1.6.2",
-    "date": "2026-06-20T12:18:11Z",
-    "url": "https://github.com/jeiel85/clear-pdf-local/releases/tag/v1.6.2"
-   },
-   "commits": 26,
-   "workflows": 2,
-   "images": [
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 97961
+    },
     {
-     "url": "https://raw.githubusercontent.com/jeiel85/clear-pdf-local/main/docs/assets/key-visual.png",
-     "alt": "ClearPDF Local Key Visual"
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 8524
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 1020
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 984
     }
    ],
-   "excerpt": "open-local-scan — 유료 스캐너(vFlat 등)의 프리미엄 기능을, 오픈소스로 그리고 100% 오프라인으로."
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "딱 한 번 터치해 화면 가득한 공을 연쇄로 터뜨리는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
   },
   {
    "name": "markleaf-android",
@@ -102,11 +95,11 @@
    "url": "https://github.com/jeiel85/markleaf-android",
    "homepage": "https://jeiel85.github.io/markleaf-android/",
    "stars": 171,
-   "forks": 19,
+   "forks": 20,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-23T10:10:50Z",
+   "pushedAt": "2026-12-23T12:37:32Z",
    "archived": false,
-   "sizeKb": 114529,
+   "sizeKb": 114530,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -166,6 +159,56 @@
     }
    ],
    "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "clear-pdf-local",
+   "description": "Fast, private, and lightweight offline PDF reader & document scanner. Built with Kotlin and Jetpack Compose.",
+   "url": "https://github.com/jeiel85/clear-pdf-local",
+   "homepage": "https://jeiel85.github.io/clear-pdf-local/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-06-16T06:58:59Z",
+   "pushedAt": "2026-12-23T10:29:29Z",
+   "archived": false,
+   "sizeKb": 34716,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 243491
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "document-scanner",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "offline-app",
+    "pdf-merger",
+    "pdf-reader",
+    "pdf-splitter",
+    "privacy"
+   ],
+   "releases": 8,
+   "latestRelease": {
+    "tag": "v1.6.2",
+    "date": "2026-06-20T12:18:11Z",
+    "url": "https://github.com/jeiel85/clear-pdf-local/releases/tag/v1.6.2"
+   },
+   "commits": 26,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/clear-pdf-local/main/docs/assets/key-visual.png",
+     "alt": "ClearPDF Local Key Visual"
+    }
+   ],
+   "excerpt": "open-local-scan — 유료 스캐너(vFlat 등)의 프리미엄 기능을, 오픈소스로 그리고 100% 오프라인으로."
   },
   {
    "name": "jeiel85",
@@ -10962,7 +11005,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 15540,
+  "total": 15552,
   "days": [
    {
     "date": "2025-12-21",
@@ -12282,7 +12325,7 @@
    },
    {
     "date": "2026-11-15",
-    "count": 94
+    "count": 91
    },
    {
     "date": "2026-11-16",
@@ -12434,7 +12477,7 @@
    },
    {
     "date": "2026-12-23",
-    "count": 40
+    "count": 55
    }
   ]
  }
