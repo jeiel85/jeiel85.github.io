@@ -1,6 +1,51 @@
 {
- "fetchedAt": "2026-12-23T00:48:38.924Z",
+ "fetchedAt": "2026-12-23T12:21:48.993Z",
  "repos": [
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-23T12:19:43Z",
+   "archived": false,
+   "sizeKb": 17170,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 946380
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 173,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
   {
    "name": "clear-pdf-local",
    "description": "Fast, private, and lightweight offline PDF reader & document scanner. Built with Kotlin and Jetpack Compose.",
@@ -9,9 +54,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-06-16T06:58:59Z",
-   "pushedAt": "2026-12-23T00:08:55Z",
+   "pushedAt": "2026-12-23T10:29:29Z",
    "archived": false,
-   "sizeKb": 34712,
+   "sizeKb": 34716,
    "license": "NOASSERTION",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -41,7 +86,7 @@
     "date": "2026-06-20T12:18:11Z",
     "url": "https://github.com/jeiel85/clear-pdf-local/releases/tag/v1.6.2"
    },
-   "commits": 24,
+   "commits": 26,
    "workflows": 2,
    "images": [
     {
@@ -50,6 +95,99 @@
     }
    ],
    "excerpt": "open-local-scan — 유료 스캐너(vFlat 등)의 프리미엄 기능을, 오픈소스로 그리고 100% 오프라인으로."
+  },
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 171,
+   "forks": 19,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2026-12-23T10:10:50Z",
+   "archived": false,
+   "sizeKb": 114529,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3494919
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 92268
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 164,
+   "latestRelease": {
+    "tag": "v2.78.0",
+    "date": "2026-12-17T01:51:02Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.78.0"
+   },
+   "commits": 1416,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-23T03:21:15Z",
+   "archived": false,
+   "sizeKb": 63,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
   },
   {
    "name": "flux-hourglass-android",
@@ -61,7 +199,7 @@
    "createdAt": "2026-05-27T08:36:10Z",
    "pushedAt": "2026-12-23T00:08:40Z",
    "archived": false,
-   "sizeKb": 15922,
+   "sizeKb": 15923,
    "license": "NOASSERTION",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -141,7 +279,7 @@
    "createdAt": "2026-05-19T15:24:44Z",
    "pushedAt": "2026-12-23T00:07:23Z",
    "archived": false,
-   "sizeKb": 6238,
+   "sizeKb": 6243,
    "license": "Apache-2.0",
    "primaryLanguage": "Python",
    "languages": [
@@ -218,7 +356,7 @@
    "createdAt": "2026-05-18T05:23:42Z",
    "pushedAt": "2026-12-23T00:07:09Z",
    "archived": false,
-   "sizeKb": 3522,
+   "sizeKb": 3475,
    "license": "Apache-2.0",
    "primaryLanguage": "TypeScript",
    "languages": [
@@ -290,77 +428,6 @@
     }
    ],
    "excerpt": "LocalPDF Studio는 광고·계정·클라우드 업로드 없이 PDF를 다루는 로컬 우선 데스크톱 앱입니다. 모든 파일 처리는 사용자의 PC 안에서 일어나며, Tauri 2 + React 19 + Rust로 만들었습니다."
-  },
-  {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 170,
-   "forks": 19,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-23T00:03:42Z",
-   "archived": false,
-   "sizeKb": 114527,
-   "license": "Apache-2.0",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 3493990
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 92268
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
-    }
-   ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 164,
-   "latestRelease": {
-    "tag": "v2.78.0",
-    "date": "2026-12-17T01:51:02Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.78.0"
-   },
-   "commits": 1415,
-   "workflows": 5,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
-    }
-   ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
    "name": "claude-usage-tray-windows",
@@ -659,28 +726,6 @@
    "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-22T03:56:59Z",
-   "archived": false,
-   "sizeKb": 63,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
    "name": "mvp-list",
    "description": "새벽 MVP 봇이 만든 앱 목록과 작업량",
    "url": "https://github.com/jeiel85/mvp-list",
@@ -707,51 +752,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-22 12:13 KST"
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-22T02:27:55Z",
-   "archived": false,
-   "sizeKb": 17048,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 943591
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 171,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "oci-compute-tray",
@@ -1069,7 +1069,7 @@
    "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
    "url": "https://github.com/jeiel85/caduceus-android",
    "homepage": "https://jeiel85.github.io/caduceus-android/",
-   "stars": 4,
+   "stars": 3,
    "forks": 0,
    "createdAt": "2026-11-27T16:45:30Z",
    "pushedAt": "2026-12-07T01:08:55Z",
@@ -2895,7 +2895,7 @@
    "description": "삼국지 영걸전(1995)을 원작대로 돌리는 오픈소스 엔진 — 가지고 있는 원작을 읽어 Windows/macOS/Linux에서 플레이 (Rust + macroquad). Open-source engine that runs your own copy of Sangokushi Eiketsuden on modern systems, OpenRCT2-style.",
    "url": "https://github.com/jeiel85/eiketsuden-reloaded",
    "homepage": "https://jeiel85.github.io/eiketsuden-reloaded/",
-   "stars": 7,
+   "stars": 8,
    "forks": 0,
    "createdAt": "2026-09-26T11:15:29Z",
    "pushedAt": "2026-12-03T05:07:37Z",
@@ -10961,8 +10961,8 @@
  ],
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
-  "followers": 20,
-  "total": 15512,
+  "followers": 19,
+  "total": 15540,
   "days": [
    {
     "date": "2025-12-21",
@@ -12274,15 +12274,15 @@
    },
    {
     "date": "2026-11-13",
-    "count": 85
+    "count": 84
    },
    {
     "date": "2026-11-14",
-    "count": 79
+    "count": 78
    },
    {
     "date": "2026-11-15",
-    "count": 95
+    "count": 94
    },
    {
     "date": "2026-11-16",
@@ -12434,7 +12434,7 @@
    },
    {
     "date": "2026-12-23",
-    "count": 9
+    "count": 40
    }
   ]
  }
