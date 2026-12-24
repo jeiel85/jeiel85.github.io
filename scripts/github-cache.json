@@ -1,6 +1,172 @@
 {
- "fetchedAt": "2026-12-23T22:22:17.367Z",
+ "fetchedAt": "2026-12-24T00:56:21.484Z",
  "repos": [
+  {
+   "name": "badasugi",
+   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
+   "url": "https://github.com/jeiel85/badasugi",
+   "homepage": "https://jeiel85.github.io/badasugi/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-12T09:49:33Z",
+   "pushedAt": "2026-12-24T00:13:05Z",
+   "archived": false,
+   "sizeKb": 9320,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
+   "languages": [
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 1491361
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 439906
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 315541
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 88196
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 64607
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 27968
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6302
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1322
+    }
+   ],
+   "topics": [
+    "dictation",
+    "korean",
+    "meeting-notes",
+    "onnx",
+    "rust",
+    "silero-vad",
+    "speaker-diarization",
+    "speech-to-text",
+    "stt",
+    "tauri",
+    "transcription",
+    "tray-app",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+   ],
+   "releases": 73,
+   "latestRelease": {
+    "tag": "v0.9.10",
+    "date": "2026-12-24T00:39:31Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.10"
+   },
+   "commits": 112,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
+     "alt": "받아쓰기 화면 (어두운 테마)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
+     "alt": "받아쓰기 화면 (밝은 테마)"
+    }
+   ],
+   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+  },
+  {
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-12-23T23:34:31Z",
+   "archived": false,
+   "sizeKb": 10399,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2614339
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 533860
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 72192
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 32393
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7603
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 298,
+   "latestRelease": {
+    "tag": "v1.83.0",
+    "date": "2026-12-22T08:16:48Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.83.0"
+   },
+   "commits": 768,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
   {
    "name": "jeiel85.github.io",
    "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
@@ -9,16 +175,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-23T22:21:57Z",
+   "pushedAt": "2026-12-23T22:23:21Z",
    "archived": false,
-   "sizeKb": 17292,
+   "sizeKb": 18488,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 953584
+     "bytes": 955608
     },
     {
      "name": "JavaScript",
@@ -41,7 +207,7 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 175,
+   "commits": 176,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
@@ -471,172 +637,6 @@
     }
    ],
    "excerpt": "LocalPDF Studio는 광고·계정·클라우드 업로드 없이 PDF를 다루는 로컬 우선 데스크톱 앱입니다. 모든 파일 처리는 사용자의 PC 안에서 일어나며, Tauri 2 + React 19 + Rust로 만들었습니다."
-  },
-  {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-12-22T12:54:02Z",
-   "archived": false,
-   "sizeKb": 9525,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2614339
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 533860
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 72192
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 32393
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 7603
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 298,
-   "latestRelease": {
-    "tag": "v1.83.0",
-    "date": "2026-12-22T08:16:48Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.83.0"
-   },
-   "commits": 763,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
-   "name": "badasugi",
-   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
-   "url": "https://github.com/jeiel85/badasugi",
-   "homepage": "https://jeiel85.github.io/badasugi/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-12-22T12:28:23Z",
-   "archived": false,
-   "sizeKb": 9025,
-   "license": "MIT",
-   "primaryLanguage": "Rust",
-   "languages": [
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 1491361
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 439906
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 315541
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 88196
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 64607
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 27968
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6302
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1322
-    }
-   ],
-   "topics": [
-    "dictation",
-    "korean",
-    "meeting-notes",
-    "onnx",
-    "rust",
-    "silero-vad",
-    "speaker-diarization",
-    "speech-to-text",
-    "stt",
-    "tauri",
-    "transcription",
-    "tray-app",
-    "whisper",
-    "whisper-cpp",
-    "windows"
-   ],
-   "releases": 72,
-   "latestRelease": {
-    "tag": "v0.9.9",
-    "date": "2026-12-22T12:42:53Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.9"
-   },
-   "commits": 110,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
-     "alt": "받아쓰기 화면 (어두운 테마)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
-     "alt": "받아쓰기 화면 (밝은 테마)"
-    }
-   ],
-   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
   },
   {
    "name": "sunday-school-audiobooks",
@@ -11005,7 +11005,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 15552,
+  "total": 15597,
   "days": [
    {
     "date": "2025-12-21",
@@ -12333,11 +12333,11 @@
    },
    {
     "date": "2026-11-17",
-    "count": 95
+    "count": 94
    },
    {
     "date": "2026-11-18",
-    "count": 76
+    "count": 75
    },
    {
     "date": "2026-11-19",
@@ -12469,7 +12469,7 @@
    },
    {
     "date": "2026-12-21",
-    "count": 36
+    "count": 37
    },
    {
     "date": "2026-12-22",
@@ -12477,7 +12477,11 @@
    },
    {
     "date": "2026-12-23",
-    "count": 55
+    "count": 56
+   },
+   {
+    "date": "2026-12-24",
+    "count": 45
    }
   ]
  }
