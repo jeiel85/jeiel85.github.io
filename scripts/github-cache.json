@@ -1,6 +1,244 @@
 {
- "fetchedAt": "2026-12-24T00:56:21.484Z",
+ "fetchedAt": "2026-12-25T00:53:26.022Z",
  "repos": [
+  {
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2026-12-25T00:48:17Z",
+   "archived": false,
+   "sizeKb": 8317,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 3098214
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1477849
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 84048
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4664
+    }
+   ],
+   "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
+   ],
+   "releases": 123,
+   "latestRelease": {
+    "tag": "v0.76.0",
+    "date": "2026-12-24T08:19:40Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.76.0"
+   },
+   "commits": 292,
+   "workflows": 5,
+   "images": [],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
+  {
+   "name": "lumen-hollow",
+   "description": "정전된 마을에 다시 불을 밝히는 아이소메트릭 로우폴리 생존 게임 프로토타입 · 낮엔 퓨즈를 모으고 밤엔 빛으로 버틴다 (Three.js, 브라우저에서 바로 플레이)",
+   "url": "https://github.com/jeiel85/lumen-hollow",
+   "homepage": "https://jeiel85.github.io/lumen-hollow/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-05T13:34:45Z",
+   "pushedAt": "2026-12-25T00:28:17Z",
+   "archived": false,
+   "sizeKb": 11340,
+   "license": "NOASSERTION",
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 1363682
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 67254
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 51676
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 15087
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 10623
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 1388
+    }
+   ],
+   "topics": [
+    "browser-game",
+    "cozy-game",
+    "gamedev",
+    "indie-game",
+    "isometric",
+    "javascript",
+    "low-poly",
+    "procedural-generation",
+    "survival-game",
+    "threejs",
+    "tilt-shift",
+    "webgl"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 61,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/title.jpg",
+     "alt": "처음 화면: 비 오는 정전 마을, 가로등 아래 노란 비옷의 생존자와 로고 LUMEN HOLLOW · 빛으로 버티는 밤"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/night.jpg",
+     "alt": "비 오는 밤, 약국 거리"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/town.jpg",
+     "alt": "전봇대와 전선이 얽힌 읍내 네거리, 옥상 물탱크 양옥과 한글 간판"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/morning.jpg",
+     "alt": "아침의 급수탑 거리"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/golden.jpg",
+     "alt": "노을 진 헛간 들판"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/truck.jpg",
+     "alt": "비 오는 밤, 트럭 전조등이 횡단보도의 그늘이를 비춘다"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/story.jpg",
+     "alt": "은신처 앞, 할머니의 무전이 들어온다"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/cutscene.jpg",
+     "alt": "컷신: 등대 꼭대기에서 스위치를 내리는 할머니, 창밖에 아직 불 켜진 마을"
+    }
+   ],
+   "excerpt": "정전된 작은 마을. 낮에는 골목을 뒤져 퓨즈를 모으고, 밤에는 손전등과 가로등 불빛에 기대 어둠 속 그늘이를 버틴다. 꺼진 배전함에 하나씩 퓨즈를 끼워 마을 전체에 다시 불을 밝히는 아이소메트릭 로우폴리 생존 게임 프로토타입입니다. 그날 밤 세상의 불이 꺼진 뒤, 할머니의 무전과 마을에 남은 생존자들의 기록을 따라가면 어둠이 어디서 시작됐는지와 마지막으로 켜야 할 불이 드러납니다."
+  },
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 172,
+   "forks": 20,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2026-12-24T12:57:07Z",
+   "archived": false,
+   "sizeKb": 115080,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3494919
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 92268
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 165,
+   "latestRelease": {
+    "tag": "v2.79.0",
+    "date": "2026-12-24T13:26:28Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.79.0"
+   },
+   "commits": 1420,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
+     "alt": "Watch the Markleaf film on YouTube"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
   {
    "name": "badasugi",
    "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
@@ -9,26 +247,26 @@
    "stars": 1,
    "forks": 0,
    "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-12-24T00:13:05Z",
+   "pushedAt": "2026-12-24T07:05:16Z",
    "archived": false,
-   "sizeKb": 9320,
+   "sizeKb": 9465,
    "license": "MIT",
    "primaryLanguage": "Rust",
    "languages": [
     {
      "name": "Rust",
      "color": "#dea584",
-     "bytes": 1491361
+     "bytes": 1505122
     },
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 439906
+     "bytes": 458023
     },
     {
      "name": "JavaScript",
      "color": "#f1e05a",
-     "bytes": 315541
+     "bytes": 317310
     },
     {
      "name": "CSS",
@@ -43,7 +281,7 @@
     {
      "name": "PowerShell",
      "color": "#012456",
-     "bytes": 27968
+     "bytes": 29999
     },
     {
      "name": "C++",
@@ -73,13 +311,13 @@
     "whisper-cpp",
     "windows"
    ],
-   "releases": 73,
+   "releases": 74,
    "latestRelease": {
-    "tag": "v0.9.10",
-    "date": "2026-12-24T00:39:31Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.10"
+    "tag": "v0.9.11",
+    "date": "2026-12-24T07:05:31Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.11"
    },
-   "commits": 112,
+   "commits": 116,
    "workflows": 0,
    "images": [
     {
@@ -92,6 +330,73 @@
     }
    ],
    "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-24T03:20:01Z",
+   "archived": false,
+   "sizeKb": 63,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-24T00:57:28Z",
+   "archived": false,
+   "sizeKb": 18608,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 955549
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 177,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "claude-usage-tray-windows",
@@ -168,51 +473,6 @@
    "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
   },
   {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-23T22:23:21Z",
-   "archived": false,
-   "sizeKb": 18488,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 955608
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 176,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
    "name": "pangnova",
    "description": "팡노바 - 딱 한 번 터치로 전부 터뜨리는 연쇄 폭발 게임",
    "url": "https://github.com/jeiel85/pangnova",
@@ -254,77 +514,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "딱 한 번 터치해 화면 가득한 공을 연쇄로 터뜨리는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
-  },
-  {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 171,
-   "forks": 20,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-23T12:37:32Z",
-   "archived": false,
-   "sizeKb": 114530,
-   "license": "Apache-2.0",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 3494919
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 92268
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
-    }
-   ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 164,
-   "latestRelease": {
-    "tag": "v2.78.0",
-    "date": "2026-12-17T01:51:02Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.78.0"
-   },
-   "commits": 1416,
-   "workflows": 5,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
-    }
-   ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
    "name": "clear-pdf-local",
@@ -375,28 +564,6 @@
     }
    ],
    "excerpt": "open-local-scan — 유료 스캐너(vFlat 등)의 프리미엄 기능을, 오픈소스로 그리고 100% 오프라인으로."
-  },
-  {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-23T03:21:15Z",
-   "archived": false,
-   "sizeKb": 63,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
   },
   {
    "name": "flux-hourglass-android",
@@ -703,70 +870,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": ""
-  },
-  {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-22T06:17:20Z",
-   "archived": false,
-   "sizeKb": 7506,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 3098214
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1466596
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 84048
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4664
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 122,
-   "latestRelease": {
-    "tag": "v0.75.1",
-    "date": "2026-12-22T06:33:32Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.75.1"
-   },
-   "commits": 282,
-   "workflows": 5,
-   "images": [],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
    "name": "mvp-list",
@@ -2538,105 +2641,6 @@
     }
    ],
    "excerpt": "빙하가 깎아 낸 고산 계곡을 사륜구동으로 오르는, 브라우저 오프로드 원정 게임"
-  },
-  {
-   "name": "lumen-hollow",
-   "description": "정전된 마을에 다시 불을 밝히는 아이소메트릭 로우폴리 생존 게임 프로토타입 · 낮엔 퓨즈를 모으고 밤엔 빛으로 버틴다 (Three.js, 브라우저에서 바로 플레이)",
-   "url": "https://github.com/jeiel85/lumen-hollow",
-   "homepage": "https://jeiel85.github.io/lumen-hollow/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-05T13:34:45Z",
-   "pushedAt": "2026-12-03T05:33:38Z",
-   "archived": false,
-   "sizeKb": 11340,
-   "license": "NOASSERTION",
-   "primaryLanguage": "JavaScript",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 1363682
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 67254
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 51676
-    },
-    {
-     "name": "Java",
-     "color": "#b07219",
-     "bytes": 15087
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 10623
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 1388
-    }
-   ],
-   "topics": [
-    "browser-game",
-    "cozy-game",
-    "gamedev",
-    "indie-game",
-    "isometric",
-    "javascript",
-    "low-poly",
-    "procedural-generation",
-    "survival-game",
-    "threejs",
-    "tilt-shift",
-    "webgl"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 59,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/title.jpg",
-     "alt": "처음 화면: 비 오는 정전 마을, 가로등 아래 노란 비옷의 생존자와 로고 LUMEN HOLLOW · 빛으로 버티는 밤"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/night.jpg",
-     "alt": "비 오는 밤, 약국 거리"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/town.jpg",
-     "alt": "전봇대와 전선이 얽힌 읍내 네거리, 옥상 물탱크 양옥과 한글 간판"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/morning.jpg",
-     "alt": "아침의 급수탑 거리"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/golden.jpg",
-     "alt": "노을 진 헛간 들판"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/truck.jpg",
-     "alt": "비 오는 밤, 트럭 전조등이 횡단보도의 그늘이를 비춘다"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/story.jpg",
-     "alt": "은신처 앞, 할머니의 무전이 들어온다"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumen-hollow/main/docs/cutscene.jpg",
-     "alt": "컷신: 등대 꼭대기에서 스위치를 내리는 할머니, 창밖에 아직 불 켜진 마을"
-    }
-   ],
-   "excerpt": "정전된 작은 마을. 낮에는 골목을 뒤져 퓨즈를 모으고, 밤에는 손전등과 가로등 불빛에 기대 어둠 속 그늘이를 버틴다. 꺼진 배전함에 하나씩 퓨즈를 끼워 마을 전체에 다시 불을 밝히는 아이소메트릭 로우폴리 생존 게임 프로토타입입니다. 그날 밤 세상의 불이 꺼진 뒤, 할머니의 무전과 마을에 남은 생존자들의 기록을 따라가면 어둠이 어디서 시작됐는지와 마지막으로 켜야 할 불이 드러납니다."
   },
   {
    "name": "astraea-vale",
@@ -11004,8 +11008,8 @@
  ],
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
-  "followers": 19,
-  "total": 15597,
+  "followers": 18,
+  "total": 15814,
   "days": [
    {
     "date": "2025-12-21",
@@ -12345,39 +12349,39 @@
    },
    {
     "date": "2026-11-20",
-    "count": 197
+    "count": 193
    },
    {
     "date": "2026-11-21",
-    "count": 92
+    "count": 90
    },
    {
     "date": "2026-11-22",
-    "count": 100
+    "count": 98
    },
    {
     "date": "2026-11-23",
-    "count": 78
+    "count": 77
    },
    {
     "date": "2026-11-24",
-    "count": 101
+    "count": 99
    },
    {
     "date": "2026-11-25",
-    "count": 70
+    "count": 64
    },
    {
     "date": "2026-11-26",
-    "count": 87
+    "count": 86
    },
    {
     "date": "2026-11-27",
-    "count": 181
+    "count": 180
    },
    {
     "date": "2026-11-28",
-    "count": 74
+    "count": 73
    },
    {
     "date": "2026-11-29",
@@ -12385,19 +12389,19 @@
    },
    {
     "date": "2026-11-30",
-    "count": 172
+    "count": 163
    },
    {
     "date": "2026-12-01",
-    "count": 141
+    "count": 135
    },
    {
     "date": "2026-12-02",
-    "count": 61
+    "count": 58
    },
    {
     "date": "2026-12-03",
-    "count": 495
+    "count": 494
    },
    {
     "date": "2026-12-04",
@@ -12481,7 +12485,11 @@
    },
    {
     "date": "2026-12-24",
-    "count": 45
+    "count": 147
+   },
+   {
+    "date": "2026-12-25",
+    "count": 154
    }
   ]
  }
