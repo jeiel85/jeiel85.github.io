@@ -1,6 +1,51 @@
 {
- "fetchedAt": "2026-12-25T00:53:26.022Z",
+ "fetchedAt": "2026-12-25T19:32:38.761Z",
  "repos": [
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-25T19:32:17Z",
+   "archived": false,
+   "sizeKb": 18731,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 955834
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 179,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
   {
    "name": "homebase",
    "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
@@ -9,26 +54,26 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-25T00:48:17Z",
+   "pushedAt": "2026-12-25T16:25:27Z",
    "archived": false,
-   "sizeKb": 8317,
+   "sizeKb": 5179,
    "license": "MIT",
    "primaryLanguage": "C#",
    "languages": [
     {
      "name": "C#",
      "color": "#7355dd",
-     "bytes": 3098214
+     "bytes": 3102487
     },
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 1477849
+     "bytes": 1510975
     },
     {
      "name": "PowerShell",
      "color": "#012456",
-     "bytes": 84048
+     "bytes": 89925
     },
     {
      "name": "Inno Setup",
@@ -54,16 +99,1792 @@
     "tailscale",
     "unifiedpush"
    ],
-   "releases": 123,
+   "releases": 124,
    "latestRelease": {
-    "tag": "v0.76.0",
-    "date": "2026-12-24T08:19:40Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.76.0"
+    "tag": "v0.78.2",
+    "date": "2026-12-25T16:17:38Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.78.2"
    },
-   "commits": 292,
+   "commits": 301,
    "workflows": 5,
    "images": [],
    "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
+  {
+   "name": "pangnova",
+   "description": "팡노바 - 딱 한 번 터치로 전부 터뜨리는 연쇄 폭발 게임",
+   "url": "https://github.com/jeiel85/pangnova",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-23T13:04:35Z",
+   "pushedAt": "2026-12-25T15:53:43Z",
+   "archived": false,
+   "sizeKb": 23165,
+   "license": null,
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 126775
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 9328
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1108
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 1020
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "폭탄을 던져 연쇄를 일으키고, 꺼지기 전에 다음 무리로 이어 가는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
+  },
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 172,
+   "forks": 21,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2026-12-25T12:33:13Z",
+   "archived": false,
+   "sizeKb": 115156,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3494919
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 92268
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 165,
+   "latestRelease": {
+    "tag": "v2.79.0",
+    "date": "2026-12-24T13:26:28Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.79.0"
+   },
+   "commits": 1422,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
+     "alt": "Watch the Markleaf film on YouTube"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "songi",
+   "description": "송이송이(가칭): 덩굴의 열매를 새총으로 쏘아 따는 안드로이드 놀이",
+   "url": "https://github.com/jeiel85/songi",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T11:57:21Z",
+   "pushedAt": "2026-12-25T12:15:47Z",
+   "archived": false,
+   "sizeKb": 7147,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 76564
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 33950
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 546
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/songi/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "덩굴에 매달린 열매를 새총으로 쏘아 땁니다. 같은 열매가 셋 이상 붙으면 따지고, 거기에만 매달려 있던 열매는 함께 떨어집니다."
+  },
+  {
+   "name": "wonkadeu",
+   "description": "원카드 (가칭): 곰·여우·부엉이와 하는 카드 놀이. Kotlin + Jetpack Compose",
+   "url": "https://github.com/jeiel85/wonkadeu",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T00:31:11Z",
+   "pushedAt": "2026-12-25T12:15:45Z",
+   "archived": false,
+   "sizeKb": 5496,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 69865
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 20201
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 588
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/wonkadeu/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "곰·여우·부엉이와 둘이서 하는 원카드입니다. 손에 든 카드를 먼저 다 내면 이깁니다. 시간 제한이 없고, 광고·결제가 없습니다."
+  },
+  {
+   "name": "ppodeuk",
+   "description": "",
+   "url": "https://github.com/jeiel85/ppodeuk",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T21:56:50Z",
+   "pushedAt": "2026-12-25T12:15:26Z",
+   "archived": false,
+   "sizeKb": 20232,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 69131
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 22271
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 503
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 6,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/ppodeuk/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "먼지 쌓인 물건을 손가락으로 문질러 닦는 놀이입니다. 찻잔, 장화, 주전자… 스무 가지 물건이 차례로 나옵니다. 시간 제한·점수·실패·광고·결제가 없습니다."
+  },
+  {
+   "name": "ssokssok",
+   "description": "쏙쏙 (가칭): 굴에서 나오는 다람쥐·토끼에게 먹이 주기. Kotlin + Jetpack Compose",
+   "url": "https://github.com/jeiel85/ssokssok",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T00:52:10Z",
+   "pushedAt": "2026-12-25T12:15:24Z",
+   "archived": false,
+   "sizeKb": 6735,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 49541
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 21124
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 529
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 7,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/ssokssok/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "굴에서 얼굴을 내미는 다람쥐와 토끼에게 먹이를 주는 1분짜리 놀이입니다. 다람쥐에게는 도토리, 토끼에게는 당근을 줍니다. 지는 일은 없고, 한 판에 몇 마리를 먹였는지를 셉니다. 광고·결제가 없습니다."
+  },
+  {
+   "name": "jangdan",
+   "description": "",
+   "url": "https://github.com/jeiel85/jangdan",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T06:37:55Z",
+   "pushedAt": "2026-12-25T11:59:52Z",
+   "archived": false,
+   "sizeKb": 6241,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 57469
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 22094
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 547
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 6,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "장구를 장단에 맞춰 치는 리듬 놀이입니다. 화면 왼쪽을 누르면 쿵(북편), 오른쪽을 누르면 덕(채편), 양쪽을 함께 누르면 덩입니다."
+  },
+  {
+   "name": "ppopgi",
+   "description": "인형 뽑기 (가칭): 집게로 인형을 뽑는 놀이 (Android, Jetpack Compose)",
+   "url": "https://github.com/jeiel85/ppopgi",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T11:14:09Z",
+   "pushedAt": "2026-12-25T11:48:42Z",
+   "archived": false,
+   "sizeKb": 22282,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 77689
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 23532
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 548
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "유리 상자 안의 인형을 집게로 뽑습니다. 화면을 누르고 있으면 집게가 오른쪽으로 가고, 손을 떼면 그 자리에서 내려가 집습니다."
+  },
+  {
+   "name": "omok",
+   "description": "",
+   "url": "https://github.com/jeiel85/omok",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T06:49:57Z",
+   "pushedAt": "2026-12-25T11:48:07Z",
+   "archived": false,
+   "sizeKb": 1645,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 49890
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 18395
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 525
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "컴퓨터와 두는 오목입니다. 13줄 판에서 검은 돌(나)이 먼저 두고, 가로·세로·대각선으로 다섯 개 이상을 먼저 이으면 이깁니다."
+  },
+  {
+   "name": "gamnamu",
+   "description": "",
+   "url": "https://github.com/jeiel85/gamnamu",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T06:21:56Z",
+   "pushedAt": "2026-12-25T11:48:05Z",
+   "archived": false,
+   "sizeKb": 7605,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 55440
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 17874
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 515
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "감나무에서 떨어지는 감을 바구니로 받는 놀이입니다. 화면을 누른 채 좌우로 끌면 바구니가 손가락을 따라갑니다. 한 판은 1분입니다."
+  },
+  {
+   "name": "teuri",
+   "description": "",
+   "url": "https://github.com/jeiel85/teuri",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T06:09:59Z",
+   "pushedAt": "2026-12-25T11:48:02Z",
+   "archived": false,
+   "sizeKb": 11625,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 48219
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19427
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 526
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "크리스마스트리에 장식을 다는 장난감입니다. 아래에서 장식을 고르고 나무를 누르면 그 자리에 달립니다. 점수도 끝도 없습니다."
+  },
+  {
+   "name": "sseolmae",
+   "description": "",
+   "url": "https://github.com/jeiel85/sseolmae",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T05:55:23Z",
+   "pushedAt": "2026-12-25T11:48:00Z",
+   "archived": false,
+   "sizeKb": 5978,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 60803
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19685
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 561
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "썰매를 타고 눈 언덕을 내려가는 놀이입니다. 화면 왼쪽이나 오른쪽을 누르고 있으면 그쪽으로 미끄러지고, 나무·눈사람·바위를 피해 아래 빨간 문까지 걸린 시간을 잽니다. 지는 일은 없고, 부딪히면 넘어져서 늦어질 뿐입니다."
+  },
+  {
+   "name": "poljjak",
+   "description": "",
+   "url": "https://github.com/jeiel85/poljjak",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T05:05:46Z",
+   "pushedAt": "2026-12-25T11:47:58Z",
+   "archived": false,
+   "sizeKb": 5572,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 47486
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 18838
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 529
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "개구리가 연잎을 밟고 연못을 올라가는 놀이입니다. 다음 연잎이 왼쪽 위에 있으면 화면 왼쪽을, 오른쪽 위에 있으면 오른쪽을 누릅니다. 밟고 있는 연잎은 오래 버티지 못해서, 머뭇거리면 가라앉습니다."
+  },
+  {
+   "name": "kkomul",
+   "description": "",
+   "url": "https://github.com/jeiel85/kkomul",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T01:20:58Z",
+   "pushedAt": "2026-12-25T11:47:55Z",
+   "archived": false,
+   "sizeKb": 5948,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 65699
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 22782
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 529
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "텃밭에서 애벌레를 몰아 잎을 먹이는 놀이입니다. 애벌레는 한번 출발하면 멈추지 않고, 화면을 밀거나 화살표를 눌러 가는 쪽만 바꿉니다. 먹을수록 길어지고 조금씩 빨라집니다."
+  },
+  {
+   "name": "bungeoppang",
+   "description": "붕어빵(가칭): 틀에 붓고 뒤집고 꺼내 손님에게 건네는 노점 놀이",
+   "url": "https://github.com/jeiel85/bungeoppang",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T00:10:32Z",
+   "pushedAt": "2026-12-25T11:47:53Z",
+   "archived": false,
+   "sizeKb": 9656,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 66491
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 18974
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 533
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/bungeoppang/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "겨울 저녁 붕어빵 노점을 보는 놀이입니다. 틀에 반죽을 붓고, 익으면 뒤집고, 다 구워지면 꺼내 손님에게 건넵니다. 손님은 얼마든지 기다리고, 지는 일이 없습니다. 광고·결제가 없습니다."
+  },
+  {
+   "name": "oreugol",
+   "description": "오르골(가칭): 종이에 핀을 꽂아 곡을 만드는 오르골 장난감",
+   "url": "https://github.com/jeiel85/oreugol",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T23:51:15Z",
+   "pushedAt": "2026-12-25T11:47:50Z",
+   "archived": false,
+   "sizeKb": 4137,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 59219
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19399
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 549
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/oreugol/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "종이에 핀을 꽂아 곡을 만드는 오르골 장난감입니다. 열쇠를 누르면 종이가 빗 아래로 지나가며 핀이 닿는 살이 울립니다. 점수·시간 제한·광고·결제가 없습니다."
+  },
+  {
+   "name": "alkkagi",
+   "description": "알까기(가칭): 돌 튕기기 놀이",
+   "url": "https://github.com/jeiel85/alkkagi",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T23:24:53Z",
+   "pushedAt": "2026-12-25T11:47:48Z",
+   "archived": false,
+   "sizeKb": 4412,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 62496
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 17362
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 544
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 6,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/alkkagi/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "바둑판 위에서 돌을 튕겨 상대 돌을 판 밖으로 내보내는 놀이입니다. 컴퓨터와 한 번씩 번갈아 튕깁니다. 시간 제한·광고·결제가 없습니다."
+  },
+  {
+   "name": "sareureu",
+   "description": "사르르(가칭): 색 모래 장난감",
+   "url": "https://github.com/jeiel85/sareureu",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T23:11:05Z",
+   "pushedAt": "2026-12-25T11:47:46Z",
+   "archived": false,
+   "sizeKb": 11821,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 54123
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 17394
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 521
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/sareureu/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "유리 액자 안에 색 모래를 붓고, 돌을 놓고, 물을 흘려 보는 모래 장난감입니다. 이기고 지는 것도 끝도 없습니다. 시간 제한·광고·결제가 없습니다."
+  },
+  {
+   "name": "dungsil",
+   "description": "둥실(가칭): 풍등을 띄워 별을 모으는 한 손가락 비행 놀이",
+   "url": "https://github.com/jeiel85/dungsil",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T22:40:09Z",
+   "pushedAt": "2026-12-25T11:47:44Z",
+   "archived": false,
+   "sizeKb": 5724,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 51901
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 16130
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 517
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dungsil/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "풍등 하나를 띄워 밤하늘의 별을 모으는 한 손가락 놀이입니다. 화면을 누르고 있으면 불이 타올라 올라가고, 떼면 내려갑니다. 떨어져도 끝나지 않고, 시간 제한·광고·결제가 없습니다."
+  },
+  {
+   "name": "yutmadang",
+   "description": "윷마당(가칭): 컴퓨터와 두는 윷놀이",
+   "url": "https://github.com/jeiel85/yutmadang",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T22:23:51Z",
+   "pushedAt": "2026-12-25T11:47:41Z",
+   "archived": false,
+   "sizeKb": 6126,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 62421
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 18828
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 517
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/yutmadang/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "컴퓨터와 두는 윷놀이입니다. 윷가락을 던지고, 말 넷을 먼저 한 바퀴 돌려 내보내면 이깁니다. 시간 제한·광고·결제가 없습니다."
+  },
+  {
+   "name": "tuho",
+   "description": "",
+   "url": "https://github.com/jeiel85/tuho",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T07:03:08Z",
+   "pushedAt": "2026-12-25T11:15:36Z",
+   "archived": false,
+   "sizeKb": 4745,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 50546
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 18877
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 508
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "화살을 던져 항아리에 넣는 투호 놀이입니다. 화면을 누른 채 뒤로 당겼다 놓으면 던집니다. 한 판은 화살 열 개입니다."
+  },
+  {
+   "name": "eoreum",
+   "description": "",
+   "url": "https://github.com/jeiel85/eoreum",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T07:24:31Z",
+   "pushedAt": "2026-12-25T11:15:34Z",
+   "archived": false,
+   "sizeKb": 3974,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 56593
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 17700
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 531
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "펭귄이 든 널빤지로 눈덩이를 쳐올려 얼음을 깨는 놀이입니다. 화면을 좌우로 끌면 펭귄이 따라오고, 눈덩이가 널빤지에 놓여 있을 때 손을 떼면 쳐올립니다."
+  },
+  {
+   "name": "dalgona",
+   "description": "",
+   "url": "https://github.com/jeiel85/dalgona",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T07:43:22Z",
+   "pushedAt": "2026-12-25T11:15:31Z",
+   "archived": false,
+   "sizeKb": 3903,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 52152
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 17944
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 514
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "달고나에 눌린 모양을 바늘로 긁어 뽑아내는 놀이입니다. 화면을 누르면 손가락보다 조금 왼쪽 위에 바늘 끝이 닿고, 눌린 선을 따라 천천히 그으면 선이 깊게 패입니다."
+  },
+  {
+   "name": "dotori",
+   "description": "",
+   "url": "https://github.com/jeiel85/dotori",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T08:05:59Z",
+   "pushedAt": "2026-12-25T11:15:29Z",
+   "archived": false,
+   "sizeKb": 6647,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 56822
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19323
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 528
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "다람쥐가 숲길을 달립니다. 화면을 누르면 뛰어서 통나무와 그루터기를 넘고, 도토리를 줍습니다."
+  },
+  {
+   "name": "nightseed-survivor-android",
+   "description": "잔불의 밤 / Nightseed Survivor: Godot 4 기반 5분 오프라인 2D 서바이버라이크",
+   "url": "https://github.com/jeiel85/nightseed-survivor-android",
+   "homepage": "https://jeiel85.github.io/nightseed-survivor-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-06T14:58:38Z",
+   "pushedAt": "2026-12-25T11:05:36Z",
+   "archived": false,
+   "sizeKb": 70115,
+   "license": null,
+   "primaryLanguage": "GDScript",
+   "languages": [
+    {
+     "name": "GDScript",
+     "color": "#355570",
+     "bytes": 582994
+    },
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 106835
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 61153
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 29529
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 15756
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 6028
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 5096
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 4302
+    }
+   ],
+   "topics": [
+    "android",
+    "gdscript",
+    "godot",
+    "godot4",
+    "offline-game",
+    "pixel-art",
+    "roguelite",
+    "survival-game",
+    "survivors-like",
+    "web-game"
+   ],
+   "releases": 42,
+   "latestRelease": {
+    "tag": "v0.37.0",
+    "date": "2026-12-25T11:01:08Z",
+    "url": "https://github.com/jeiel85/nightseed-survivor-android/releases/tag/v0.37.0"
+   },
+   "commits": 135,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-survivor-android/main/docs/images/readme.png",
+     "alt": "Nightseed Survivor key visual"
+    }
+   ],
+   "excerpt": "Godot 4.7.2로 제작 중인 2D 오프라인 서바이버라이크. 이동만 조작하고, 자동 발사 무기와 레벨업 선택으로 5분 동안 몰려드는 적을 버팁니다."
+  },
+  {
+   "name": "wild-haven-idle-android",
+   "description": "Wild Haven Idle은 야생동물 보호구역을 복원하고 구조 동물의 회복을 지원하는 로컬 우선 Android 방치형 시뮬레이션입니다.",
+   "url": "https://github.com/jeiel85/wild-haven-idle-android",
+   "homepage": "https://jeiel85.github.io/wild-haven-idle-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-13T01:42:45Z",
+   "pushedAt": "2026-12-25T11:05:33Z",
+   "archived": false,
+   "sizeKb": 31948,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 236803
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7040
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "datastore",
+    "github-pages",
+    "gradle",
+    "idle-game",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "play-store",
+    "wildlife"
+   ],
+   "releases": 11,
+   "latestRelease": {
+    "tag": "v0.6.5",
+    "date": "2026-12-25T08:20:06Z",
+    "url": "https://github.com/jeiel85/wild-haven-idle-android/releases/tag/v0.6.5"
+   },
+   "commits": 55,
+   "workflows": 3,
+   "images": [],
+   "excerpt": "숲속 보호구역을 복원하고, 다친 야생동물을 돌보는 방치형 힐링 게임"
+  },
+  {
+   "name": "zephyr-sky-android",
+   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
+   "url": "https://github.com/jeiel85/zephyr-sky-android",
+   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-20T02:03:18Z",
+   "pushedAt": "2026-12-25T11:05:30Z",
+   "archived": false,
+   "sizeKb": 2321,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 130225
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 20918
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 19167
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13693
+    },
+    {
+     "name": "Dart",
+     "color": "#00B4AB",
+     "bytes": 5328
+    }
+   ],
+   "topics": [
+    "android",
+    "github-pages",
+    "gradle",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "open-meteo",
+    "play-store",
+    "weather-app"
+   ],
+   "releases": 15,
+   "latestRelease": {
+    "tag": "v2.0.7",
+    "date": "2026-12-25T08:20:02Z",
+    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v2.0.7"
+   },
+   "commits": 151,
+   "workflows": 4,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
+     "alt": "Zephyr Sky feature graphic"
+    }
+   ],
+   "excerpt": "Zephyr Sky는 도시명 검색 또는 선택형 현재 위치로 실시간 날씨, 시간별 예보, 대기질 정보를 정제된 그라데이션 UI에 담아 보여주는 Android 날씨 앱입니다. Kotlin, Jetpack Compose, Material 3 기반으로 작성되었고, Open-Meteo의 무료 API를 사용합니다."
+  },
+  {
+   "name": "breath-space-android",
+   "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
+   "url": "https://github.com/jeiel85/breath-space-android",
+   "homepage": "https://jeiel85.github.io/breath-space-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T08:41:01Z",
+   "pushedAt": "2026-12-25T11:05:27Z",
+   "archived": false,
+   "sizeKb": 19305,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 122292
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "breathing-exercises",
+    "calm",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "meditation",
+    "mindfulness",
+    "relaxation",
+    "room-database"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.0.0",
+    "date": "2026-06-19T02:25:35Z",
+    "url": "https://github.com/jeiel85/breath-space-android/releases/tag/v1.0.0"
+   },
+   "commits": 17,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/breath-space-android/main/docs/assets/key-visual.png",
+     "alt": "Breath Space Key Visual"
+    }
+   ],
+   "excerpt": "바쁜 일상 속에서 온전히 나를 위해 숨을 고르는 고요한 공간"
+  },
+  {
+   "name": "stargaze-explorer-android",
+   "description": "실시간 별자리 탐색, 자이로/카메라 연동 AR 탐험, 나만의 관측 도감 및 사진 일기장, 커뮤니티 공유 및 가볼 만한 관측 장소 가이드 앱 (별자리 탐험)",
+   "url": "https://github.com/jeiel85/stargaze-explorer-android",
+   "homepage": "https://jeiel85.github.io/stargaze-explorer-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-27T01:27:00Z",
+   "pushedAt": "2026-12-25T11:05:25Z",
+   "archived": false,
+   "sizeKb": 24849,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 236181
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 10854
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 5222
+    }
+   ],
+   "topics": [
+    "android",
+    "ar",
+    "astronomy",
+    "constellation",
+    "gemini-api",
+    "jetpack-compose",
+    "kotlin",
+    "stargazing"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.1",
+    "date": "2026-06-19T02:27:23Z",
+    "url": "https://github.com/jeiel85/stargaze-explorer-android/releases/tag/v1.1"
+   },
+   "commits": 12,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "실시간 AR 천체 지도, 관측 날씨 분석, 별자리 도감, 사진 일기장을 한 화면 흐름으로 묶은 Android 별자리 관측 앱입니다. 밤하늘을 카메라로 비추며 주요 별자리를 탐색하고, 관측 장소의 날씨와 구름 상태를 기준으로 오늘 관측이 좋은지 판단할 수 있도록 설계했습니다."
+  },
+  {
+   "name": "nightseed-bastion-android",
+   "description": "Nightseed Bastion(나이트시드 바스티온)은 세로 모바일 화면에 최적화된 요새 생존 전략 액션 게임입니다. 플레이어는 저주받은 달빛 성채의 마지막 지배자로서 낮 → 황혼 → 밤 → 새벽을 반복하며, 성채 한가운데 박힌 나이트시드(Nightseed) 를 정화할 때까지 버텨내야 합니다.",
+   "url": "https://github.com/jeiel85/nightseed-bastion-android",
+   "homepage": "https://jeiel85.github.io/nightseed-bastion-preproduction/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-17T07:36:06Z",
+   "pushedAt": "2026-12-25T11:05:23Z",
+   "archived": false,
+   "sizeKb": 30404,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 251125
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 27164
+    },
+    {
+     "name": "GDScript",
+     "color": "#355570",
+     "bytes": 21762
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 551
+    }
+   ],
+   "topics": [
+    "android",
+    "gdscript",
+    "godot",
+    "godot4",
+    "mobile-game",
+    "pixel-art",
+    "strategy",
+    "tower-defense",
+    "indie-game",
+    "jetpack-compose",
+    "korean-game",
+    "kotlin",
+    "offline",
+    "rogue-lite",
+    "single-player"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.0.7",
+    "date": "2026-06-19T02:24:41Z",
+    "url": "https://github.com/jeiel85/nightseed-bastion-android/releases/tag/v1.0.7"
+   },
+   "commits": 24,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/key-visual/Nightseed%20Bastion.png",
+     "alt": "Nightseed Bastion Key Visual"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-01.png",
+     "alt": "Main menu"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-02.png",
+     "alt": "Day phase build"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-03.png",
+     "alt": "Deploy defenses"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-04.png",
+     "alt": "Dusk omens & bargains"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-05.png",
+     "alt": "Night combat"
+    }
+   ],
+   "excerpt": "이 저장소의 실제 제품 구현은 Android 네이티브 앱입니다 — Kotlin + Jetpack Compose, 소스는 app/, 빌드는 Gradle. 현재 버전은 v1.0.8 (vc11) 이고, Play Console 비공개 테스트(alpha) 트랙으로 배포합니다."
+  },
+  {
+   "name": "pulpit-ink-android",
+   "description": "Mobile sermon assistant for Android — record sermons and let AI transcribe (Whisper), format scripture, and generate outlines (Gemini).",
+   "url": "https://github.com/jeiel85/pulpit-ink-android",
+   "homepage": "https://jeiel85.github.io/pulpit-ink-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-23T13:26:24Z",
+   "pushedAt": "2026-12-25T11:05:20Z",
+   "archived": false,
+   "sizeKb": 77847,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 414947
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 15966
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6062
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 4677
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1126
+    }
+   ],
+   "topics": [
+    "ai-app",
+    "android",
+    "bible",
+    "christian",
+    "gemini-api",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "on-device-ai",
+    "openai",
+    "room-database",
+    "sermon",
+    "speech-to-text",
+    "transcription",
+    "whisper"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.8.3",
+    "date": "2026-06-19T02:25:07Z",
+    "url": "https://github.com/jeiel85/pulpit-ink-android/releases/tag/v1.8.3"
+   },
+   "commits": 38,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/feature-graphic-1024x500.png",
+     "alt": "Pulpit Ink"
+    }
+   ],
+   "excerpt": "Sermons, transcribed in ink. 설교를 녹음하면 AI가 글로, 성경 구절로, 아웃라인으로 옮겨 줍니다."
+  },
+  {
+   "name": "retro-pixel-racer-android",
+   "description": "A nostalgic 2D pixel-art racing game featuring retro visual styles, 8-bit sound effects, track variety, car upgrades, simulated global multiplayer competitions, daily missions, and responsive performance.",
+   "url": "https://github.com/jeiel85/retro-pixel-racer-android",
+   "homepage": "https://jeiel85.github.io/retro-pixel-racer-android/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-05-31T13:10:48Z",
+   "pushedAt": "2026-12-25T11:05:18Z",
+   "archived": false,
+   "sizeKb": 15765,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 198529
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    }
+   ],
+   "topics": [
+    "android",
+    "github-pages",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "pixel-art",
+    "play-store",
+    "racing-game",
+    "retro-game",
+    "retro-racer",
+    "sqlite"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.3",
+    "date": "2026-06-19T02:27:17Z",
+    "url": "https://github.com/jeiel85/retro-pixel-racer-android/releases/tag/v1.3"
+   },
+   "commits": 14,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/retro-pixel-racer-android/main/store-graphics/play-console-current/feature_graphic_1024.png",
+     "alt": "Retro Pixel Racer Banner"
+    }
+   ],
+   "excerpt": "Retro Pixel Racer는 80년대 고전 아케이드의 강렬한 레이싱 재미를 안드로이드 모바일 환경에서 현대적인 Jetpack Compose 기술로 우아하게 재해석한 2D 픽셀 아트 레이싱 게임입니다."
+  },
+  {
+   "name": "veritas-bible-android",
+   "description": "오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱",
+   "url": "https://github.com/jeiel85/veritas-bible-android",
+   "homepage": "https://jeiel85.github.io/veritas-bible-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-22T01:06:37Z",
+   "pushedAt": "2026-12-25T11:05:15Z",
+   "archived": false,
+   "sizeKb": 17590,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 640561
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 23879
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 20265
+    }
+   ],
+   "topics": [
+    "android",
+    "bible",
+    "bible-study",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 10,
+   "latestRelease": {
+    "tag": "v1.8.4",
+    "date": "2026-12-25T10:56:57Z",
+    "url": "https://github.com/jeiel85/veritas-bible-android/releases/tag/v1.8.4"
+   },
+   "commits": 118,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/veritas-bible-android/main/docs/assets/feature-graphic.png",
+     "alt": "Veritas Bible feature graphic"
+    }
+   ],
+   "excerpt": "Veritas Bible은 오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱입니다. Veritas는 라틴어로 “진리”를 뜻하며, 성경 본문과 개인 연구 기록을 조용하고 신뢰할 수 있는 방식으로 다루는 것을 목표로 합니다."
+  },
+  {
+   "name": "dockmode-android",
+   "description": "Android 충전 거치대용 시계·달력 대시보드. Kotlin + Jetpack Compose + DreamService 기반 로컬 우선 앱.",
+   "url": "https://github.com/jeiel85/dockmode-android",
+   "homepage": "https://jeiel85.github.io/dockmode-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-22T07:01:23Z",
+   "pushedAt": "2026-12-25T11:05:13Z",
+   "archived": false,
+   "sizeKb": 3205,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 150420
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6652
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 4231
+    }
+   ],
+   "topics": [
+    "android",
+    "calendar",
+    "clock",
+    "dreamservice",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "standby",
+    "dockmode"
+   ],
+   "releases": 5,
+   "latestRelease": {
+    "tag": "v1.3.1",
+    "date": "2026-12-25T10:55:21Z",
+    "url": "https://github.com/jeiel85/dockmode-android/releases/tag/v1.3.1"
+   },
+   "commits": 33,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/01-home.png",
+     "alt": "DockMode 홈 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/02-settings.png",
+     "alt": "DockMode 설정 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/03-standby-minimal.png",
+     "alt": "미니멀 대기 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/04-standby-digital.png",
+     "alt": "디지털 대기 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/05-standby-calendar.png",
+     "alt": "캘린더 중심 대기 화면"
+    }
+   ],
+   "excerpt": "Android 충전 거치대용 시계·달력 대시보드 앱입니다."
+  },
+  {
+   "name": "markscene-android",
+   "description": "MarkScene은 사진을 검색 가능한 개인 비주얼 메모로 바꾸는 로컬 우선 Android 앱입니다.",
+   "url": "https://github.com/jeiel85/markscene-android",
+   "homepage": "https://jeiel85.github.io/markscene-android/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-04-30T03:22:42Z",
+   "pushedAt": "2026-12-25T11:05:11Z",
+   "archived": false,
+   "sizeKb": 1870,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 447184
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7022
+    }
+   ],
+   "topics": [
+    "android",
+    "android-photo-picker",
+    "byok",
+    "camerax",
+    "github-pages",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "mlkit",
+    "photo-notes",
+    "play-store",
+    "privacy-first",
+    "room",
+    "visual-notes"
+   ],
+   "releases": 30,
+   "latestRelease": {
+    "tag": "v2.6.11",
+    "date": "2026-12-25T10:56:35Z",
+    "url": "https://github.com/jeiel85/markscene-android/releases/tag/v2.6.11"
+   },
+   "commits": 133,
+   "workflows": 4,
+   "images": [],
+   "excerpt": "사진 속 장면을 태그, 메모, 기억 유형으로 정리해 나중에 바로 찾는 Android 비주얼 메모 앱입니다."
+  },
+  {
+   "name": "haetsalnyang",
+   "description": "햇살냥 — 햇볕 자리에 고양이들을 끼워 재우는 힐링 퍼즐 (Android)",
+   "url": "https://github.com/jeiel85/haetsalnyang",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-23T13:22:12Z",
+   "pushedAt": "2026-12-25T10:48:32Z",
+   "archived": false,
+   "sizeKb": 3326,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 38543
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/haetsalnyang/main/docs/screen-done.png",
+     "alt": "햇볕 자리에서 모두 잠든 고양이들"
+    }
+   ],
+   "excerpt": "햇볕이 드는 자리에 몸이 긴 고양이들을 돌려 끼워 모두 낮잠을 재우는 퍼즐입니다. 재운 방은 모음에 남습니다."
+  },
+  {
+   "name": "jeiel85",
+   "description": "프로필 꾸미기",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2026-12-25T03:10:32Z",
+   "archived": false,
+   "sizeKb": 63,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
   },
   {
    "name": "lumen-hollow",
@@ -75,7 +1896,7 @@
    "createdAt": "2026-11-05T13:34:45Z",
    "pushedAt": "2026-12-25T00:28:17Z",
    "archived": false,
-   "sizeKb": 11340,
+   "sizeKb": 11345,
    "license": "NOASSERTION",
    "primaryLanguage": "JavaScript",
    "languages": [
@@ -92,7 +1913,7 @@
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 51676
+     "bytes": 51688
     },
     {
      "name": "Java",
@@ -165,79 +1986,1205 @@
    "excerpt": "정전된 작은 마을. 낮에는 골목을 뒤져 퓨즈를 모으고, 밤에는 손전등과 가로등 불빛에 기대 어둠 속 그늘이를 버틴다. 꺼진 배전함에 하나씩 퓨즈를 끼워 마을 전체에 다시 불을 밝히는 아이소메트릭 로우폴리 생존 게임 프로토타입입니다. 그날 밤 세상의 불이 꺼진 뒤, 할머니의 무전과 마을에 남은 생존자들의 기록을 따라가면 어둠이 어디서 시작됐는지와 마지막으로 켜야 할 불이 드러납니다."
   },
   {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 172,
-   "forks": 20,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-24T12:57:07Z",
+   "name": "kkakkung",
+   "description": "",
+   "url": "https://github.com/jeiel85/kkakkung",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T19:36:51Z",
+   "pushedAt": "2026-12-24T21:23:28Z",
    "archived": false,
-   "sizeKb": 115080,
-   "license": "Apache-2.0",
+   "sizeKb": 929,
+   "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 3494919
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 92268
+     "bytes": 48583
     },
     {
      "name": "Python",
      "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
+     "bytes": 16740
     }
    ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 165,
-   "latestRelease": {
-    "tag": "v2.79.0",
-    "date": "2026-12-24T13:26:28Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.79.0"
-   },
-   "commits": 1420,
-   "workflows": 5,
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
    "images": [
     {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
-     "alt": "Watch the Markleaf film on YouTube"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+     "url": "https://raw.githubusercontent.com/jeiel85/kkakkung/main/docs/screens.jpg",
+     "alt": "카드 한 장을 뒤집은 판, 짝을 다 찾은 판, 12쌍 판, 다 찾은 판 모음"
     }
    ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
+   "excerpt": "같은 그림 카드 둘을 찾는 기억 놀이입니다. 덮인 카드를 둘씩 뒤집어, 같은 그림이면 짝이 되고 다르면 다시 덮입니다. 시간 제한·점수·광고·실패가 없습니다."
+  },
+  {
+   "name": "allokdallok",
+   "description": "",
+   "url": "https://github.com/jeiel85/allokdallok",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T19:26:40Z",
+   "pushedAt": "2026-12-24T21:23:25Z",
+   "archived": false,
+   "sizeKb": 1365,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 59486
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19581
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 6,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/allokdallok/main/docs/screens.jpg",
+     "alt": "칠하는 중인 하트, 다 칠한 그림, 빈칸 없는 달밤 그림, 칠한 그림 모음"
+    }
+   ],
+   "excerpt": "번호를 따라 칸을 칠해 그림을 완성하는 놀이입니다(숫자 색칠, 컬러 바이 넘버). 칸마다 적힌 번호의 색으로만 칠해지므로 틀리게 칠할 일이 없습니다. 시간 제한·점수·광고·실패가 없습니다."
+  },
+  {
+   "name": "maedeup",
+   "description": "",
+   "url": "https://github.com/jeiel85/maedeup",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T19:13:02Z",
+   "pushedAt": "2026-12-24T21:23:22Z",
+   "archived": false,
+   "sizeKb": 877,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 55906
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 20584
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/maedeup/main/docs/screens.jpg",
+     "alt": "엉킨 곳이 하나인 첫 매듭, 풀린 첫 매듭과 완료 패널, 엉킨 줄이 붉게 보이는 9번째 매듭, 다 풀어 금빛이 된 21번째 매듭"
+    }
+   ],
+   "excerpt": "엉킨 줄을 푸는 놀이입니다. 구슬 몇 개가 줄로 이어져 있고, 구슬을 끌어 옮겨 줄이 서로 가로지르지 않게 만들면 매듭이 풀립니다. 시간 제한·점수·광고·실패가 없습니다."
+  },
+  {
+   "name": "natmalbat",
+   "description": "",
+   "url": "https://github.com/jeiel85/natmalbat",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T18:53:19Z",
+   "pushedAt": "2026-12-24T21:23:20Z",
+   "archived": false,
+   "sizeKb": 1361,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 54201
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 17572
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/natmalbat/main/docs/screens.jpg",
+     "alt": "과일 낱말을 찾는 첫 낱말밭, 낱말을 모두 찾은 바다 낱말밭과 완료 패널, 비스듬한 낱말이 있는 13번째 낱말밭, 7x9칸의 66번째 낱말밭"
+    }
+   ],
+   "excerpt": "글자판에 숨은 낱말을 찾는 놀이입니다(낱말 찾기, 워드 서치). 판마다 주제가 하나 있고, 그 주제의 낱말 몇 개가 가로·세로·비스듬히 숨어 있습니다. 시간 제한·점수·광고·실패가 없습니다."
+  },
+  {
+   "name": "hwaljjak",
+   "description": "",
+   "url": "https://github.com/jeiel85/hwaljjak",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T18:40:57Z",
+   "pushedAt": "2026-12-24T21:23:17Z",
+   "archived": false,
+   "sizeKb": 1318,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 46107
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 17423
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/hwaljjak/main/docs/screens.jpg",
+     "alt": "첫 뜰, 꽃이 모두 핀 뜰과 완료 패널, 디딤돌이 있는 겨울 동백 뜰, 여름 해바라기 뜰"
+    }
+   ],
+   "excerpt": "뜰의 꽃을 모두 피우는 퍼즐입니다(불 켜기, 라이츠 아웃 규칙). 꽃을 누르면 그 꽃과 위·아래·옆의 꽃이 함께 피거나 오므립니다. 한 송이도 남김없이 피면 끝납니다. 시간 제한·점수·광고·실패가 없습니다."
+  },
+  {
+   "name": "byeoljari",
+   "description": "",
+   "url": "https://github.com/jeiel85/byeoljari",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T18:26:31Z",
+   "pushedAt": "2026-12-24T21:23:14Z",
+   "archived": false,
+   "sizeKb": 796,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 56640
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19857
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/byeoljari/main/docs/screens.jpg",
+     "alt": "첫 밤하늘, 별 일곱 개를 모두 이은 새벽녘 하늘과 완료 패널, 줄을 잇는 중인 13번째 밤하늘, 은하수 빛의 44번째 밤하늘"
+    }
+   ],
+   "excerpt": "밤하늘의 별 사이에 줄을 이어 별자리를 그리는 퍼즐입니다(하시, 다리 놓기 규칙). 별마다 적힌 숫자만큼 줄을 잇고, 모든 별이 하나로 이어지면 별자리가 떠오릅니다. 시간 제한·점수·광고·실패가 없습니다."
+  },
+  {
+   "name": "gajireon",
+   "description": "",
+   "url": "https://github.com/jeiel85/gajireon",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T18:10:35Z",
+   "pushedAt": "2026-12-24T21:23:11Z",
+   "archived": false,
+   "sizeKb": 1625,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 48890
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 15909
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/gajireon/main/docs/screens.jpg",
+     "alt": "4칸 첫 판, 같은 숫자가 겹쳐 붉게 보이는 칸, 6칸 판, 9칸 판"
+    }
+   ],
+   "excerpt": "숫자를 가지런히 채우는 스도쿠입니다. 가로줄·세로줄·굵은 네모마다 같은 숫자가 한 번씩만 들어가게 빈칸을 채웁니다. 4칸 판에서 시작해 6칸, 9칸으로 커집니다. 시간 제한·점수·광고·실패가 없고, 틀린 숫자는 벌 없이 겹친 칸만 붉게 알려 줍니다."
+  },
+  {
+   "name": "oreurak",
+   "description": "",
+   "url": "https://github.com/jeiel85/oreurak",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T17:59:57Z",
+   "pushedAt": "2026-12-24T21:23:08Z",
+   "archived": false,
+   "sizeKb": 890,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 53711
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 16393
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/oreurak/main/docs/screens.jpg",
+     "alt": "새벽의 작은 언덕, 별밤의 뾰족한 봉우리, 다 걸은 한낮의 산길, 패 스물여덟 장의 가장 높은 산"
+    }
+   ],
+   "excerpt": "산 모양으로 놓인 숫자 패를 걷어 가는 카드 놀이입니다. 놓인 패보다 하나 크거나 하나 작은 패를 눌러 그 위에 올리고, 걷을 패가 없으면 더미에서 한 장 넘깁니다. 패를 걷으면 그 밑에 덮여 있던 패가 뒤집혀 열립니다. 산의 패를 모두 걷으면 산길 하나를 다 걸은 것입니다. 시간 제한·점수·광고·실패가 없습니다."
+  },
+  {
+   "name": "toktok",
+   "description": "",
+   "url": "https://github.com/jeiel85/toktok",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T17:47:12Z",
+   "pushedAt": "2026-12-24T21:23:05Z",
+   "archived": false,
+   "sizeKb": 1626,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 55113
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 16195
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/toktok/main/docs/screens.jpg",
+     "alt": "레몬 에이드 첫 잔, 무지개 방울이 생긴 모습, 18번 터뜨려 완성한 밤의 블루 소다, 여섯 가지 방울이 든 26번째 잔"
+    }
+   ],
+   "excerpt": "탄산 잔 속의 방울을 터뜨리는 퍼즐입니다. 같은 과일 방울이 둘 이상 붙어 있으면 눌러서 한꺼번에 터뜨리고, 잔이 바라는 과일 방울을 다 모으면 한 잔이 완성됩니다. 터진 자리로 아래 방울이 떠오르고 새 방울이 바닥에서 올라옵니다. 시간 제한·횟수 제한·광고·실패가 없습니다."
+  },
+  {
+   "name": "ssukssuk",
+   "description": "",
+   "url": "https://github.com/jeiel85/ssukssuk",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T17:34:32Z",
+   "pushedAt": "2026-12-24T21:23:02Z",
+   "archived": false,
+   "sizeKb": 992,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 52126
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 14206
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/ssukssuk/main/docs/screens.jpg",
+     "alt": "씨앗과 새싹이 자라는 첫 화단, 잎이 모인 두 번째 화단, 38번 밀어 열매가 자란 화단, 돌이 놓인 달밤 화단"
+    }
+   ],
+   "excerpt": "화단을 한쪽으로 밀어 같은 것끼리 만나게 해 키우는 합치기 퍼즐입니다(2048류). 씨앗 둘이 만나면 새싹, 새싹 둘이 만나면 잎이 되고, 꽃봉오리·꽃·열매·나무·큰 나무까지 자랍니다. 화단이 바라는 것이 자라면 다음 화단으로 갑니다. 시간 제한·점수·광고·실패가 없고, 움직일 곳이 없으면 바람이 작은 것들을 데려갑니다."
+  },
+  {
+   "name": "jjakkung",
+   "description": "",
+   "url": "https://github.com/jeiel85/jjakkung",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T17:23:49Z",
+   "pushedAt": "2026-12-24T21:22:58Z",
+   "archived": false,
+   "sizeKb": 1224,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 54231
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 14521
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/jjakkung/main/docs/screens.jpg",
+     "alt": "해·달·별·구름 패가 놓인 첫 판, 패가 아래로 모이는 일곱 번째 판, 그림이 늘어난 달밤 판, 28쌍을 모두 맞춘 판"
+    }
+   ],
+   "excerpt": "같은 그림 패 둘을 찾아 잇는 짝 맞추기 퍼즐입니다(사천성류). 두 패 사이를 빈칸으로만, 두 번까지 꺾는 길로 이을 수 있으면 짝이 되어 사라집니다. 길은 판 바깥으로 돌아가도 됩니다. 시간 제한·점수·광고·실패가 없고, 이을 짝이 없으면 패가 알아서 섞입니다."
+  },
+  {
+   "name": "nungil",
+   "description": "",
+   "url": "https://github.com/jeiel85/nungil",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T16:57:23Z",
+   "pushedAt": "2026-12-24T21:22:55Z",
+   "archived": false,
+   "sizeKb": 1343,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 50243
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13354
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nungil/main/docs/screens.jpg",
+     "alt": "통나무 사이에 갇힌 빨간 썰매, 노을 눈길, 통나무가 빽빽한 26번째 눈길, 22번 밀어 썰매가 나간 달밤 눈길"
+    }
+   ],
+   "excerpt": "눈 덮인 마당에서 통나무를 밀어 길을 내고 썰매를 오른쪽 끝으로 내보내는 밀기 퍼즐입니다. 통나무와 썰매는 놓인 방향으로만 미끄러집니다. 시간 제한·점수·광고·실패가 없고, 민 횟수만 조용히 셉니다."
+  },
+  {
+   "name": "byeolsatang",
+   "description": "",
+   "url": "https://github.com/jeiel85/byeolsatang",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T16:45:29Z",
+   "pushedAt": "2026-12-24T21:22:52Z",
+   "archived": false,
+   "sizeKb": 1601,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 50636
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 12651
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 7,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/byeolsatang/main/docs/screens.jpg",
+     "alt": "사탕이 가득한 첫 병의 판, 사탕이 떨어지는 모습, 달밤 가게의 세 가지 목표, 여섯 가지 사탕이 나오는 26번째 병"
+    }
+   ],
+   "excerpt": "사탕판에서 이웃한 사탕 둘을 바꿔 같은 사탕 셋 이상을 한 줄로 맞추는 매치3 퍼즐입니다. 맞춘 사탕은 병에 담기고, 병이 원하는 사탕을 다 모으면 다음 병으로 갑니다. 이동 횟수 제한·시간 제한·점수·광고·실패가 없고, 옮길 곳이 없으면 사탕이 알아서 섞입니다."
+  },
+  {
+   "name": "saekdong",
+   "description": "",
+   "url": "https://github.com/jeiel85/saekdong",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T16:30:24Z",
+   "pushedAt": "2026-12-24T21:22:49Z",
+   "archived": false,
+   "sizeKb": 1224,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 50201
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 12116
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/saekdong/main/docs/screens.jpg",
+     "alt": "육각 마루에 쌓인 방석 더미, 방석을 다 걷은 마루, 달밤 마루, 빛깔이 다섯 가지인 26번째 마루"
+    }
+   ],
+   "excerpt": "육각 마루에 색동 방석 더미를 놓아 같은 빛깔끼리 모으는 정리 퍼즐입니다. 이웃한 더미의 맨 위 빛깔이 같으면 방석이 한 더미로 모이고, 같은 빛깔 8장이 모이면 걷어 갑니다. 정해진 장수를 걷으면 다음 마루로 갑니다. 시간 제한·점수·광고·실패가 없고, 자리가 다 차면 가장 높은 더미를 치워 줍니다."
+  },
+  {
+   "name": "teotbat",
+   "description": "",
+   "url": "https://github.com/jeiel85/teotbat",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T16:08:10Z",
+   "pushedAt": "2026-12-24T21:22:46Z",
+   "archived": false,
+   "sizeKb": 1208,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 43986
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 11085
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 7,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/teotbat/main/docs/screens.jpg",
+     "alt": "모종판을 놓은 첫 텃밭, 꽃줄이 핀 가을 텃밭, 달밤 텃밭, 모종이 가득한 26번째 텃밭"
+    }
+   ],
+   "excerpt": "모종판(블록 조각)을 밭에 놓아 가로나 세로 한 줄을 가득 채우면 그 줄에 꽃이 피며 비워지는 블록 놓기 퍼즐입니다. 정해진 수의 꽃줄을 피우면 다음 텃밭으로 갑니다. 시간 제한·점수·광고·실패가 없고, 놓을 자리가 없으면 새 모종판을 받아 옵니다."
+  },
+  {
+   "name": "dalmaji",
+   "description": "",
+   "url": "https://github.com/jeiel85/dalmaji",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T15:59:50Z",
+   "pushedAt": "2026-12-24T21:22:43Z",
+   "archived": false,
+   "sizeKb": 1187,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 43565
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 9981
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dalmaji/main/docs/screens.jpg",
+     "alt": "달이 떨어지는 병, 보름달 하나, 가득 찬 병, 구름이 달을 데려가는 모습"
+    }
+   ],
+   "excerpt": "밤하늘 유리병에 달을 하나씩 떨어뜨리는 물리 합치기 놀이입니다. 같은 만큼 찬 달 둘이 닿으면 더 찬 달 하나가 되고, 실달에서 시작해 여덟 번 차오르면 보름달이 됩니다. 시간 제한·광고·실패가 없습니다. 병이 가득 차면 구름이 지나가며 윗달들을 데려갑니다."
+  },
+  {
+   "name": "jongibae",
+   "description": "",
+   "url": "https://github.com/jeiel85/jongibae",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T15:42:00Z",
+   "pushedAt": "2026-12-24T21:22:40Z",
+   "archived": false,
+   "sizeKb": 888,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 44797
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 9631
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/jongibae/main/docs/screens.jpg",
+     "alt": "첫 연못, 일곱 번째 연못, 열여섯 번째 달밤 연못, 모음"
+    }
+   ],
+   "excerpt": "연못에 떠 있는 종이배를 하나씩 눌러 뱃머리 쪽으로 떠나보내는 퍼즐입니다. 앞에 다른 배나 연잎이 있으면 부딪히고 제자리로 돌아옵니다. 시간 제한·점수·광고·실패가 없고, 어떤 순서로 보내도 막다른 판이 되지 않습니다."
+  },
+  {
+   "name": "joyakdol",
+   "description": "",
+   "url": "https://github.com/jeiel85/joyakdol",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T15:28:05Z",
+   "pushedAt": "2026-12-24T21:22:37Z",
+   "archived": false,
+   "sizeKb": 885,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 46960
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6680
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/joyakdol/main/docs/screens.jpg",
+     "alt": "돌을 든 모습, 열여섯 번째 물가, 다 걷어 낸 물가의 돌탑, 모음"
+    }
+   ],
+   "excerpt": "물가에 놓인 조약돌에서 같은 그림 두 개를 골라 걷어 내는 짝 맞추기 퍼즐입니다. 두 돌은 두 번까지만 꺾이는 길로 이어져야 걷어 낼 수 있고, 길은 빈자리와 물가 바깥 둘레로만 지나갑니다. 시간 제한·점수·광고가 없고, 맞출 짝이 하나도 없으면 물결이 남은 돌을 섞어 줍니다."
+  },
+  {
+   "name": "deonggul",
+   "description": "",
+   "url": "https://github.com/jeiel85/deonggul",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T15:18:47Z",
+   "pushedAt": "2026-12-24T21:22:35Z",
+   "archived": false,
+   "sizeKb": 1103,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 43216
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 8400
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/deonggul/main/docs/screens.jpg",
+     "alt": "덩굴을 끄는 중, 열여섯 번째 울타리, 다 덮은 울타리, 모음"
+    }
+   ],
+   "excerpt": "같은 꽃 두 송이를 덩굴로 이어, 울타리를 빈 칸 없이 덮는 길 잇기 퍼즐입니다. 덮은 울타리는 모음에 남습니다."
+  },
+  {
+   "name": "dagwasang",
+   "description": "",
+   "url": "https://github.com/jeiel85/dagwasang",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T15:08:35Z",
+   "pushedAt": "2026-12-24T21:22:32Z",
+   "archived": false,
+   "sizeKb": 1536,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 47522
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 10863
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 9,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dagwasang/main/docs/screens.jpg",
+     "alt": "소반에 올리는 중, 모두 대접한 상, 열여섯 번째 상, 모음"
+    }
+   ],
+   "excerpt": "겹겹이 쌓인 다식을 하나씩 소반에 올려, 같은 것 셋을 모아 손님상에 내는 퍼즐입니다(세 개 맞추기). 다 대접한 상은 접시에 담긴 모습으로 모음에 남습니다."
+  },
+  {
+   "name": "guseulbyeong",
+   "description": "구슬병(가칭) - 구슬을 병마다 한 빛깔로 모으는 정리 퍼즐",
+   "url": "https://github.com/jeiel85/guseulbyeong",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T14:04:07Z",
+   "pushedAt": "2026-12-24T21:22:28Z",
+   "archived": false,
+   "sizeKb": 1367,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 33746
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6521
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/guseulbyeong/main/docs/screens.jpg",
+     "alt": "구슬을 든 모습, 완성, 여덟 병, 모음"
+    }
+   ],
+   "excerpt": "유리병에 섞여 담긴 구슬을 한 알씩 옮겨, 병마다 한 빛깔로 모으는 정리 퍼즐입니다. 정리한 선반은 모음에 남습니다."
+  },
+  {
+   "name": "sutul",
+   "description": "수틀(가칭) - 숫자 단서로 십자수 무늬를 놓는 퍼즐",
+   "url": "https://github.com/jeiel85/sutul",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T13:58:37Z",
+   "pushedAt": "2026-12-24T21:22:25Z",
+   "archived": false,
+   "sizeKb": 1688,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 34639
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7146
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/sutul/main/docs/screens.jpg",
+     "alt": "놓는 중, 완성, 대청마루, 모음"
+    }
+   ],
+   "excerpt": "줄마다 적힌 숫자를 단서로, 수틀의 천에 십자수 무늬를 한 땀씩 놓는 퍼즐입니다(네모 로직). 다 놓은 무늬는 모음에 남습니다."
+  },
+  {
+   "name": "muldeurim",
+   "description": "물들임(가칭) - 천을 한 빛깔로 물들이는 퍼즐",
+   "url": "https://github.com/jeiel85/muldeurim",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T13:53:55Z",
+   "pushedAt": "2026-12-24T21:22:21Z",
+   "archived": false,
+   "sizeKb": 1369,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 29980
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6329
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/muldeurim/main/docs/screens.jpg",
+     "alt": "물들이는 중, 완성, 물가, 모음"
+    }
+   ],
+   "excerpt": "얼룩덜룩한 천을 왼쪽 위 귀퉁이부터 물감에 담가, 온 천을 한 빛깔로 물들이는 퍼즐입니다. 물들인 천은 모음에 남습니다."
+  },
+  {
+   "name": "mulgil",
+   "description": "물길(가칭) - 칸을 돌려 물길을 잇는 퍼즐",
+   "url": "https://github.com/jeiel85/mulgil",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T13:48:42Z",
+   "pushedAt": "2026-12-24T21:22:18Z",
+   "archived": false,
+   "sizeKb": 1492,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 30991
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6389
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/mulgil/main/docs/screens.jpg",
+     "alt": "잇는 중, 완성, 달밤 뜰, 모음"
+    }
+   ],
+   "excerpt": "들판의 칸을 돌려 물길을 잇고, 샘물을 모든 꽃봉오리까지 보내는 퍼즐입니다. 물이 닿은 봉오리는 꽃이 핍니다. 꽃이 다 핀 들판은 모음에 남습니다."
+  },
+  {
+   "name": "jogakbo",
+   "description": "조각보(가칭) - 천 조각으로 보자기를 짓는 맞추기 퍼즐",
+   "url": "https://github.com/jeiel85/jogakbo",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T13:43:05Z",
+   "pushedAt": "2026-12-24T21:22:14Z",
+   "archived": false,
+   "sizeKb": 1546,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 34219
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7632
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 6,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/jogakbo/main/docs/screens.jpg",
+     "alt": "놓는 중, 완성, 감물 바탕, 모음"
+    }
+   ],
+   "excerpt": "색색의 천 조각을 끌어다 빈 천을 빈틈없이 채워 보자기 한 장을 짓는 맞추기 퍼즐입니다. 다 지은 보자기는 모음에 남습니다."
+  },
+  {
+   "name": "deungbulgil",
+   "description": "등불길(가칭) - 등불을 놓아 마당을 밝히는 퍼즐",
+   "url": "https://github.com/jeiel85/deungbulgil",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T13:35:50Z",
+   "pushedAt": "2026-12-24T21:22:10Z",
+   "archived": false,
+   "sizeKb": 1368,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 29736
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6751
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 6,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/deungbulgil/main/docs/screens.jpg",
+     "alt": "놓는 중, 완성, 비 갠 밤, 모음"
+    }
+   ],
+   "excerpt": "밤 마당에 등불을 놓아 모든 칸을 밝히는 퍼즐입니다. 다 밝힌 마당은 모음에 남습니다."
+  },
+  {
+   "name": "geumieum",
+   "description": "금이음(가칭) - 깨진 그릇을 맞추고 금으로 메우는 힐링 게임",
+   "url": "https://github.com/jeiel85/geumieum",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-23T22:55:49Z",
+   "pushedAt": "2026-12-24T21:22:07Z",
+   "archived": false,
+   "sizeKb": 1441,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 48403
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6283
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 10,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/geumieum/main/docs/screen-done.png",
+     "alt": "금으로 이어진 그릇"
+    }
+   ],
+   "excerpt": "깨진 그릇의 조각을 제자리에 붙이고, 금이 간 자리를 손끝으로 따라가며 금으로 메우는 게임입니다(킨츠기). 고친 그릇은 선반에 남습니다."
+  },
+  {
+   "name": "silmungchi",
+   "description": "실뭉치 — 털실을 모아 담요를 뜨는 힐링 정리 퍼즐 (Android)",
+   "url": "https://github.com/jeiel85/silmungchi",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-23T13:01:17Z",
+   "pushedAt": "2026-12-24T21:22:01Z",
+   "archived": false,
+   "sizeKb": 1295,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 36792
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "같은 색 털실을 한 바구니에 모으면 그 실로 무늬가 한 땀씩 떠지는 정리 퍼즐입니다. 다 뜬 조각은 이어 붙어 담요가 됩니다."
+  },
+  {
+   "name": "hwolhwol",
+   "description": "",
+   "url": "https://github.com/jeiel85/hwolhwol",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T17:12:05Z",
+   "pushedAt": "2026-12-24T21:21:48Z",
+   "archived": false,
+   "sizeKb": 1391,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 45157
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13351
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/hwolhwol/main/docs/screens.jpg",
+     "alt": "새 몇 마리가 날아간 첫 뜰, 그루터기가 선 가을 뜰, 새가 가득한 겨울밤 뜰, 39마리가 모두 날아간 뜰"
+    }
+   ],
+   "excerpt": "뜰에 앉은 새를 눌러 보는 쪽으로 날려 보내는 퍼즐입니다. 새는 앞이 트여 있을 때만 날아가고, 앞에 다른 새나 그루터기가 있으면 다가갔다가 돌아옵니다. 모두 날려 보내면 다음 뜰로 갑니다. 시간 제한·점수·광고·실패가 없고, 막다른 길도 없습니다."
+  },
+  {
+   "name": "moraegyeol",
+   "description": "모래결(가칭) - 모래를 한 붓에 쓰는 젠 정원 퍼즐",
+   "url": "https://github.com/jeiel85/moraegyeol",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T13:10:07Z",
+   "pushedAt": "2026-12-24T21:21:45Z",
+   "archived": false,
+   "sizeKb": 1610,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 31969
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6678
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 7,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/moraegyeol/main/docs/screens.jpg",
+     "alt": "쓸고 있는 정원, 다 쓴 정원, 노을 정원, 모음"
+    }
+   ],
+   "excerpt": "돌 사이의 모래를 한 번에, 끊지 않고 쓸어 무늬를 남기는 젠 정원 퍼즐입니다. 다 쓴 정원은 모음에 남습니다."
+  },
+  {
+   "name": "doltap",
+   "description": "",
+   "url": "https://github.com/jeiel85/doltap",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T20:20:47Z",
+   "pushedAt": "2026-12-24T21:21:41Z",
+   "archived": false,
+   "sizeKb": 837,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 52050
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 16548
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doltap/main/docs/screens.jpg",
+     "alt": "돌 하나를 올린 첫 돌탑, 흔들리는 돌과 쌓이는 탑, 다 쌓은 돌탑, 쌓은 돌탑 모음"
+    }
+   ],
+   "excerpt": "좌우로 천천히 흔들리는 돌이 탑 위에 왔을 때 화면을 눌러 내려놓아, 돌탑을 끝까지 쌓는 타이밍 놀이입니다. 시간 제한·점수 경쟁·광고·실패가 없습니다. 비껴 놓은 돌은 미끄러져 떨어질 뿐이고, 같은 돌이 반대쪽에서 다시 옵니다."
+  },
+  {
+   "name": "kkuldanji",
+   "description": "",
+   "url": "https://github.com/jeiel85/kkuldanji",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T20:39:06Z",
+   "pushedAt": "2026-12-24T21:21:39Z",
+   "archived": false,
+   "sizeKb": 1198,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 55340
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 15098
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 3,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "벌들이 꽃밭에서 꿀을 모아 오고, 모인 꿀로 벌과 꽃을 늘리거나 단지를 채우는 방치형 키우기 놀이입니다. 게임을 꺼 두어도 벌들은 일합니다. 시간 제한·실패·광고·결제가 없고, 잃는 것도 없습니다."
   },
   {
    "name": "badasugi",
@@ -332,73 +3279,6 @@
    "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
   },
   {
-   "name": "jeiel85",
-   "description": "프로필 꾸미기",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-24T03:20:01Z",
-   "archived": false,
-   "sizeKb": 63,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-24T00:57:28Z",
-   "archived": false,
-   "sizeKb": 18608,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 955549
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 177,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
    "name": "claude-usage-tray-windows",
    "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
    "url": "https://github.com/jeiel85/claude-usage-tray-windows",
@@ -471,49 +3351,6 @@
     }
    ],
    "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
-   "name": "pangnova",
-   "description": "팡노바 - 딱 한 번 터치로 전부 터뜨리는 연쇄 폭발 게임",
-   "url": "https://github.com/jeiel85/pangnova",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-23T13:04:35Z",
-   "pushedAt": "2026-12-23T13:08:21Z",
-   "archived": false,
-   "sizeKb": 23141,
-   "license": null,
-   "primaryLanguage": "JavaScript",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 97961
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 8524
-    },
-    {
-     "name": "Java",
-     "color": "#b07219",
-     "bytes": 1020
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 984
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 3,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "딱 한 번 터치해 화면 가득한 공을 연쇄로 터뜨리는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
   },
   {
    "name": "clear-pdf-local",
@@ -1285,73 +4122,6 @@
    "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
   },
   {
-   "name": "zephyr-sky-android",
-   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
-   "url": "https://github.com/jeiel85/zephyr-sky-android",
-   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-20T02:03:18Z",
-   "pushedAt": "2026-12-05T11:30:25Z",
-   "archived": false,
-   "sizeKb": 1624,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 130225
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 20918
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 19167
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 13693
-    },
-    {
-     "name": "Dart",
-     "color": "#00B4AB",
-     "bytes": 5328
-    }
-   ],
-   "topics": [
-    "android",
-    "github-pages",
-    "gradle",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "open-meteo",
-    "play-store",
-    "weather-app"
-   ],
-   "releases": 14,
-   "latestRelease": {
-    "tag": "v2.0.6",
-    "date": "2026-05-27T06:01:03Z",
-    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v2.0.6"
-   },
-   "commits": 147,
-   "workflows": 4,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
-     "alt": "Zephyr Sky feature graphic"
-    }
-   ],
-   "excerpt": "Zephyr Sky는 도시명 검색 또는 선택형 현재 위치로 실시간 날씨, 시간별 예보, 대기질 정보를 정제된 그라데이션 UI에 담아 보여주는 Android 날씨 앱입니다. Kotlin, Jetpack Compose, Material 3 기반으로 작성되었고, Open-Meteo의 무료 API를 사용합니다."
-  },
-  {
    "name": "mvp-parallax-photo-studio",
    "description": "사진입체 스튜디오 — 새벽 MVP 봇이 만든 MVP",
    "url": "https://github.com/jeiel85/mvp-parallax-photo-studio",
@@ -1502,64 +4272,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": "이름이나 짧은 문구를 입력하면 뜨개·십자수용 픽셀 도안과 단별 코 안내를 만들어 주는 브라우저 도구입니다. 설치, 로그인, 인터넷 연결 없이 동작하고 데이터는 이 기기의 브라우저 저장소에만 남습니다."
-  },
-  {
-   "name": "veritas-bible-android",
-   "description": "오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱",
-   "url": "https://github.com/jeiel85/veritas-bible-android",
-   "homepage": "https://jeiel85.github.io/veritas-bible-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-22T01:06:37Z",
-   "pushedAt": "2026-12-03T07:37:05Z",
-   "archived": false,
-   "sizeKb": 16736,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 640561
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 23879
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 20265
-    }
-   ],
-   "topics": [
-    "android",
-    "bible",
-    "bible-study",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 9,
-   "latestRelease": {
-    "tag": "v1.8.3",
-    "date": "2026-06-15T07:14:18Z",
-    "url": "https://github.com/jeiel85/veritas-bible-android/releases/tag/v1.8.3"
-   },
-   "commits": 113,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/veritas-bible-android/main/docs/assets/feature-graphic.png",
-     "alt": "Veritas Bible feature graphic"
-    }
-   ],
-   "excerpt": "Veritas Bible은 오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱입니다. Veritas는 라틴어로 “진리”를 뜻하며, 성경 본문과 개인 연구 기록을 조용하고 신뢰할 수 있는 방식으로 다루는 것을 목표로 합니다."
   },
   {
    "name": "building-qr",
@@ -1725,57 +4437,6 @@
     }
    ],
    "excerpt": "아기자기한 가상 반려동물을 입양해 키우고, 한적한 소나무 숲을 탐험하며 귀여운 보물을 모으는 평화로운 오프라인 펫 가든 시뮬레이션"
-  },
-  {
-   "name": "stargaze-explorer-android",
-   "description": "실시간 별자리 탐색, 자이로/카메라 연동 AR 탐험, 나만의 관측 도감 및 사진 일기장, 커뮤니티 공유 및 가볼 만한 관측 장소 가이드 앱 (별자리 탐험)",
-   "url": "https://github.com/jeiel85/stargaze-explorer-android",
-   "homepage": "https://jeiel85.github.io/stargaze-explorer-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-27T01:27:00Z",
-   "pushedAt": "2026-12-03T07:36:46Z",
-   "archived": false,
-   "sizeKb": 24320,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 236181
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 10854
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 5222
-    }
-   ],
-   "topics": [
-    "android",
-    "ar",
-    "astronomy",
-    "constellation",
-    "gemini-api",
-    "jetpack-compose",
-    "kotlin",
-    "stargazing"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.1",
-    "date": "2026-06-19T02:27:23Z",
-    "url": "https://github.com/jeiel85/stargaze-explorer-android/releases/tag/v1.1"
-   },
-   "commits": 9,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "실시간 AR 천체 지도, 관측 날씨 분석, 별자리 도감, 사진 일기장을 한 화면 흐름으로 묶은 Android 별자리 관측 앱입니다. 밤하늘을 카메라로 비추며 주요 별자리를 탐색하고, 관측 장소의 날씨와 구름 상태를 기준으로 오늘 관측이 좋은지 판단할 수 있도록 설계했습니다."
   },
   {
    "name": "daddy-gift-tracker",
@@ -2021,277 +4682,6 @@
    "excerpt": "DayBits(데이비츠)는 매일 짧은 비디오 클립(bits)을 기록하고, 이를 이어 붙여 매일 하나의 일기 영화(Daily Story)로 만들어 주는 Android 비디오 저널링 애플리케이션입니다."
   },
   {
-   "name": "pulpit-ink-android",
-   "description": "Mobile sermon assistant for Android — record sermons and let AI transcribe (Whisper), format scripture, and generate outlines (Gemini).",
-   "url": "https://github.com/jeiel85/pulpit-ink-android",
-   "homepage": "https://jeiel85.github.io/pulpit-ink-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-23T13:26:24Z",
-   "pushedAt": "2026-12-03T07:36:15Z",
-   "archived": false,
-   "sizeKb": 77205,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 414947
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 15966
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6062
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 4677
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1126
-    }
-   ],
-   "topics": [
-    "ai-app",
-    "android",
-    "bible",
-    "christian",
-    "gemini-api",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "on-device-ai",
-    "openai",
-    "room-database",
-    "sermon",
-    "speech-to-text",
-    "transcription",
-    "whisper"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.8.3",
-    "date": "2026-06-19T02:25:07Z",
-    "url": "https://github.com/jeiel85/pulpit-ink-android/releases/tag/v1.8.3"
-   },
-   "commits": 32,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/feature-graphic-1024x500.png",
-     "alt": "Pulpit Ink"
-    }
-   ],
-   "excerpt": "Sermons, transcribed in ink. 설교를 녹음하면 AI가 글로, 성경 구절로, 아웃라인으로 옮겨 줍니다."
-  },
-  {
-   "name": "nightseed-bastion-android",
-   "description": "Nightseed Bastion(나이트시드 바스티온)은 세로 모바일 화면에 최적화된 요새 생존 전략 액션 게임입니다. 플레이어는 저주받은 달빛 성채의 마지막 지배자로서 낮 → 황혼 → 밤 → 새벽을 반복하며, 성채 한가운데 박힌 나이트시드(Nightseed) 를 정화할 때까지 버텨내야 합니다.",
-   "url": "https://github.com/jeiel85/nightseed-bastion-android",
-   "homepage": "https://jeiel85.github.io/nightseed-bastion-preproduction/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-17T07:36:06Z",
-   "pushedAt": "2026-12-03T07:36:09Z",
-   "archived": false,
-   "sizeKb": 29486,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 251125
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 27164
-    },
-    {
-     "name": "GDScript",
-     "color": "#355570",
-     "bytes": 21762
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 551
-    }
-   ],
-   "topics": [
-    "android",
-    "gdscript",
-    "godot",
-    "godot4",
-    "mobile-game",
-    "pixel-art",
-    "strategy",
-    "tower-defense",
-    "indie-game",
-    "jetpack-compose",
-    "korean-game",
-    "kotlin",
-    "offline",
-    "rogue-lite",
-    "single-player"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.0.7",
-    "date": "2026-06-19T02:24:41Z",
-    "url": "https://github.com/jeiel85/nightseed-bastion-android/releases/tag/v1.0.7"
-   },
-   "commits": 19,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/key-visual/Nightseed%20Bastion.png",
-     "alt": "Nightseed Bastion Key Visual"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-01.png",
-     "alt": "Main menu"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-02.png",
-     "alt": "Day phase build"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-03.png",
-     "alt": "Deploy defenses"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-04.png",
-     "alt": "Dusk omens & bargains"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-05.png",
-     "alt": "Night combat"
-    }
-   ],
-   "excerpt": "이 저장소의 실제 제품 구현은 Android 네이티브 앱입니다 — Kotlin + Jetpack Compose, 소스는 app/, 빌드는 Gradle. Play Console Internal Testing에 v1.0.6 (vc9) 까지 올라가 있습니다."
-  },
-  {
-   "name": "wild-haven-idle-android",
-   "description": "Wild Haven Idle은 야생동물 보호구역을 복원하고 구조 동물의 회복을 지원하는 로컬 우선 Android 방치형 시뮬레이션입니다.",
-   "url": "https://github.com/jeiel85/wild-haven-idle-android",
-   "homepage": "https://jeiel85.github.io/wild-haven-idle-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-13T01:42:45Z",
-   "pushedAt": "2026-12-03T07:36:04Z",
-   "archived": false,
-   "sizeKb": 29546,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 236803
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 7040
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "datastore",
-    "github-pages",
-    "gradle",
-    "idle-game",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "play-store",
-    "wildlife"
-   ],
-   "releases": 10,
-   "latestRelease": {
-    "tag": "v0.6.4",
-    "date": "2026-05-26T15:18:15Z",
-    "url": "https://github.com/jeiel85/wild-haven-idle-android/releases/tag/v0.6.4"
-   },
-   "commits": 51,
-   "workflows": 3,
-   "images": [],
-   "excerpt": "숲속 보호구역을 복원하고, 다친 야생동물을 돌보는 방치형 힐링 게임"
-  },
-  {
-   "name": "retro-pixel-racer-android",
-   "description": "A nostalgic 2D pixel-art racing game featuring retro visual styles, 8-bit sound effects, track variety, car upgrades, simulated global multiplayer competitions, daily missions, and responsive performance.",
-   "url": "https://github.com/jeiel85/retro-pixel-racer-android",
-   "homepage": "https://jeiel85.github.io/retro-pixel-racer-android/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-05-31T13:10:48Z",
-   "pushedAt": "2026-12-03T07:35:59Z",
-   "archived": false,
-   "sizeKb": 14760,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 198529
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    }
-   ],
-   "topics": [
-    "android",
-    "github-pages",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "pixel-art",
-    "play-store",
-    "racing-game",
-    "retro-game",
-    "retro-racer",
-    "sqlite"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.3",
-    "date": "2026-06-19T02:27:17Z",
-    "url": "https://github.com/jeiel85/retro-pixel-racer-android/releases/tag/v1.3"
-   },
-   "commits": 10,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/retro-pixel-racer-android/main/store-graphics/play-console-current/feature_graphic_1024.png",
-     "alt": "Retro Pixel Racer Banner"
-    }
-   ],
-   "excerpt": "Retro Pixel Racer는 80년대 고전 아케이드의 강렬한 레이싱 재미를 안드로이드 모바일 환경에서 현대적인 Jetpack Compose 기술로 우아하게 재해석한 2D 픽셀 아트 레이싱 게임입니다."
-  },
-  {
    "name": "offline-chat",
    "description": "Offline-first Android mesh chat with Wi-Fi local discovery, E2EE payloads, and multi-hop relay simulation.",
    "url": "https://github.com/jeiel85/offline-chat",
@@ -2334,80 +4724,6 @@
     }
    ],
    "excerpt": "Offline Mesh Chat is an Android local-first chat prototype for secure communication when the internet is unavailable. It uses Wi-Fi local network discovery, a local TCP socket transport, Room persistence, and hybrid RSA plus AES-GCM encryption for end-to-end message payloads."
-  },
-  {
-   "name": "dockmode-android",
-   "description": "Android 충전 거치대용 시계·달력 대시보드. Kotlin + Jetpack Compose + DreamService 기반 로컬 우선 앱.",
-   "url": "https://github.com/jeiel85/dockmode-android",
-   "homepage": "https://jeiel85.github.io/dockmode-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-22T07:01:23Z",
-   "pushedAt": "2026-12-03T07:35:45Z",
-   "archived": false,
-   "sizeKb": 2502,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 150420
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 6652
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 4231
-    }
-   ],
-   "topics": [
-    "android",
-    "calendar",
-    "clock",
-    "dreamservice",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "standby",
-    "dockmode"
-   ],
-   "releases": 4,
-   "latestRelease": {
-    "tag": "v1.3.0",
-    "date": "2026-05-26T01:35:22Z",
-    "url": "https://github.com/jeiel85/dockmode-android/releases/tag/v1.3.0"
-   },
-   "commits": 29,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/01-home.png",
-     "alt": "DockMode 홈 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/02-settings.png",
-     "alt": "DockMode 설정 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/03-standby-minimal.png",
-     "alt": "미니멀 대기 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/04-standby-digital.png",
-     "alt": "디지털 대기 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/05-standby-calendar.png",
-     "alt": "캘린더 중심 대기 화면"
-    }
-   ],
-   "excerpt": "Android 충전 거치대용 시계·달력 대시보드 앱입니다."
   },
   {
    "name": "minebombers-reloaded",
@@ -3051,61 +5367,6 @@
    "excerpt": "Process Guardian Professional은 Windows 환경에서 중요한 프로세스가 종료되는 것을 방지하기 위해 설계된 강력하고 고도화된 프로세스 관리 도구입니다. v1.7.0에서 UI를 전면 재구성하여 설정 항목을 직관적인 섹션 카드로 정리하고, 시스템 언어 자동 감지를 추가했습니다."
   },
   {
-   "name": "breath-space-android",
-   "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
-   "url": "https://github.com/jeiel85/breath-space-android",
-   "homepage": "https://jeiel85.github.io/breath-space-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T08:41:01Z",
-   "pushedAt": "2026-12-03T05:07:26Z",
-   "archived": false,
-   "sizeKb": 18549,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 122292
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "breathing-exercises",
-    "calm",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "meditation",
-    "mindfulness",
-    "relaxation",
-    "room-database"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.0.0",
-    "date": "2026-06-19T02:25:35Z",
-    "url": "https://github.com/jeiel85/breath-space-android/releases/tag/v1.0.0"
-   },
-   "commits": 13,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/breath-space-android/main/docs/assets/key-visual.png",
-     "alt": "Breath Space Key Visual"
-    }
-   ],
-   "excerpt": "바쁜 일상 속에서 온전히 나를 위해 숨을 고르는 고요한 공간"
-  },
-  {
    "name": "cli-here-windows",
    "description": "Launch AI coding CLIs (AntiGravity, Claude Code, Aider, Cursor, etc.) from Windows File Explorer's right-click menu.",
    "url": "https://github.com/jeiel85/cli-here-windows",
@@ -3205,64 +5466,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "Windows 트레이에 상주하면서 내 Cloudflare 계정의 Workers 상태를 보여 주는 가벼운 데스크톱 앱입니다. 웹 대시보드에서 보던 주요 정보를 한 창에 정리해 보여 줍니다."
-  },
-  {
-   "name": "markscene-android",
-   "description": "MarkScene은 사진을 검색 가능한 개인 비주얼 메모로 바꾸는 로컬 우선 Android 앱입니다.",
-   "url": "https://github.com/jeiel85/markscene-android",
-   "homepage": "https://jeiel85.github.io/markscene-android/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-04-30T03:22:42Z",
-   "pushedAt": "2026-12-03T05:07:09Z",
-   "archived": false,
-   "sizeKb": 1226,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 447197
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 7022
-    }
-   ],
-   "topics": [
-    "android",
-    "android-photo-picker",
-    "byok",
-    "camerax",
-    "github-pages",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "mlkit",
-    "photo-notes",
-    "play-store",
-    "privacy-first",
-    "room",
-    "visual-notes"
-   ],
-   "releases": 29,
-   "latestRelease": {
-    "tag": "v2.6.10",
-    "date": "2026-05-30T16:08:15Z",
-    "url": "https://github.com/jeiel85/markscene-android/releases/tag/v2.6.10"
-   },
-   "commits": 129,
-   "workflows": 4,
-   "images": [],
-   "excerpt": "사진 속 장면을 태그, 메모, 기억 유형으로 정리해 나중에 바로 찾는 Android 비주얼 메모 앱입니다."
   },
   {
    "name": "briodo-android",
@@ -6282,84 +8485,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": "네온 터널 러너 게임 전체(HTML + JavaScript)가 QR 코드 하나에 data: URL로 들어 있습니다. 서버도, 인터넷도 필요 없습니다. QR을 찍어서 나온 글자가 곧 게임입니다."
-  },
-  {
-   "name": "nightseed-survivor-android",
-   "description": "잔불의 밤 / Nightseed Survivor: Godot 4 기반 5분 오프라인 2D 서바이버라이크",
-   "url": "https://github.com/jeiel85/nightseed-survivor-android",
-   "homepage": "https://jeiel85.github.io/nightseed-survivor-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-06T14:58:38Z",
-   "pushedAt": "2026-11-04T13:55:51Z",
-   "archived": false,
-   "sizeKb": 67005,
-   "license": null,
-   "primaryLanguage": "GDScript",
-   "languages": [
-    {
-     "name": "GDScript",
-     "color": "#355570",
-     "bytes": 564303
-    },
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 106835
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 61153
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 15756
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 6028
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 5096
-    },
-    {
-     "name": "Java",
-     "color": "#b07219",
-     "bytes": 2644
-    }
-   ],
-   "topics": [
-    "android",
-    "gdscript",
-    "godot",
-    "godot4",
-    "offline-game",
-    "pixel-art",
-    "roguelite",
-    "survival-game",
-    "survivors-like",
-    "web-game"
-   ],
-   "releases": 41,
-   "latestRelease": {
-    "tag": "v0.36.0",
-    "date": "2026-06-11T01:39:45Z",
-    "url": "https://github.com/jeiel85/nightseed-survivor-android/releases/tag/v0.36.0"
-   },
-   "commits": 128,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-survivor-android/main/docs/images/readme.png",
-     "alt": "Nightseed Survivor key visual"
-    }
-   ],
-   "excerpt": "Godot 4.2.2로 제작 중인 2D 오프라인 서바이버라이크. 이동만 조작하고, 자동 발사 무기와 레벨업 선택으로 5분 동안 몰려드는 적을 버팁니다."
   },
   {
    "name": "cyber-formula",
@@ -11009,7 +13134,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 18,
-  "total": 15814,
+  "total": 15986,
   "days": [
    {
     "date": "2025-12-21",
@@ -12401,15 +14526,15 @@
    },
    {
     "date": "2026-12-03",
-    "count": 494
+    "count": 493
    },
    {
     "date": "2026-12-04",
-    "count": 33
+    "count": 27
    },
    {
     "date": "2026-12-05",
-    "count": 113
+    "count": 107
    },
    {
     "date": "2026-12-06",
@@ -12489,7 +14614,7 @@
    },
    {
     "date": "2026-12-25",
-    "count": 154
+    "count": 339
    }
   ]
  }
