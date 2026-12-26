@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T11:23:21.657Z",
+ "fetchedAt": "2026-12-26T21:48:24.790Z",
  "repos": [
   {
    "name": "jeiel85.github.io",
@@ -9,16 +9,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-26T11:23:01Z",
+   "pushedAt": "2026-12-26T21:46:02Z",
    "archived": false,
-   "sizeKb": 21005,
+   "sizeKb": 21141,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 1074107
+     "bytes": 1084543
     },
     {
      "name": "JavaScript",
@@ -41,10 +41,253 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 182,
+   "commits": 184,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
+  {
+   "name": "ppopgi",
+   "description": "인형 뽑기 (가칭): 집게로 인형을 뽑는 놀이 (Android, Jetpack Compose)",
+   "url": "https://github.com/jeiel85/ppopgi",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T11:14:09Z",
+   "pushedAt": "2026-12-26T21:41:36Z",
+   "archived": false,
+   "sizeKb": 22282,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 77689
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 23532
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 548
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "유리 상자 안의 인형을 집게로 뽑습니다. 화면을 누르고 있으면 집게가 오른쪽으로 가고, 손을 떼면 그 자리에서 내려가 집습니다."
+  },
+  {
+   "name": "yutmadang",
+   "description": "윷마당(가칭): 컴퓨터와 두는 윷놀이",
+   "url": "https://github.com/jeiel85/yutmadang",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T22:23:51Z",
+   "pushedAt": "2026-12-26T21:31:21Z",
+   "archived": false,
+   "sizeKb": 6126,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 62421
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 18828
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 517
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 4,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/yutmadang/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "컴퓨터와 두는 윷놀이입니다. 윷가락을 던지고, 말 넷을 먼저 한 바퀴 돌려 내보내면 이깁니다. 시간 제한·광고·결제가 없습니다."
+  },
+  {
+   "name": "dotori",
+   "description": "",
+   "url": "https://github.com/jeiel85/dotori",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T08:05:59Z",
+   "pushedAt": "2026-12-26T21:31:03Z",
+   "archived": false,
+   "sizeKb": 6647,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 56822
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19323
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 528
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "다람쥐가 숲길을 달립니다. 화면을 누르면 뛰어서 통나무와 그루터기를 넘고, 도토리를 줍습니다."
+  },
+  {
+   "name": "wonkadeu",
+   "description": "원카드 (가칭): 곰·여우·부엉이와 하는 카드 놀이. Kotlin + Jetpack Compose",
+   "url": "https://github.com/jeiel85/wonkadeu",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T00:31:11Z",
+   "pushedAt": "2026-12-26T21:11:49Z",
+   "archived": false,
+   "sizeKb": 5496,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 69865
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 20201
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 588
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/wonkadeu/main/docs/screens.jpg",
+     "alt": "화면"
+    }
+   ],
+   "excerpt": "곰·여우·부엉이와 둘이서 하는 원카드입니다. 손에 든 카드를 먼저 다 내면 이깁니다. 시간 제한이 없고, 광고·결제가 없습니다."
+  },
+  {
+   "name": "eoreum",
+   "description": "",
+   "url": "https://github.com/jeiel85/eoreum",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T07:24:31Z",
+   "pushedAt": "2026-12-26T21:04:23Z",
+   "archived": false,
+   "sizeKb": 3974,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 56593
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 17700
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 531
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "펭귄이 든 널빤지로 눈덩이를 쳐올려 얼음을 깨는 놀이입니다. 화면을 좌우로 끌면 펭귄이 따라오고, 눈덩이가 널빤지에 놓여 있을 때 손을 떼면 쳐올립니다."
+  },
+  {
+   "name": "nungil",
+   "description": "",
+   "url": "https://github.com/jeiel85/nungil",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-24T16:57:23Z",
+   "pushedAt": "2026-12-26T15:13:58Z",
+   "archived": false,
+   "sizeKb": 5464,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 135558
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 34466
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 2316
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 11,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nungil/main/docs/screens.jpg",
+     "alt": "처음 화면의 이정표 메뉴, 눈길 지도, 아침 눈길, 썰매가 나간 노을 눈길, 달밤 눈길, 설정, 시험용 띠 광고가 있는 처음 화면"
+    }
+   ],
+   "excerpt": "눈 덮인 마당에서 통나무를 밀어 길을 내고 썰매를 오른쪽 끝으로 내보내는 밀기 퍼즐입니다. 통나무와 썰매는 놓인 방향으로만 미끄러집니다. 시간 제한과 실패는 없고, 민 횟수로 눈송이를 줍니다."
   },
   {
    "name": "songi",
@@ -54,32 +297,32 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-25T11:57:21Z",
-   "pushedAt": "2026-12-26T09:15:07Z",
+   "pushedAt": "2026-12-26T15:13:56Z",
    "archived": false,
-   "sizeKb": 9362,
+   "sizeKb": 13274,
    "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 76564
+     "bytes": 138898
     },
     {
      "name": "Python",
      "color": "#3572A5",
-     "bytes": 33950
+     "bytes": 52970
     },
     {
      "name": "Shell",
      "color": "#89e051",
-     "bytes": 546
+     "bytes": 2345
     }
    ],
    "topics": [],
    "releases": 0,
    "latestRelease": null,
-   "commits": 3,
+   "commits": 13,
    "workflows": 1,
    "images": [
     {
@@ -90,44 +333,6 @@
    "excerpt": "덩굴에 매달린 열매를 새총으로 쏘아 땁니다. 같은 열매가 셋 이상 붙으면 따지고, 거기에만 매달려 있던 열매는 함께 떨어집니다."
   },
   {
-   "name": "nungil",
-   "description": "",
-   "url": "https://github.com/jeiel85/nungil",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-24T16:57:23Z",
-   "pushedAt": "2026-12-26T09:15:05Z",
-   "archived": false,
-   "sizeKb": 3290,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 50243
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 13354
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 4,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nungil/main/docs/screens.jpg",
-     "alt": "통나무 사이에 갇힌 빨간 썰매, 노을 눈길, 통나무가 빽빽한 26번째 눈길, 22번 밀어 썰매가 나간 달밤 눈길"
-    }
-   ],
-   "excerpt": "눈 덮인 마당에서 통나무를 밀어 길을 내고 썰매를 오른쪽 끝으로 내보내는 밀기 퍼즐입니다. 통나무와 썰매는 놓인 방향으로만 미끄러집니다. 시간 제한·점수·광고·실패가 없고, 민 횟수만 조용히 셉니다."
-  },
-  {
    "name": "omok",
    "description": "",
    "url": "https://github.com/jeiel85/omok",
@@ -135,35 +340,158 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-25T06:49:57Z",
-   "pushedAt": "2026-12-26T09:15:03Z",
+   "pushedAt": "2026-12-26T14:49:53Z",
    "archived": false,
-   "sizeKb": 4301,
+   "sizeKb": 8937,
    "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 49890
+     "bytes": 111877
     },
     {
      "name": "Python",
      "color": "#3572A5",
-     "bytes": 18395
+     "bytes": 37448
     },
     {
      "name": "Shell",
      "color": "#89e051",
-     "bytes": 525
+     "bytes": 2295
     }
    ],
    "topics": [],
    "releases": 0,
    "latestRelease": null,
-   "commits": 4,
+   "commits": 12,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/omok/main/docs/screens.jpg",
+     "alt": "만든 곳 표시, 처음 화면, 수준 고르기, 두는 중, 이긴 판, 설정, 시험용 띠 광고가 있는 처음 화면"
+    }
+   ],
+   "excerpt": "컴퓨터와 두는 오목입니다. 13줄 판에서 검은 돌(나)이 먼저 두고, 가로·세로·대각선으로 다섯 개 이상을 먼저 이으면 이깁니다."
+  },
+  {
+   "name": "pangnova",
+   "description": "팡노바 - 딱 한 번 터치로 전부 터뜨리는 연쇄 폭발 게임",
+   "url": "https://github.com/jeiel85/pangnova",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-23T13:04:35Z",
+   "pushedAt": "2026-12-26T13:26:00Z",
+   "archived": false,
+   "sizeKb": 59505,
+   "license": null,
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 131038
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 9816
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1249
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 1020
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 8,
    "workflows": 1,
    "images": [],
-   "excerpt": "컴퓨터와 두는 오목입니다. 13줄 판에서 검은 돌(나)이 먼저 두고, 가로·세로·대각선으로 다섯 개 이상을 먼저 이으면 이깁니다."
+   "excerpt": "무작위로 떠다니는 공이 모이는 순간을 노려 터뜨리는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
+  },
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 172,
+   "forks": 21,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2026-12-26T11:53:29Z",
+   "archived": false,
+   "sizeKb": 115157,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3494919
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 92268
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 165,
+   "latestRelease": {
+    "tag": "v2.79.0",
+    "date": "2026-12-24T13:26:28Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.79.0"
+   },
+   "commits": 1422,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
+     "alt": "Watch the Markleaf film on YouTube"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
    "name": "ppodeuk",
@@ -458,49 +786,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
-   "name": "pangnova",
-   "description": "팡노바 - 딱 한 번 터치로 전부 터뜨리는 연쇄 폭발 게임",
-   "url": "https://github.com/jeiel85/pangnova",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-23T13:04:35Z",
-   "pushedAt": "2026-12-26T02:11:01Z",
-   "archived": false,
-   "sizeKb": 39258,
-   "license": null,
-   "primaryLanguage": "JavaScript",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 127323
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 9328
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1108
-    },
-    {
-     "name": "Java",
-     "color": "#b07219",
-     "bytes": 1020
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 6,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "폭탄을 던져 연쇄를 일으키고, 꺼지기 전에 다음 무리로 이어 가는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
   },
   {
    "name": "homebase",
@@ -1103,124 +1388,6 @@
    "excerpt": "Android 충전 거치대용 시계·달력 대시보드 앱입니다."
   },
   {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 172,
-   "forks": 21,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-25T12:33:13Z",
-   "archived": false,
-   "sizeKb": 115156,
-   "license": "Apache-2.0",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 3494919
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 92268
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
-    }
-   ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 165,
-   "latestRelease": {
-    "tag": "v2.79.0",
-    "date": "2026-12-24T13:26:28Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.79.0"
-   },
-   "commits": 1422,
-   "workflows": 5,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
-     "alt": "Watch the Markleaf film on YouTube"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
-    }
-   ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
-  },
-  {
-   "name": "wonkadeu",
-   "description": "원카드 (가칭): 곰·여우·부엉이와 하는 카드 놀이. Kotlin + Jetpack Compose",
-   "url": "https://github.com/jeiel85/wonkadeu",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-25T00:31:11Z",
-   "pushedAt": "2026-12-25T12:15:45Z",
-   "archived": false,
-   "sizeKb": 5496,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 69865
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 20201
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 588
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 5,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/wonkadeu/main/docs/screens.jpg",
-     "alt": "화면"
-    }
-   ],
-   "excerpt": "곰·여우·부엉이와 둘이서 하는 원카드입니다. 손에 든 카드를 먼저 다 내면 이깁니다. 시간 제한이 없고, 광고·결제가 없습니다."
-  },
-  {
    "name": "jangdan",
    "description": "",
    "url": "https://github.com/jeiel85/jangdan",
@@ -1257,44 +1424,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "장구를 장단에 맞춰 치는 리듬 놀이입니다. 화면 왼쪽을 누르면 쿵(북편), 오른쪽을 누르면 덕(채편), 양쪽을 함께 누르면 덩입니다."
-  },
-  {
-   "name": "ppopgi",
-   "description": "인형 뽑기 (가칭): 집게로 인형을 뽑는 놀이 (Android, Jetpack Compose)",
-   "url": "https://github.com/jeiel85/ppopgi",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-25T11:14:09Z",
-   "pushedAt": "2026-12-25T11:48:42Z",
-   "archived": false,
-   "sizeKb": 22282,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 77689
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 23532
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 548
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 4,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "유리 상자 안의 인형을 집게로 뽑습니다. 화면을 누르고 있으면 집게가 오른쪽으로 가고, 손을 떼면 그 자리에서 내려가 집습니다."
   },
   {
    "name": "gamnamu",
@@ -1702,49 +1831,6 @@
    "excerpt": "풍등 하나를 띄워 밤하늘의 별을 모으는 한 손가락 놀이입니다. 화면을 누르고 있으면 불이 타올라 올라가고, 떼면 내려갑니다. 떨어져도 끝나지 않고, 시간 제한·광고·결제가 없습니다."
   },
   {
-   "name": "yutmadang",
-   "description": "윷마당(가칭): 컴퓨터와 두는 윷놀이",
-   "url": "https://github.com/jeiel85/yutmadang",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-24T22:23:51Z",
-   "pushedAt": "2026-12-25T11:47:41Z",
-   "archived": false,
-   "sizeKb": 6126,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 62421
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 18828
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 517
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 4,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/yutmadang/main/docs/screens.jpg",
-     "alt": "화면"
-    }
-   ],
-   "excerpt": "컴퓨터와 두는 윷놀이입니다. 윷가락을 던지고, 말 넷을 먼저 한 바퀴 돌려 내보내면 이깁니다. 시간 제한·광고·결제가 없습니다."
-  },
-  {
    "name": "tuho",
    "description": "",
    "url": "https://github.com/jeiel85/tuho",
@@ -1783,44 +1869,6 @@
    "excerpt": "화살을 던져 항아리에 넣는 투호 놀이입니다. 화면을 누른 채 뒤로 당겼다 놓으면 던집니다. 한 판은 화살 열 개입니다."
   },
   {
-   "name": "eoreum",
-   "description": "",
-   "url": "https://github.com/jeiel85/eoreum",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-25T07:24:31Z",
-   "pushedAt": "2026-12-25T11:15:34Z",
-   "archived": false,
-   "sizeKb": 3974,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 56593
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 17700
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 531
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 5,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "펭귄이 든 널빤지로 눈덩이를 쳐올려 얼음을 깨는 놀이입니다. 화면을 좌우로 끌면 펭귄이 따라오고, 눈덩이가 널빤지에 놓여 있을 때 손을 떼면 쳐올립니다."
-  },
-  {
    "name": "dalgona",
    "description": "",
    "url": "https://github.com/jeiel85/dalgona",
@@ -1857,44 +1905,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "달고나에 눌린 모양을 바늘로 긁어 뽑아내는 놀이입니다. 화면을 누르면 손가락보다 조금 왼쪽 위에 바늘 끝이 닿고, 눌린 선을 따라 천천히 그으면 선이 깊게 패입니다."
-  },
-  {
-   "name": "dotori",
-   "description": "",
-   "url": "https://github.com/jeiel85/dotori",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-25T08:05:59Z",
-   "pushedAt": "2026-12-25T11:15:29Z",
-   "archived": false,
-   "sizeKb": 6647,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 56822
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 19323
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 528
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 5,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "다람쥐가 숲길을 달립니다. 화면을 누르면 뛰어서 통나무와 그루터기를 넘고, 도토리를 줍습니다."
   },
   {
    "name": "haetsalnyang",
@@ -6246,7 +6256,7 @@
    "url": "https://github.com/jeiel85/kakao-ad-hider",
    "homepage": "https://jeiel85.github.io/kakao-ad-hider/",
    "stars": 4,
-   "forks": 1,
+   "forks": 0,
    "createdAt": "2026-11-04T00:23:33Z",
    "pushedAt": "2026-12-02T23:59:36Z",
    "archived": false,
@@ -13139,7 +13149,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 18,
-  "total": 16147,
+  "total": 16178,
   "days": [
    {
     "date": "2025-12-21",
@@ -14623,7 +14633,7 @@
    },
    {
     "date": "2026-12-26",
-    "count": 159
+    "count": 190
    }
   ]
  }
