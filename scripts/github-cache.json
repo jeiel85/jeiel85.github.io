@@ -1,50 +1,722 @@
 {
- "fetchedAt": "2026-12-25T19:32:38.761Z",
+ "fetchedAt": "2026-12-26T00:40:16.383Z",
  "repos": [
   {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
+   "name": "stargaze-explorer-android",
+   "description": "실시간 별자리 탐색, 자이로/카메라 연동 AR 탐험, 나만의 관측 도감 및 사진 일기장, 커뮤니티 공유 및 가볼 만한 관측 장소 가이드 앱 (별자리 탐험)",
+   "url": "https://github.com/jeiel85/stargaze-explorer-android",
+   "homepage": "https://jeiel85.github.io/stargaze-explorer-android/",
    "stars": 0,
    "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-25T19:32:17Z",
+   "createdAt": "2026-05-27T01:27:00Z",
+   "pushedAt": "2026-12-25T21:28:29Z",
    "archived": false,
-   "sizeKb": 18731,
+   "sizeKb": 24914,
    "license": null,
-   "primaryLanguage": "HTML",
+   "primaryLanguage": "Kotlin",
    "languages": [
     {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 955834
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 231012
     },
     {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 10858
     },
     {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 5222
     }
    ],
    "topics": [
     "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
+    "ar",
+    "astronomy",
+    "constellation",
+    "gemini-api",
+    "jetpack-compose",
+    "kotlin",
+    "stargazing"
    ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 179,
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.1",
+    "date": "2026-06-19T02:27:23Z",
+    "url": "https://github.com/jeiel85/stargaze-explorer-android/releases/tag/v1.1"
+   },
+   "commits": 17,
    "workflows": 1,
    "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+   "excerpt": "별자리 그림 지도, 구름량 기반 관측 안내, 별자리 도감, 사진 관측 일기를 묶은 Android 별자리 앱입니다. 계정이나 서버 없이 기록을 기기에만 저장하고, 날씨는 Open-Meteo에서 받아 옵니다. 화면 문구는 한국어만 제공합니다."
+  },
+  {
+   "name": "breath-space-android",
+   "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
+   "url": "https://github.com/jeiel85/breath-space-android",
+   "homepage": "https://jeiel85.github.io/breath-space-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T08:41:01Z",
+   "pushedAt": "2026-12-25T21:12:21Z",
+   "archived": false,
+   "sizeKb": 19346,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 156630
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "breathing-exercises",
+    "calm",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "meditation",
+    "mindfulness",
+    "relaxation",
+    "room-database"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.0.0",
+    "date": "2026-06-19T02:25:35Z",
+    "url": "https://github.com/jeiel85/breath-space-android/releases/tag/v1.0.0"
+   },
+   "commits": 23,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/breath-space-android/main/docs/assets/key-visual.png",
+     "alt": "Breath Space Key Visual"
+    }
+   ],
+   "excerpt": "바쁜 일상 속에서 온전히 나를 위해 숨을 고르는 고요한 공간"
+  },
+  {
+   "name": "nightseed-bastion-android",
+   "description": "Nightseed Bastion(나이트시드 바스티온)은 세로 모바일 화면에 최적화된 요새 생존 전략 액션 게임입니다. 플레이어는 저주받은 달빛 성채의 마지막 지배자로서 낮 → 황혼 → 밤 → 새벽을 반복하며, 성채 한가운데 박힌 나이트시드(Nightseed) 를 정화할 때까지 버텨내야 합니다.",
+   "url": "https://github.com/jeiel85/nightseed-bastion-android",
+   "homepage": "https://jeiel85.github.io/nightseed-bastion-preproduction/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-17T07:36:06Z",
+   "pushedAt": "2026-12-25T21:07:40Z",
+   "archived": false,
+   "sizeKb": 30461,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 285197
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 27164
+    },
+    {
+     "name": "GDScript",
+     "color": "#355570",
+     "bytes": 21762
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 551
+    }
+   ],
+   "topics": [
+    "android",
+    "gdscript",
+    "godot",
+    "godot4",
+    "mobile-game",
+    "pixel-art",
+    "strategy",
+    "tower-defense",
+    "indie-game",
+    "jetpack-compose",
+    "korean-game",
+    "kotlin",
+    "offline",
+    "rogue-lite",
+    "single-player"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.0.7",
+    "date": "2026-06-19T02:24:41Z",
+    "url": "https://github.com/jeiel85/nightseed-bastion-android/releases/tag/v1.0.7"
+   },
+   "commits": 28,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/key-visual/Nightseed%20Bastion.png",
+     "alt": "Nightseed Bastion Key Visual"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-01.png",
+     "alt": "Main menu"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-02.png",
+     "alt": "Day phase build"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-03.png",
+     "alt": "Deploy defenses"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-04.png",
+     "alt": "Dusk omens & bargains"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-05.png",
+     "alt": "Night combat"
+    }
+   ],
+   "excerpt": "이 저장소의 실제 제품 구현은 Android 네이티브 앱입니다 — Kotlin + Jetpack Compose, 소스는 app/, 빌드는 Gradle. 현재 버전은 v1.0.9 (vc12) 이고, Play Console 비공개 테스트(alpha) 트랙으로 배포합니다."
+  },
+  {
+   "name": "nightseed-survivor-android",
+   "description": "잔불의 밤 / Nightseed Survivor: Godot 4 기반 5분 오프라인 2D 서바이버라이크",
+   "url": "https://github.com/jeiel85/nightseed-survivor-android",
+   "homepage": "https://jeiel85.github.io/nightseed-survivor-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-06T14:58:38Z",
+   "pushedAt": "2026-12-25T21:07:05Z",
+   "archived": false,
+   "sizeKb": 70327,
+   "license": null,
+   "primaryLanguage": "GDScript",
+   "languages": [
+    {
+     "name": "GDScript",
+     "color": "#355570",
+     "bytes": 651485
+    },
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 106835
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 61153
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 29529
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 24094
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 6028
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 5096
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 4302
+    }
+   ],
+   "topics": [
+    "android",
+    "gdscript",
+    "godot",
+    "godot4",
+    "offline-game",
+    "pixel-art",
+    "roguelite",
+    "survival-game",
+    "survivors-like",
+    "web-game"
+   ],
+   "releases": 42,
+   "latestRelease": {
+    "tag": "v0.37.0",
+    "date": "2026-12-25T11:01:08Z",
+    "url": "https://github.com/jeiel85/nightseed-survivor-android/releases/tag/v0.37.0"
+   },
+   "commits": 147,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-survivor-android/main/docs/images/readme.png",
+     "alt": "Nightseed Survivor key visual"
+    }
+   ],
+   "excerpt": "Godot 4.7.2로 제작 중인 2D 오프라인 서바이버라이크. 이동만 조작하고, 자동 발사 무기와 레벨업 선택으로 5분 동안 몰려드는 적을 버팁니다."
+  },
+  {
+   "name": "retro-pixel-racer-android",
+   "description": "A nostalgic 2D pixel-art racing game featuring retro visual styles, 8-bit sound effects, track variety, car upgrades, simulated global multiplayer competitions, daily missions, and responsive performance.",
+   "url": "https://github.com/jeiel85/retro-pixel-racer-android",
+   "homepage": "https://jeiel85.github.io/retro-pixel-racer-android/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-05-31T13:10:48Z",
+   "pushedAt": "2026-12-25T21:06:36Z",
+   "archived": false,
+   "sizeKb": 15804,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 230628
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    }
+   ],
+   "topics": [
+    "android",
+    "github-pages",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "pixel-art",
+    "play-store",
+    "racing-game",
+    "retro-game",
+    "retro-racer",
+    "sqlite"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.3",
+    "date": "2026-06-19T02:27:17Z",
+    "url": "https://github.com/jeiel85/retro-pixel-racer-android/releases/tag/v1.3"
+   },
+   "commits": 21,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/retro-pixel-racer-android/main/store-graphics/play-console-current/feature_graphic_1024.png",
+     "alt": "Retro Pixel Racer Banner"
+    }
+   ],
+   "excerpt": "Retro Pixel Racer는 80년대 고전 아케이드의 강렬한 레이싱 재미를 안드로이드 모바일 환경에서 현대적인 Jetpack Compose 기술로 우아하게 재해석한 2D 픽셀 아트 레이싱 게임입니다."
+  },
+  {
+   "name": "veritas-bible-android",
+   "description": "오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱",
+   "url": "https://github.com/jeiel85/veritas-bible-android",
+   "homepage": "https://jeiel85.github.io/veritas-bible-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-22T01:06:37Z",
+   "pushedAt": "2026-12-25T21:06:29Z",
+   "archived": false,
+   "sizeKb": 17673,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 687750
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 23879
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 20265
+    }
+   ],
+   "topics": [
+    "android",
+    "bible",
+    "bible-study",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 10,
+   "latestRelease": {
+    "tag": "v1.8.4",
+    "date": "2026-12-25T10:56:57Z",
+    "url": "https://github.com/jeiel85/veritas-bible-android/releases/tag/v1.8.4"
+   },
+   "commits": 123,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/veritas-bible-android/main/docs/assets/feature-graphic.png",
+     "alt": "Veritas Bible feature graphic"
+    }
+   ],
+   "excerpt": "Veritas Bible은 오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱입니다. Veritas는 라틴어로 “진리”를 뜻하며, 성경 본문과 개인 연구 기록을 조용하고 신뢰할 수 있는 방식으로 다루는 것을 목표로 합니다."
+  },
+  {
+   "name": "zephyr-sky-android",
+   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
+   "url": "https://github.com/jeiel85/zephyr-sky-android",
+   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-20T02:03:18Z",
+   "pushedAt": "2026-12-25T21:05:35Z",
+   "archived": false,
+   "sizeKb": 2035,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 149188
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 20918
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 19362
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 13693
+    },
+    {
+     "name": "Dart",
+     "color": "#00B4AB",
+     "bytes": 5328
+    }
+   ],
+   "topics": [
+    "android",
+    "github-pages",
+    "gradle",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "open-meteo",
+    "play-store",
+    "weather-app"
+   ],
+   "releases": 15,
+   "latestRelease": {
+    "tag": "v2.0.7",
+    "date": "2026-12-25T08:20:02Z",
+    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v2.0.7"
+   },
+   "commits": 159,
+   "workflows": 4,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
+     "alt": "Zephyr Sky feature graphic"
+    }
+   ],
+   "excerpt": "Zephyr Sky는 도시명 검색 또는 선택형 현재 위치로 실시간 날씨, 시간별 예보, 대기질 정보를 정제된 그라데이션 UI에 담아 보여주는 Android 날씨 앱입니다. Kotlin, Jetpack Compose, Material 3 기반으로 작성되었고, Open-Meteo의 무료 API를 사용합니다."
+  },
+  {
+   "name": "wild-haven-idle-android",
+   "description": "Wild Haven Idle은 야생동물 보호구역을 복원하고 구조 동물의 회복을 지원하는 로컬 우선 Android 방치형 시뮬레이션입니다.",
+   "url": "https://github.com/jeiel85/wild-haven-idle-android",
+   "homepage": "https://jeiel85.github.io/wild-haven-idle-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-13T01:42:45Z",
+   "pushedAt": "2026-12-25T21:00:03Z",
+   "archived": false,
+   "sizeKb": 32055,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 266467
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7040
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "datastore",
+    "github-pages",
+    "gradle",
+    "idle-game",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "play-store",
+    "wildlife"
+   ],
+   "releases": 11,
+   "latestRelease": {
+    "tag": "v0.6.5",
+    "date": "2026-12-25T08:20:06Z",
+    "url": "https://github.com/jeiel85/wild-haven-idle-android/releases/tag/v0.6.5"
+   },
+   "commits": 60,
+   "workflows": 3,
+   "images": [],
+   "excerpt": "숲속 보호구역을 복원하고, 다친 야생동물을 돌보는 방치형 힐링 게임"
+  },
+  {
+   "name": "pulpit-ink-android",
+   "description": "Mobile sermon assistant for Android — record sermons and let AI transcribe (Whisper), format scripture, and generate outlines (Gemini).",
+   "url": "https://github.com/jeiel85/pulpit-ink-android",
+   "homepage": "https://jeiel85.github.io/pulpit-ink-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-23T13:26:24Z",
+   "pushedAt": "2026-12-25T20:53:20Z",
+   "archived": false,
+   "sizeKb": 77949,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 446336
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 15966
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 9231
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 4677
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1442
+    }
+   ],
+   "topics": [
+    "ai-app",
+    "android",
+    "bible",
+    "christian",
+    "gemini-api",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "on-device-ai",
+    "openai",
+    "room-database",
+    "sermon",
+    "speech-to-text",
+    "transcription",
+    "whisper"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.8.3",
+    "date": "2026-06-19T02:25:07Z",
+    "url": "https://github.com/jeiel85/pulpit-ink-android/releases/tag/v1.8.3"
+   },
+   "commits": 49,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/feature-graphic-1024x500.png",
+     "alt": "Pulpit Ink"
+    }
+   ],
+   "excerpt": "Sermons, transcribed in ink. 설교를 녹음하면 기기 안에서 글로, 성경 구절로, 아웃라인으로 옮겨 줍니다."
+  },
+  {
+   "name": "markscene-android",
+   "description": "MarkScene은 사진을 검색 가능한 개인 비주얼 메모로 바꾸는 로컬 우선 Android 앱입니다.",
+   "url": "https://github.com/jeiel85/markscene-android",
+   "homepage": "https://jeiel85.github.io/markscene-android/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-04-30T03:22:42Z",
+   "pushedAt": "2026-12-25T20:53:15Z",
+   "archived": false,
+   "sizeKb": 2109,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 521565
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7022
+    }
+   ],
+   "topics": [
+    "android",
+    "android-photo-picker",
+    "byok",
+    "camerax",
+    "github-pages",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "mlkit",
+    "photo-notes",
+    "play-store",
+    "privacy-first",
+    "room",
+    "visual-notes"
+   ],
+   "releases": 30,
+   "latestRelease": {
+    "tag": "v2.6.11",
+    "date": "2026-12-25T10:56:35Z",
+    "url": "https://github.com/jeiel85/markscene-android/releases/tag/v2.6.11"
+   },
+   "commits": 150,
+   "workflows": 4,
+   "images": [],
+   "excerpt": "사진 속 장면을 태그, 메모, 기억 유형으로 정리해 나중에 바로 찾는 Android 비주얼 메모 앱입니다."
+  },
+  {
+   "name": "dockmode-android",
+   "description": "Android 충전 거치대용 시계·달력 대시보드. Kotlin + Jetpack Compose + DreamService 기반 로컬 우선 앱.",
+   "url": "https://github.com/jeiel85/dockmode-android",
+   "homepage": "https://jeiel85.github.io/dockmode-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-22T07:01:23Z",
+   "pushedAt": "2026-12-25T20:01:46Z",
+   "archived": false,
+   "sizeKb": 3319,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 167871
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6652
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 4231
+    }
+   ],
+   "topics": [
+    "android",
+    "calendar",
+    "clock",
+    "dreamservice",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "standby",
+    "dockmode"
+   ],
+   "releases": 5,
+   "latestRelease": {
+    "tag": "v1.3.1",
+    "date": "2026-12-25T10:55:21Z",
+    "url": "https://github.com/jeiel85/dockmode-android/releases/tag/v1.3.1"
+   },
+   "commits": 46,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/01-home.png",
+     "alt": "DockMode 홈 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/02-settings.png",
+     "alt": "DockMode 설정 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/03-standby-minimal.png",
+     "alt": "미니멀 대기 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/04-standby-digital.png",
+     "alt": "디지털 대기 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/05-standby-calendar.png",
+     "alt": "캘린더 중심 대기 화면"
+    }
+   ],
+   "excerpt": "Android 충전 거치대용 시계·달력 대시보드 앱입니다."
   },
   {
    "name": "homebase",
@@ -54,9 +726,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-25T16:25:27Z",
+   "pushedAt": "2026-12-25T19:43:57Z",
    "archived": false,
-   "sizeKb": 5179,
+   "sizeKb": 5180,
    "license": "MIT",
    "primaryLanguage": "C#",
    "languages": [
@@ -109,6 +781,51 @@
    "workflows": 5,
    "images": [],
    "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-25T19:34:14Z",
+   "archived": false,
+   "sizeKb": 20876,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1071055
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 180,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "pangnova",
@@ -1113,723 +1830,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "다람쥐가 숲길을 달립니다. 화면을 누르면 뛰어서 통나무와 그루터기를 넘고, 도토리를 줍습니다."
-  },
-  {
-   "name": "nightseed-survivor-android",
-   "description": "잔불의 밤 / Nightseed Survivor: Godot 4 기반 5분 오프라인 2D 서바이버라이크",
-   "url": "https://github.com/jeiel85/nightseed-survivor-android",
-   "homepage": "https://jeiel85.github.io/nightseed-survivor-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-06T14:58:38Z",
-   "pushedAt": "2026-12-25T11:05:36Z",
-   "archived": false,
-   "sizeKb": 70115,
-   "license": null,
-   "primaryLanguage": "GDScript",
-   "languages": [
-    {
-     "name": "GDScript",
-     "color": "#355570",
-     "bytes": 582994
-    },
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 106835
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 61153
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 29529
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 15756
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 6028
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 5096
-    },
-    {
-     "name": "Java",
-     "color": "#b07219",
-     "bytes": 4302
-    }
-   ],
-   "topics": [
-    "android",
-    "gdscript",
-    "godot",
-    "godot4",
-    "offline-game",
-    "pixel-art",
-    "roguelite",
-    "survival-game",
-    "survivors-like",
-    "web-game"
-   ],
-   "releases": 42,
-   "latestRelease": {
-    "tag": "v0.37.0",
-    "date": "2026-12-25T11:01:08Z",
-    "url": "https://github.com/jeiel85/nightseed-survivor-android/releases/tag/v0.37.0"
-   },
-   "commits": 135,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-survivor-android/main/docs/images/readme.png",
-     "alt": "Nightseed Survivor key visual"
-    }
-   ],
-   "excerpt": "Godot 4.7.2로 제작 중인 2D 오프라인 서바이버라이크. 이동만 조작하고, 자동 발사 무기와 레벨업 선택으로 5분 동안 몰려드는 적을 버팁니다."
-  },
-  {
-   "name": "wild-haven-idle-android",
-   "description": "Wild Haven Idle은 야생동물 보호구역을 복원하고 구조 동물의 회복을 지원하는 로컬 우선 Android 방치형 시뮬레이션입니다.",
-   "url": "https://github.com/jeiel85/wild-haven-idle-android",
-   "homepage": "https://jeiel85.github.io/wild-haven-idle-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-13T01:42:45Z",
-   "pushedAt": "2026-12-25T11:05:33Z",
-   "archived": false,
-   "sizeKb": 31948,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 236803
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 7040
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "datastore",
-    "github-pages",
-    "gradle",
-    "idle-game",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "play-store",
-    "wildlife"
-   ],
-   "releases": 11,
-   "latestRelease": {
-    "tag": "v0.6.5",
-    "date": "2026-12-25T08:20:06Z",
-    "url": "https://github.com/jeiel85/wild-haven-idle-android/releases/tag/v0.6.5"
-   },
-   "commits": 55,
-   "workflows": 3,
-   "images": [],
-   "excerpt": "숲속 보호구역을 복원하고, 다친 야생동물을 돌보는 방치형 힐링 게임"
-  },
-  {
-   "name": "zephyr-sky-android",
-   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
-   "url": "https://github.com/jeiel85/zephyr-sky-android",
-   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-20T02:03:18Z",
-   "pushedAt": "2026-12-25T11:05:30Z",
-   "archived": false,
-   "sizeKb": 2321,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 130225
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 20918
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 19167
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 13693
-    },
-    {
-     "name": "Dart",
-     "color": "#00B4AB",
-     "bytes": 5328
-    }
-   ],
-   "topics": [
-    "android",
-    "github-pages",
-    "gradle",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "open-meteo",
-    "play-store",
-    "weather-app"
-   ],
-   "releases": 15,
-   "latestRelease": {
-    "tag": "v2.0.7",
-    "date": "2026-12-25T08:20:02Z",
-    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v2.0.7"
-   },
-   "commits": 151,
-   "workflows": 4,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
-     "alt": "Zephyr Sky feature graphic"
-    }
-   ],
-   "excerpt": "Zephyr Sky는 도시명 검색 또는 선택형 현재 위치로 실시간 날씨, 시간별 예보, 대기질 정보를 정제된 그라데이션 UI에 담아 보여주는 Android 날씨 앱입니다. Kotlin, Jetpack Compose, Material 3 기반으로 작성되었고, Open-Meteo의 무료 API를 사용합니다."
-  },
-  {
-   "name": "breath-space-android",
-   "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
-   "url": "https://github.com/jeiel85/breath-space-android",
-   "homepage": "https://jeiel85.github.io/breath-space-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T08:41:01Z",
-   "pushedAt": "2026-12-25T11:05:27Z",
-   "archived": false,
-   "sizeKb": 19305,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 122292
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "breathing-exercises",
-    "calm",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "meditation",
-    "mindfulness",
-    "relaxation",
-    "room-database"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.0.0",
-    "date": "2026-06-19T02:25:35Z",
-    "url": "https://github.com/jeiel85/breath-space-android/releases/tag/v1.0.0"
-   },
-   "commits": 17,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/breath-space-android/main/docs/assets/key-visual.png",
-     "alt": "Breath Space Key Visual"
-    }
-   ],
-   "excerpt": "바쁜 일상 속에서 온전히 나를 위해 숨을 고르는 고요한 공간"
-  },
-  {
-   "name": "stargaze-explorer-android",
-   "description": "실시간 별자리 탐색, 자이로/카메라 연동 AR 탐험, 나만의 관측 도감 및 사진 일기장, 커뮤니티 공유 및 가볼 만한 관측 장소 가이드 앱 (별자리 탐험)",
-   "url": "https://github.com/jeiel85/stargaze-explorer-android",
-   "homepage": "https://jeiel85.github.io/stargaze-explorer-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-27T01:27:00Z",
-   "pushedAt": "2026-12-25T11:05:25Z",
-   "archived": false,
-   "sizeKb": 24849,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 236181
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 10854
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 5222
-    }
-   ],
-   "topics": [
-    "android",
-    "ar",
-    "astronomy",
-    "constellation",
-    "gemini-api",
-    "jetpack-compose",
-    "kotlin",
-    "stargazing"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.1",
-    "date": "2026-06-19T02:27:23Z",
-    "url": "https://github.com/jeiel85/stargaze-explorer-android/releases/tag/v1.1"
-   },
-   "commits": 12,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "실시간 AR 천체 지도, 관측 날씨 분석, 별자리 도감, 사진 일기장을 한 화면 흐름으로 묶은 Android 별자리 관측 앱입니다. 밤하늘을 카메라로 비추며 주요 별자리를 탐색하고, 관측 장소의 날씨와 구름 상태를 기준으로 오늘 관측이 좋은지 판단할 수 있도록 설계했습니다."
-  },
-  {
-   "name": "nightseed-bastion-android",
-   "description": "Nightseed Bastion(나이트시드 바스티온)은 세로 모바일 화면에 최적화된 요새 생존 전략 액션 게임입니다. 플레이어는 저주받은 달빛 성채의 마지막 지배자로서 낮 → 황혼 → 밤 → 새벽을 반복하며, 성채 한가운데 박힌 나이트시드(Nightseed) 를 정화할 때까지 버텨내야 합니다.",
-   "url": "https://github.com/jeiel85/nightseed-bastion-android",
-   "homepage": "https://jeiel85.github.io/nightseed-bastion-preproduction/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-17T07:36:06Z",
-   "pushedAt": "2026-12-25T11:05:23Z",
-   "archived": false,
-   "sizeKb": 30404,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 251125
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 27164
-    },
-    {
-     "name": "GDScript",
-     "color": "#355570",
-     "bytes": 21762
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 551
-    }
-   ],
-   "topics": [
-    "android",
-    "gdscript",
-    "godot",
-    "godot4",
-    "mobile-game",
-    "pixel-art",
-    "strategy",
-    "tower-defense",
-    "indie-game",
-    "jetpack-compose",
-    "korean-game",
-    "kotlin",
-    "offline",
-    "rogue-lite",
-    "single-player"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.0.7",
-    "date": "2026-06-19T02:24:41Z",
-    "url": "https://github.com/jeiel85/nightseed-bastion-android/releases/tag/v1.0.7"
-   },
-   "commits": 24,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/key-visual/Nightseed%20Bastion.png",
-     "alt": "Nightseed Bastion Key Visual"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-01.png",
-     "alt": "Main menu"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-02.png",
-     "alt": "Day phase build"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-03.png",
-     "alt": "Deploy defenses"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-04.png",
-     "alt": "Dusk omens & bargains"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-05.png",
-     "alt": "Night combat"
-    }
-   ],
-   "excerpt": "이 저장소의 실제 제품 구현은 Android 네이티브 앱입니다 — Kotlin + Jetpack Compose, 소스는 app/, 빌드는 Gradle. 현재 버전은 v1.0.8 (vc11) 이고, Play Console 비공개 테스트(alpha) 트랙으로 배포합니다."
-  },
-  {
-   "name": "pulpit-ink-android",
-   "description": "Mobile sermon assistant for Android — record sermons and let AI transcribe (Whisper), format scripture, and generate outlines (Gemini).",
-   "url": "https://github.com/jeiel85/pulpit-ink-android",
-   "homepage": "https://jeiel85.github.io/pulpit-ink-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-23T13:26:24Z",
-   "pushedAt": "2026-12-25T11:05:20Z",
-   "archived": false,
-   "sizeKb": 77847,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 414947
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 15966
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6062
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 4677
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1126
-    }
-   ],
-   "topics": [
-    "ai-app",
-    "android",
-    "bible",
-    "christian",
-    "gemini-api",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "on-device-ai",
-    "openai",
-    "room-database",
-    "sermon",
-    "speech-to-text",
-    "transcription",
-    "whisper"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.8.3",
-    "date": "2026-06-19T02:25:07Z",
-    "url": "https://github.com/jeiel85/pulpit-ink-android/releases/tag/v1.8.3"
-   },
-   "commits": 38,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/feature-graphic-1024x500.png",
-     "alt": "Pulpit Ink"
-    }
-   ],
-   "excerpt": "Sermons, transcribed in ink. 설교를 녹음하면 AI가 글로, 성경 구절로, 아웃라인으로 옮겨 줍니다."
-  },
-  {
-   "name": "retro-pixel-racer-android",
-   "description": "A nostalgic 2D pixel-art racing game featuring retro visual styles, 8-bit sound effects, track variety, car upgrades, simulated global multiplayer competitions, daily missions, and responsive performance.",
-   "url": "https://github.com/jeiel85/retro-pixel-racer-android",
-   "homepage": "https://jeiel85.github.io/retro-pixel-racer-android/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-05-31T13:10:48Z",
-   "pushedAt": "2026-12-25T11:05:18Z",
-   "archived": false,
-   "sizeKb": 15765,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 198529
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    }
-   ],
-   "topics": [
-    "android",
-    "github-pages",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "pixel-art",
-    "play-store",
-    "racing-game",
-    "retro-game",
-    "retro-racer",
-    "sqlite"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.3",
-    "date": "2026-06-19T02:27:17Z",
-    "url": "https://github.com/jeiel85/retro-pixel-racer-android/releases/tag/v1.3"
-   },
-   "commits": 14,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/retro-pixel-racer-android/main/store-graphics/play-console-current/feature_graphic_1024.png",
-     "alt": "Retro Pixel Racer Banner"
-    }
-   ],
-   "excerpt": "Retro Pixel Racer는 80년대 고전 아케이드의 강렬한 레이싱 재미를 안드로이드 모바일 환경에서 현대적인 Jetpack Compose 기술로 우아하게 재해석한 2D 픽셀 아트 레이싱 게임입니다."
-  },
-  {
-   "name": "veritas-bible-android",
-   "description": "오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱",
-   "url": "https://github.com/jeiel85/veritas-bible-android",
-   "homepage": "https://jeiel85.github.io/veritas-bible-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-22T01:06:37Z",
-   "pushedAt": "2026-12-25T11:05:15Z",
-   "archived": false,
-   "sizeKb": 17590,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 640561
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 23879
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 20265
-    }
-   ],
-   "topics": [
-    "android",
-    "bible",
-    "bible-study",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 10,
-   "latestRelease": {
-    "tag": "v1.8.4",
-    "date": "2026-12-25T10:56:57Z",
-    "url": "https://github.com/jeiel85/veritas-bible-android/releases/tag/v1.8.4"
-   },
-   "commits": 118,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/veritas-bible-android/main/docs/assets/feature-graphic.png",
-     "alt": "Veritas Bible feature graphic"
-    }
-   ],
-   "excerpt": "Veritas Bible은 오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱입니다. Veritas는 라틴어로 “진리”를 뜻하며, 성경 본문과 개인 연구 기록을 조용하고 신뢰할 수 있는 방식으로 다루는 것을 목표로 합니다."
-  },
-  {
-   "name": "dockmode-android",
-   "description": "Android 충전 거치대용 시계·달력 대시보드. Kotlin + Jetpack Compose + DreamService 기반 로컬 우선 앱.",
-   "url": "https://github.com/jeiel85/dockmode-android",
-   "homepage": "https://jeiel85.github.io/dockmode-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-22T07:01:23Z",
-   "pushedAt": "2026-12-25T11:05:13Z",
-   "archived": false,
-   "sizeKb": 3205,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 150420
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 6652
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 4231
-    }
-   ],
-   "topics": [
-    "android",
-    "calendar",
-    "clock",
-    "dreamservice",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "standby",
-    "dockmode"
-   ],
-   "releases": 5,
-   "latestRelease": {
-    "tag": "v1.3.1",
-    "date": "2026-12-25T10:55:21Z",
-    "url": "https://github.com/jeiel85/dockmode-android/releases/tag/v1.3.1"
-   },
-   "commits": 33,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/01-home.png",
-     "alt": "DockMode 홈 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/02-settings.png",
-     "alt": "DockMode 설정 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/03-standby-minimal.png",
-     "alt": "미니멀 대기 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/04-standby-digital.png",
-     "alt": "디지털 대기 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/05-standby-calendar.png",
-     "alt": "캘린더 중심 대기 화면"
-    }
-   ],
-   "excerpt": "Android 충전 거치대용 시계·달력 대시보드 앱입니다."
-  },
-  {
-   "name": "markscene-android",
-   "description": "MarkScene은 사진을 검색 가능한 개인 비주얼 메모로 바꾸는 로컬 우선 Android 앱입니다.",
-   "url": "https://github.com/jeiel85/markscene-android",
-   "homepage": "https://jeiel85.github.io/markscene-android/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-04-30T03:22:42Z",
-   "pushedAt": "2026-12-25T11:05:11Z",
-   "archived": false,
-   "sizeKb": 1870,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 447184
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 7022
-    }
-   ],
-   "topics": [
-    "android",
-    "android-photo-picker",
-    "byok",
-    "camerax",
-    "github-pages",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "mlkit",
-    "photo-notes",
-    "play-store",
-    "privacy-first",
-    "room",
-    "visual-notes"
-   ],
-   "releases": 30,
-   "latestRelease": {
-    "tag": "v2.6.11",
-    "date": "2026-12-25T10:56:35Z",
-    "url": "https://github.com/jeiel85/markscene-android/releases/tag/v2.6.11"
-   },
-   "commits": 133,
-   "workflows": 4,
-   "images": [],
-   "excerpt": "사진 속 장면을 태그, 메모, 기억 유형으로 정리해 나중에 바로 찾는 Android 비주얼 메모 앱입니다."
   },
   {
    "name": "haetsalnyang",
@@ -13134,7 +13134,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 18,
-  "total": 15986,
+  "total": 16109,
   "days": [
    {
     "date": "2025-12-21",
@@ -14614,7 +14614,11 @@
    },
    {
     "date": "2026-12-25",
-    "count": 339
+    "count": 341
+   },
+   {
+    "date": "2026-12-26",
+    "count": 121
    }
   ]
  }
