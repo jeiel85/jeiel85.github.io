@@ -1,89 +1,6 @@
 {
- "fetchedAt": "2026-12-26T21:48:24.790Z",
+ "fetchedAt": "2026-12-27T00:09:55.951Z",
  "repos": [
-  {
-   "name": "jeiel85.github.io",
-   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-26T21:46:02Z",
-   "archived": false,
-   "sizeKb": 21141,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1084543
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "play-store",
-    "portfolio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 184,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
-   "name": "ppopgi",
-   "description": "인형 뽑기 (가칭): 집게로 인형을 뽑는 놀이 (Android, Jetpack Compose)",
-   "url": "https://github.com/jeiel85/ppopgi",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-25T11:14:09Z",
-   "pushedAt": "2026-12-26T21:41:36Z",
-   "archived": false,
-   "sizeKb": 22282,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 77689
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 23532
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 548
-    }
-   ],
-   "topics": [],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 4,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "유리 상자 안의 인형을 집게로 뽑습니다. 화면을 누르고 있으면 집게가 오른쪽으로 가고, 손을 떼면 그 자리에서 내려가 집습니다."
-  },
   {
    "name": "yutmadang",
    "description": "윷마당(가칭): 컴퓨터와 두는 윷놀이",
@@ -92,9 +9,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-24T22:23:51Z",
-   "pushedAt": "2026-12-26T21:31:21Z",
+   "pushedAt": "2026-12-26T23:01:05Z",
    "archived": false,
-   "sizeKb": 6126,
+   "sizeKb": 14123,
    "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -128,42 +45,42 @@
    "excerpt": "컴퓨터와 두는 윷놀이입니다. 윷가락을 던지고, 말 넷을 먼저 한 바퀴 돌려 내보내면 이깁니다. 시간 제한·광고·결제가 없습니다."
   },
   {
-   "name": "dotori",
-   "description": "",
-   "url": "https://github.com/jeiel85/dotori",
+   "name": "ppopgi",
+   "description": "인형 뽑기 (가칭): 집게로 인형을 뽑는 놀이 (Android, Jetpack Compose)",
+   "url": "https://github.com/jeiel85/ppopgi",
    "homepage": "",
    "stars": 0,
    "forks": 0,
-   "createdAt": "2026-12-25T08:05:59Z",
-   "pushedAt": "2026-12-26T21:31:03Z",
+   "createdAt": "2026-12-25T11:14:09Z",
+   "pushedAt": "2026-12-26T23:01:02Z",
    "archived": false,
-   "sizeKb": 6647,
+   "sizeKb": 27846,
    "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 56822
+     "bytes": 77689
     },
     {
      "name": "Python",
      "color": "#3572A5",
-     "bytes": 19323
+     "bytes": 23532
     },
     {
      "name": "Shell",
      "color": "#89e051",
-     "bytes": 528
+     "bytes": 548
     }
    ],
    "topics": [],
    "releases": 0,
    "latestRelease": null,
-   "commits": 5,
+   "commits": 4,
    "workflows": 1,
    "images": [],
-   "excerpt": "다람쥐가 숲길을 달립니다. 화면을 누르면 뛰어서 통나무와 그루터기를 넘고, 도토리를 줍습니다."
+   "excerpt": "유리 상자 안의 인형을 집게로 뽑습니다. 화면을 누르고 있으면 집게가 오른쪽으로 가고, 손을 떼면 그 자리에서 내려가 집습니다."
   },
   {
    "name": "wonkadeu",
@@ -173,9 +90,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-25T00:31:11Z",
-   "pushedAt": "2026-12-26T21:11:49Z",
+   "pushedAt": "2026-12-26T23:00:59Z",
    "archived": false,
-   "sizeKb": 5496,
+   "sizeKb": 10107,
    "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -209,6 +126,44 @@
    "excerpt": "곰·여우·부엉이와 둘이서 하는 원카드입니다. 손에 든 카드를 먼저 다 내면 이깁니다. 시간 제한이 없고, 광고·결제가 없습니다."
   },
   {
+   "name": "dotori",
+   "description": "",
+   "url": "https://github.com/jeiel85/dotori",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-25T08:05:59Z",
+   "pushedAt": "2026-12-26T23:00:56Z",
+   "archived": false,
+   "sizeKb": 10732,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 56822
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19323
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 528
+    }
+   ],
+   "topics": [],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 5,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "다람쥐가 숲길을 달립니다. 화면을 누르면 뛰어서 통나무와 그루터기를 넘고, 도토리를 줍습니다."
+  },
+  {
    "name": "eoreum",
    "description": "",
    "url": "https://github.com/jeiel85/eoreum",
@@ -216,9 +171,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-25T07:24:31Z",
-   "pushedAt": "2026-12-26T21:04:23Z",
+   "pushedAt": "2026-12-26T22:39:14Z",
    "archived": false,
-   "sizeKb": 3974,
+   "sizeKb": 7266,
    "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -245,6 +200,51 @@
    "workflows": 1,
    "images": [],
    "excerpt": "펭귄이 든 널빤지로 눈덩이를 쳐올려 얼음을 깨는 놀이입니다. 화면을 좌우로 끌면 펭귄이 따라오고, 눈덩이가 널빤지에 놓여 있을 때 손을 떼면 쳐올립니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "Android App Portfolio - Automatically updated dashboard of Sitdory Android apps (Production and Closed Testing)",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-26T21:49:39Z",
+   "archived": false,
+   "sizeKb": 21277,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1106032
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "play-store",
+    "portfolio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 185,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "nungil",
@@ -13149,36 +13149,8 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 18,
-  "total": 16178,
+  "total": 16190,
   "days": [
-   {
-    "date": "2025-12-21",
-    "count": 0
-   },
-   {
-    "date": "2025-12-22",
-    "count": 0
-   },
-   {
-    "date": "2025-12-23",
-    "count": 0
-   },
-   {
-    "date": "2025-12-24",
-    "count": 0
-   },
-   {
-    "date": "2025-12-25",
-    "count": 0
-   },
-   {
-    "date": "2025-12-26",
-    "count": 0
-   },
-   {
-    "date": "2025-12-27",
-    "count": 0
-   },
    {
     "date": "2025-12-28",
     "count": 0
@@ -14549,7 +14521,7 @@
    },
    {
     "date": "2026-12-05",
-    "count": 107
+    "count": 106
    },
    {
     "date": "2026-12-06",
@@ -14633,7 +14605,11 @@
    },
    {
     "date": "2026-12-26",
-    "count": 190
+    "count": 191
+   },
+   {
+    "date": "2026-12-27",
+    "count": 12
    }
   ]
  }
