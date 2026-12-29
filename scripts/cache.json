@@ -1,30 +1,32 @@
 {
   "app.briodo": {
-    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZvhHuxcEkEOrP3n0bURH9oAZc5W7WjQst7oNhYVjTnWxZh7XWmgAeaka8mEvzaZ_RpfSbeu0N-40p7fgT30GlxYNYqGAv6",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZNjSifobswjrSVzXA04IxVPJC05QrVk4hqOVHucqih65rFPsbO4p-6BJ3Bo95l-sXdIpWOZeEuunTEbzuHlXMGyJTMPTg",
     "title": "BrioDo — Do it with brio.",
-    "summary": "AI와 함께하는 스마트 할 일 관리 — 활기차게, 해내다.",
-    "_lastScraped": "2026-12-28T02:46:33.034Z",
+    "summary": "문장으로 적으면 하루 눈금자의 제 시각에 놓이는 할 일 앱입니다.",
+    "_lastScraped": "2026-12-29T03:17:46.946Z",
     "screenshots": [
-      "https://play-lh.googleusercontent.com/P7t7yDAo4oNFWFrt7lcfkDsHEllR_YxwBLm-6prevUVkh4TDuzvqhEhXk6AgXVO3XFKPvar9zpAEGUZVeflnrA",
-      "https://play-lh.googleusercontent.com/cxhkFJAafSv03qmIcQeKgv2gcwtlvW6aU2p85w-JtMYT_2ho07fIfARnvvVaYVoOcs6BtFAzOlkGBhlKDEIdD1A",
-      "https://play-lh.googleusercontent.com/85LXTivuT6GGy-M7cL44TksoAPXGaj82DTQMBM7mWQEUSos6h8e1h1y7-mbAaX88Kfg7qluDBptvBP6zUeQgUQ",
-      "https://play-lh.googleusercontent.com/I5nVu-HJERP9rW8k6V04bX0a-Ke2qt-dSEj7FYmFOAsSOvN_rJzoj4ZoUZf8NxetvbCTqtzoEFK0-WF8NI1bIbk",
-      "https://play-lh.googleusercontent.com/v63u5yq2WWxt1EEtbzA3i63Rrgq4F7s9sJlGnP7mDRHgjNXjHuEE7ZutMA7P0fLotFEigwXQFwNhpXGUUBBw",
-      "https://play-lh.googleusercontent.com/AffdmbSaS_2E88Y1YGPtPNLYBfGZ2Wr4TbGjkat83cCE4B69Tu_vHI0wY1b6Qxb_6vesW1nkbukI9CA-tGFA"
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY1_J_gLr_clJAtBXKmIMdStLyuKzdHxerHZCd1rudp87NS8tme_L-ub9rtaiCRznuZrPECyVlk7QUbw2pPpGJgpYU3SQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbHKKNGdjY2hgR12Gd_paCF846vR3ZphMif24rIWK8nMwOgQFFqiBoQ-kMARvDPZgzKqQjgoLJ3i19v3Bzkf6qTvSYmXw",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaMzy2eIMusVehmsOsD4g9HE4c7VIiF-4PH6CawEEFwMAKAZYN2oKJ-NnxWjEBsAgAbdTJwZyqQuyKu6PxdQV--VbUTMg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphacsnBK4zjYCsZ_qU1NZuzcfAG4OUolyA06vdSJmAaugek015yQRKw5MK5YKokMSwjkUs_9a7wEwuB9OuD9AB4V4YQ_N3yN",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphb9j_3auT5-qj40-w2SCr-kVUloKo7xHmQjiM0LmLRzM5XTm9RZXLvIDBjnDqfeVs-o38BvgdtxOYxA6aJ66y50shX60aE",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZcjIcbCGNkl1lbkHMF5FvdQQEWvK7L1wyuBTSBaOeklPQDvLgOqPOwEBVLMZVo68-ypn7E5ANZfmUd-p-XHkK6CAsqJfRO",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYx5I3mnGxhPgUP3kTORTZnUUjszVNmCAs7DgvZyViO0wNCF-oiwRGpBfz-gyCD4FPFM5etciJMCR6GaqrAAI58vd7mJg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbX5JClP_FJOdxAPSZzNl8LFshxowdmyu_iwyefBzHV7HHk13Y-mT1P2KOArAgknA_Quge0KyIj_6k-xMO7HJpBBjovgQ"
     ],
     "installs": "10+",
     "minInstalls": 10,
     "free": true,
     "genre": "생산성",
     "url": "https://play.google.com/store/apps/details?id=app.briodo&hl=ko&gl=kr",
-    "updated": 1798246609000,
-    "version": "2.1.0"
+    "updated": 1798455592000,
+    "version": "3.0.2"
   },
   "com.jeiel85.luminadaily": {
     "icon": "https://play-lh.googleusercontent.com/PzYNyR_DvVm7BLph3qR2eVA9ssX_B3qGXWDxXcpJxcpqSUFFCVqQjiNtPanqCPNExfwUd_I2-4jJkWQqu5nia4c",
     "title": "Lumina Daily - 오늘의 명언",
     "summary": "매일 아침 AI가 생성한 오늘의 명언으로 하루를 시작하세요.",
-    "_lastScraped": "2026-12-28T02:46:33.185Z",
+    "_lastScraped": "2026-12-29T03:17:48.165Z",
     "screenshots": [
       "https://play-lh.googleusercontent.com/TBd86RPl7LPrLRFNsodefWewm7m4kUA2M2pwr3Iz4I1JYS-r1pR5p_Vj5IQDBdKi1VCjCsR6tKlAJG2AsynaBQ",
       "https://play-lh.googleusercontent.com/13-Z1a6ZbvDGkhMp1Hy3Nft3NVChEYId48d30KZ8h-yCWM5Y8_pG1_eVO4JWLDuES-o9jGVyGVub1nwwigu-",
@@ -42,7 +44,7 @@
     "icon": "https://play-lh.googleusercontent.com/6kHVSVM7hB2rhzVYzvKE-8nfIoBCtPJAT_1twdGeWicGce1fin-FPOIpEXrJA3GC22hvCRkZFPWBH8xavAlPAA",
     "title": "Markleaf — 마크다운 노트앱",
     "summary": "안드로이드를 위한 조용한 마크다운 노트. 계정·광고·인터넷 권한 모두 없음.",
-    "_lastScraped": "2026-12-28T02:46:33.362Z",
+    "_lastScraped": "2026-12-29T03:17:48.919Z",
     "screenshots": [
       "https://play-lh.googleusercontent.com/rMT8rFlx_0_KVRzjl-Zf3S40pmU4Tzy3hWIC25jUszQ5CTKwpN7B9b8ffhiBF9EbIn7lTwGPwUb0Rpl3Y4fw",
       "https://play-lh.googleusercontent.com/mFXvp_P-8QfZExd_INB1IJuc8r-a2l1OT2Slsn6NLKnx2cj3BBRvQQNKJI7t9GgBvRm5GtuxdY0w7RRRqN4eSvg",
