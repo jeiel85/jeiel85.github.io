@@ -1,6 +1,208 @@
 {
- "fetchedAt": "2026-12-30T01:21:16.451Z",
+ "fetchedAt": "2026-12-30T01:40:54.472Z",
  "repos": [
+  {
+   "name": "jeiel85.github.io",
+   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-30T01:22:32Z",
+   "archived": false,
+   "sizeKb": 22252,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1121533
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "portfolio",
+    "github-pages",
+    "indie-developer",
+    "static-site"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 210,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
+  {
+   "name": "ruby-momentum-web",
+   "description": "Google OAuth 인증, 실시간 업데이트, 이미지 업로드를 지원하는 Ruby on Rails 소셜 포스팅 애플리케이션입니다.",
+   "url": "https://github.com/jeiel85/ruby-momentum-web",
+   "homepage": "https://jeiel85.github.io/ruby-momentum-web/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-11T06:22:03Z",
+   "pushedAt": "2026-12-30T01:22:28Z",
+   "archived": false,
+   "sizeKb": 188,
+   "license": null,
+   "primaryLanguage": "Ruby",
+   "languages": [
+    {
+     "name": "Ruby",
+     "color": "#701516",
+     "bytes": 83687
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 62025
+    },
+    {
+     "name": "Dockerfile",
+     "color": "#384d54",
+     "bytes": 2961
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 2312
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 1680
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 787
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 514
+    }
+   ],
+   "topics": [
+    "demo-app",
+    "google-oauth",
+    "hotwire",
+    "image-upload",
+    "rails",
+    "realtime",
+    "ruby",
+    "ruby-on-rails",
+    "social-app",
+    "web-app"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 2,
+   "images": [],
+   "excerpt": "Google OAuth 인증, 실시간 업데이트, 이미지 업로드를 지원하는 Ruby on Rails 소셜 포스팅 애플리케이션입니다."
+  },
+  {
+   "name": "cli-here-windows",
+   "description": "Launch AI coding CLIs (AntiGravity, Claude Code, Aider, Cursor, etc.) from Windows File Explorer's right-click menu.",
+   "url": "https://github.com/jeiel85/cli-here-windows",
+   "homepage": "https://jeiel85.github.io/cli-here-windows/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-08T02:13:20Z",
+   "pushedAt": "2026-12-30T01:22:21Z",
+   "archived": false,
+   "sizeKb": 375,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 137775
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 785
+    }
+   ],
+   "topics": [
+    "ai-coding",
+    "aider",
+    "antigravity-cli",
+    "claude-code",
+    "context-menu",
+    "cursor-cli",
+    "windows-utility",
+    "windsurf",
+    "wpf",
+    "cli-here"
+   ],
+   "releases": 8,
+   "latestRelease": {
+    "tag": "v0.3.0",
+    "date": "2026-06-16T06:35:24Z",
+    "url": "https://github.com/jeiel85/cli-here-windows/releases/tag/v0.3.0"
+   },
+   "commits": 46,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/cli-here-windows/main/docs/images/app-main.png",
+     "alt": "CLI Here 메인 화면"
+    }
+   ],
+   "excerpt": "CLI Here는 이 과정을 탐색기 우클릭으로 줄여줍니다."
+  },
+  {
+   "name": "AGENTS.md",
+   "description": "AI 코딩 에이전트(Claude Code, Codex, Cursor 등)에 주는 범용 작업 규칙과 프로젝트 관리 템플릿",
+   "url": "https://github.com/jeiel85/AGENTS.md",
+   "homepage": "https://jeiel85.github.io/AGENTS.md/",
+   "stars": 4,
+   "forks": 0,
+   "createdAt": "2026-04-29T05:28:18Z",
+   "pushedAt": "2026-12-30T01:22:14Z",
+   "archived": false,
+   "sizeKb": 264,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [
+    "agents-md",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "cursor",
+    "developer-tools",
+    "korean",
+    "prompt-engineering",
+    "template"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 33,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "AI 코딩 에이전트를 위한 범용 작업 규칙 및 프로젝트 관리 템플릿입니다."
+  },
   {
    "name": "zephyr-sky-designguide",
    "description": "Zephyr Sky 디자인 시안: 날씨 앱의 화면을 새로 잡으려고 AI Studio에서 뽑은 Jetpack Compose 참고용 코드. 실제 앱은 zephyr-sky-android",
@@ -538,59 +740,6 @@
    "excerpt": "3인칭 호버 액션 게임 ECHOFALL(에코폴) 의 개인정보처리방침을 공개하는 저장소입니다. 게임 소스는 여기에 없습니다."
   },
   {
-   "name": "cli-here-windows",
-   "description": "Launch AI coding CLIs (AntiGravity, Claude Code, Aider, Cursor, etc.) from Windows File Explorer's right-click menu.",
-   "url": "https://github.com/jeiel85/cli-here-windows",
-   "homepage": "https://jeiel85.github.io/cli-here-windows/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-08T02:13:20Z",
-   "pushedAt": "2026-12-30T01:12:10Z",
-   "archived": false,
-   "sizeKb": 375,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 137775
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 785
-    }
-   ],
-   "topics": [
-    "ai-coding",
-    "aider",
-    "antigravity-cli",
-    "claude-code",
-    "context-menu",
-    "cursor-cli",
-    "windows-utility",
-    "windsurf",
-    "wpf",
-    "cli-here"
-   ],
-   "releases": 8,
-   "latestRelease": {
-    "tag": "v0.3.0",
-    "date": "2026-06-16T06:35:24Z",
-    "url": "https://github.com/jeiel85/cli-here-windows/releases/tag/v0.3.0"
-   },
-   "commits": 45,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/cli-here-windows/main/docs/images/app-main.png",
-     "alt": "CLI Here 메인 화면"
-    }
-   ],
-   "excerpt": "CLI Here는 이 과정을 탐색기 우클릭으로 줄여줍니다."
-  },
-  {
    "name": "localpdf-studio-desktop",
    "description": "광고, 계정, 클라우드 업로드 없이 PDF를 열고 정리하고 변환하는 Windows 우선 데스크톱 PDF 앱입니다. 파일은 사용자의 PC 안에서 처리하는 것을 기본 원칙으로 하며, Tauri 기반의 가벼운 데스크톱 경험과 Rust 기반 로컬 PDF 작업 계층을 함께 가져갑니다.",
    "url": "https://github.com/jeiel85/localpdf-studio-desktop",
@@ -719,53 +868,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "어떤 억까(불행)도 황금빛 행운으로! 2026 SNS 바이럴 트렌드 인터랙티브 플레이그라운드"
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-30T01:11:55Z",
-   "archived": false,
-   "sizeKb": 22252,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1121533
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "portfolio",
-    "github-pages",
-    "indie-developer",
-    "static-site"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 209,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "ripple-garden",
@@ -12554,75 +12656,6 @@
    "excerpt": "'Frostpunk'의 극한 열기 생존과 'Kingdom Two Crowns'의 직관적인 요새 방벽 디펜스를 융합한 시뮬레이션 게임입니다. 외부 라이브러리나 이미지/오디오 에셋 없이, 단 하나의 .html 파일로 브라우저에서 30일간의 긴장감 넘치는 생존 캠페인을 제공합니다."
   },
   {
-   "name": "ruby-momentum-web",
-   "description": "Google OAuth 인증, 실시간 업데이트, 이미지 업로드를 지원하는 Ruby on Rails 소셜 포스팅 애플리케이션입니다.",
-   "url": "https://github.com/jeiel85/ruby-momentum-web",
-   "homepage": "https://jeiel85.github.io/ruby-momentum-web/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-11T06:22:03Z",
-   "pushedAt": "2026-10-20T05:12:43Z",
-   "archived": false,
-   "sizeKb": 188,
-   "license": null,
-   "primaryLanguage": "Ruby",
-   "languages": [
-    {
-     "name": "Ruby",
-     "color": "#701516",
-     "bytes": 83687
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 62025
-    },
-    {
-     "name": "Dockerfile",
-     "color": "#384d54",
-     "bytes": 2961
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 2312
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 1680
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 787
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 514
-    }
-   ],
-   "topics": [
-    "demo-app",
-    "google-oauth",
-    "hotwire",
-    "image-upload",
-    "rails",
-    "realtime",
-    "ruby",
-    "ruby-on-rails",
-    "social-app",
-    "web-app"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 61,
-   "workflows": 2,
-   "images": [],
-   "excerpt": "Google OAuth 인증, 실시간 업데이트, 이미지 업로드를 지원하는 Ruby on Rails 소셜 포스팅 애플리케이션입니다."
-  },
-  {
    "name": "fps3dgame-antigravity",
    "description": "🎮 3D Web FPS Game built with Three.js & cannon-es physics (Cyberpunk Arena, Bot AI, Weapons, Web Audio)",
    "url": "https://github.com/jeiel85/fps3dgame-antigravity",
@@ -12787,39 +12820,6 @@
     }
    ],
    "excerpt": "Local-first decision workbench and regression testbench for TypeSafe AI Jev. JevScope lets you edit structured state and choice, score, or noul questions; inspect answers and probability distributions; run JSONL cases; compare two project definitions; and check explicit expectations."
-  },
-  {
-   "name": "AGENTS.md",
-   "description": "AI 코딩 에이전트(Claude Code, Codex, Cursor 등)에 주는 범용 작업 규칙과 프로젝트 관리 템플릿",
-   "url": "https://github.com/jeiel85/AGENTS.md",
-   "homepage": "",
-   "stars": 4,
-   "forks": 0,
-   "createdAt": "2026-04-29T05:28:18Z",
-   "pushedAt": "2026-07-31T16:07:09Z",
-   "archived": false,
-   "sizeKb": 264,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [
-    "agents-md",
-    "ai-agents",
-    "ai-coding",
-    "claude-code",
-    "codex",
-    "cursor",
-    "developer-tools",
-    "korean",
-    "prompt-engineering",
-    "template"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 32,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "AI 코딩 에이전트를 위한 범용 작업 규칙 및 프로젝트 관리 템플릿입니다."
   },
   {
    "name": "disaster-mesh",
@@ -13649,7 +13649,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 19,
-  "total": 17088,
+  "total": 17090,
   "days": [
    {
     "date": "2025-12-28",
@@ -15121,7 +15121,7 @@
    },
    {
     "date": "2026-12-30",
-    "count": 112
+    "count": 114
    }
   ]
  }
