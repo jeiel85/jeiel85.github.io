@@ -1,58 +1,488 @@
 {
- "fetchedAt": "2026-12-31T01:22:26.912Z",
+ "fetchedAt": "2026-12-31T15:39:39.412Z",
  "repos": [
   {
-   "name": "daddy-gift-tracker",
-   "description": "경조사 인맥 관리 — 경조사비·인맥·일정 알림·통계를 로컬에서 관리하는 Android 장부 앱 (Daddy Gift Tracker: a local-first Android ledger for Korean social-event gifts & relationships)",
-   "url": "https://github.com/jeiel85/daddy-gift-tracker",
-   "homepage": "https://jeiel85.github.io/daddy-gift-tracker/",
+   "name": "claude-usage-tray-windows",
+   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
+   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
+   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
+   "stars": 2,
+   "forks": 0,
+   "createdAt": "2026-03-27T03:55:01Z",
+   "pushedAt": "2026-12-31T15:39:21Z",
+   "archived": false,
+   "sizeKb": 11288,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 2662803
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 539856
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 72366
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 32393
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7603
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "bytes": 4101
+    }
+   ],
+   "topics": [
+    "claude-ai",
+    "codex",
+    "dotnet",
+    "gemini-cli",
+    "github-pages",
+    "ntfy",
+    "opencode",
+    "system-tray",
+    "usage-monitor",
+    "windows",
+    "wpf"
+   ],
+   "releases": 299,
+   "latestRelease": {
+    "tag": "v1.84.0",
+    "date": "2026-12-31T14:12:41Z",
+    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.84.0"
+   },
+   "commits": 771,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
+     "alt": "Claude Usage Tray 스크린샷"
+    }
+   ],
+   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
    "stars": 0,
    "forks": 0,
-   "createdAt": "2026-06-15T01:50:52Z",
-   "pushedAt": "2026-12-31T01:21:52Z",
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2026-12-31T15:39:20Z",
    "archived": false,
-   "sizeKb": 10838,
+   "sizeKb": 19568,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1198143
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "portfolio",
+    "github-pages",
+    "indie-developer",
+    "static-site"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 213,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
+  {
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2026-12-31T15:36:49Z",
+   "archived": false,
+   "sizeKb": 8287,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 3102487
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1515041
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 89925
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 7365
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4664
+    }
+   ],
+   "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
+   ],
+   "releases": 125,
+   "latestRelease": {
+    "tag": "v0.78.3",
+    "date": "2026-12-29T01:19:32Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.78.3"
+   },
+   "commits": 313,
+   "workflows": 6,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/homebase/main/docs/assets/og.png",
+     "alt": "Homebase — 집을 비워도, PC의 불빛이 보입니다"
+    }
+   ],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
+  {
+   "name": "veritas-bible-android",
+   "description": "오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱",
+   "url": "https://github.com/jeiel85/veritas-bible-android",
+   "homepage": "https://jeiel85.github.io/veritas-bible-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-22T01:06:37Z",
+   "pushedAt": "2026-12-31T15:09:45Z",
+   "archived": false,
+   "sizeKb": 54618,
    "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 237381
+     "bytes": 687750
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 23879
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 20265
     }
    ],
    "topics": [
     "android",
-    "android-app",
-    "contacts",
-    "gift-tracker",
+    "bible",
+    "bible-study",
     "jetpack-compose",
-    "korean",
     "kotlin",
-    "ledger",
-    "local-first",
     "material3",
-    "mvvm",
-    "no-tracking",
-    "offline",
-    "privacy-friendly",
-    "room-database"
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 11,
+   "latestRelease": {
+    "tag": "v1.8.5",
+    "date": "2026-12-26T00:51:18Z",
+    "url": "https://github.com/jeiel85/veritas-bible-android/releases/tag/v1.8.5"
+   },
+   "commits": 123,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/veritas-bible-android/main/docs/assets/feature-graphic.png",
+     "alt": "Veritas Bible feature graphic"
+    }
+   ],
+   "excerpt": "Veritas Bible은 오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱입니다. Veritas는 라틴어로 “진리”를 뜻하며, 성경 본문과 개인 연구 기록을 조용하고 신뢰할 수 있는 방식으로 다루는 것을 목표로 합니다."
+  },
+  {
+   "name": "tail-keeper",
+   "description": "Tailscale이 꺼지거나 통신이 안 되면 폰 안에서 스스로 다시 켜는 안드로이드 상주 앱 · Keeps Tailscale connected on Android, no root or ADB",
+   "url": "https://github.com/jeiel85/tail-keeper",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-31T13:14:47Z",
+   "pushedAt": "2026-12-31T13:56:37Z",
+   "archived": false,
+   "sizeKb": 1818,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 71490
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 2753
+    }
+   ],
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "tailscale",
+    "vpn",
+    "watchdog"
    ],
    "releases": 1,
    "latestRelease": {
-    "tag": "v1.1",
-    "date": "2026-06-15T05:15:54Z",
-    "url": "https://github.com/jeiel85/daddy-gift-tracker/releases/tag/v1.1"
+    "tag": "v0.1.1",
+    "date": "2026-12-31T13:56:37Z",
+    "url": "https://github.com/jeiel85/tail-keeper/releases/tag/v0.1.1"
    },
-   "commits": 11,
+   "commits": 2,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "안드로이드 폰에 상주하면서 Tailscale이 꺼지거나 통신이 안 되면 다시 켜는 앱. 루트·ADB·PC·시즈쿠가 필요 없다. 주로 쓰는 기기는 갤럭시 S24다. Tailscale Inc.와 관계없는 개인 앱이다."
+  },
+  {
+   "name": "pulpit-ink-android",
+   "description": "Mobile sermon assistant for Android — record sermons and let AI transcribe (Whisper), format scripture, and generate outlines (Gemini).",
+   "url": "https://github.com/jeiel85/pulpit-ink-android",
+   "homepage": "https://jeiel85.github.io/pulpit-ink-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-23T13:26:24Z",
+   "pushedAt": "2026-12-31T13:55:46Z",
+   "archived": false,
+   "sizeKb": 105133,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 447192
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 12176
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 11552
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 8063
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 4677
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1442
+    }
+   ],
+   "topics": [
+    "ai-app",
+    "android",
+    "bible",
+    "christian",
+    "gemini-api",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "on-device-ai",
+    "openai",
+    "room-database",
+    "sermon",
+    "speech-to-text",
+    "transcription",
+    "whisper"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.8.3",
+    "date": "2026-06-19T02:25:07Z",
+    "url": "https://github.com/jeiel85/pulpit-ink-android/releases/tag/v1.8.3"
+   },
+   "commits": 54,
    "workflows": 1,
    "images": [
     {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-gift-tracker/main/docs/assets/feature.png",
-     "alt": "경조사 인맥 관리"
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/feature-graphic-1024x500.png",
+     "alt": "Pulpit Ink"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/1-recording.png",
+     "alt": "녹음 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/2-writing.png",
+     "alt": "글로 옮기는 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/3-listening.png",
+     "alt": "들으며 읽는 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/4-shelf.png",
+     "alt": "설교 서재"
     }
    ],
-   "excerpt": "누구에게 얼마를 보내고 받았는지 적는 안드로이드 장부입니다. 기록은 휴대폰 안에만 저장되고, 앱에는 인터넷 권한이 없습니다."
+   "excerpt": "Sermons, transcribed in ink. 설교를 녹음하면 기기 안에서 글로, 성경 구절로, 아웃라인으로 옮겨 줍니다."
+  },
+  {
+   "name": "badasugi",
+   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
+   "url": "https://github.com/jeiel85/badasugi",
+   "homepage": "https://jeiel85.github.io/badasugi/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-12T09:49:33Z",
+   "pushedAt": "2026-12-31T13:52:35Z",
+   "archived": false,
+   "sizeKb": 24006,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
+   "languages": [
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 1505122
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 458023
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 317310
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 88196
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 64607
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 29999
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6302
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1322
+    }
+   ],
+   "topics": [
+    "dictation",
+    "korean",
+    "meeting-notes",
+    "onnx",
+    "rust",
+    "silero-vad",
+    "speaker-diarization",
+    "speech-to-text",
+    "stt",
+    "tauri",
+    "transcription",
+    "tray-app",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+   ],
+   "releases": 74,
+   "latestRelease": {
+    "tag": "v0.9.11",
+    "date": "2026-12-24T07:05:31Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.11"
+   },
+   "commits": 116,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
+     "alt": "받아쓰기 화면 (어두운 테마)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
+     "alt": "받아쓰기 화면 (밝은 테마)"
+    }
+   ],
+   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
   },
   {
    "name": "markleaf-android",
@@ -62,16 +492,16 @@
    "stars": 173,
    "forks": 22,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-31T01:03:11Z",
+   "pushedAt": "2026-12-31T13:25:42Z",
    "archived": false,
-   "sizeKb": 115756,
+   "sizeKb": 115875,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 3555660
+     "bytes": 3676464
     },
     {
      "name": "PowerShell",
@@ -105,13 +535,13 @@
     "room",
     "sqlite"
    ],
-   "releases": 165,
+   "releases": 166,
    "latestRelease": {
-    "tag": "v2.79.0",
-    "date": "2026-12-24T13:26:28Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.79.0"
+    "tag": "v2.80.0",
+    "date": "2026-12-31T01:56:02Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.80.0"
    },
-   "commits": 1430,
+   "commits": 1439,
    "workflows": 5,
    "images": [
     {
@@ -130,6 +560,138 @@
    "excerpt": "A local-first, minimal Markdown note app for Android"
   },
   {
+   "name": "breath-space-android",
+   "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
+   "url": "https://github.com/jeiel85/breath-space-android",
+   "homepage": "https://jeiel85.github.io/breath-space-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T08:41:01Z",
+   "pushedAt": "2026-12-31T12:13:56Z",
+   "archived": false,
+   "sizeKb": 40452,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 165858
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 15200
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 1930
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "breathing-exercises",
+    "calm",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "meditation",
+    "mindfulness",
+    "relaxation",
+    "room-database"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.0.0",
+    "date": "2026-06-19T02:25:35Z",
+    "url": "https://github.com/jeiel85/breath-space-android/releases/tag/v1.0.0"
+   },
+   "commits": 28,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/breath-space-android/main/docs/assets/key-visual.png",
+     "alt": "숨 쉴 틈"
+    }
+   ],
+   "excerpt": "깊은 바다의 해파리를 따라 숨을 고르는 안드로이드 앱입니다. 들이마시면 해파리가 부풀고, 내쉬면 오므라듭니다."
+  },
+  {
+   "name": "zephyr-sky-android",
+   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
+   "url": "https://github.com/jeiel85/zephyr-sky-android",
+   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-20T02:03:18Z",
+   "pushedAt": "2026-12-31T10:58:15Z",
+   "archived": false,
+   "sizeKb": 29430,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 202883
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 32462
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 21674
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 20918
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 16819
+    }
+   ],
+   "topics": [
+    "android",
+    "github-pages",
+    "gradle",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "open-meteo",
+    "play-store",
+    "weather-app"
+   ],
+   "releases": 17,
+   "latestRelease": {
+    "tag": "v3.0.0",
+    "date": "2026-12-31T11:01:33Z",
+    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v3.0.0"
+   },
+   "commits": 163,
+   "workflows": 4,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
+     "alt": "Zephyr Sky feature graphic"
+    }
+   ],
+   "excerpt": "Zephyr Sky는 화면 전체가 그 순간의 하늘인 Android 날씨 앱입니다. 해와 달의 높이, 구름의 두께, 비와 눈의 세기, 바람, 미세먼지, 쌓인 눈까지 예보대로 그려지고, 손가락으로 밀면 어제부터 열흘 뒤까지 시간이 흐릅니다. 광고와 계정, 분석 도구가 없습니다."
+  },
+  {
    "name": "mvp-list",
    "description": "MVP 봇이 하루 세 번 만드는 작은 웹앱의 목록과 작업량. 완성된 앱은 브라우저에서 바로 열어 볼 수 있습니다",
    "url": "https://github.com/jeiel85/mvp-list",
@@ -137,9 +699,9 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-30T21:16:37Z",
+   "pushedAt": "2026-12-31T09:23:06Z",
    "archived": false,
-   "sizeKb": 2597,
+   "sizeKb": 2650,
    "license": null,
    "primaryLanguage": "Python",
    "languages": [
@@ -162,10 +724,236 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 68,
+   "commits": 70,
    "workflows": 0,
    "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-31 06:16 KST"
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-31 18:23 KST"
+  },
+  {
+   "name": "daddy-heart-journal",
+   "description": "글과 목소리로 가족에게 남기는 마음을 기기 안에 보관하는 아빠 전용 로컬 감성 일기장 (Android · Jetpack Compose)",
+   "url": "https://github.com/jeiel85/daddy-heart-journal",
+   "homepage": "https://jeiel85.github.io/daddy-heart-journal/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-06-15T01:49:35Z",
+   "pushedAt": "2026-12-31T08:04:46Z",
+   "archived": false,
+   "sizeKb": 16747,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 271838
+    }
+   ],
+   "topics": [
+    "android",
+    "diary",
+    "family",
+    "jetpack-compose",
+    "journal",
+    "kotlin",
+    "local-first",
+    "material3",
+    "privacy",
+    "room",
+    "voice-memo"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 9,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/daddy-heart-journal/main/docs/assets/feature-graphic.png",
+     "alt": "아빠의 기록장"
+    }
+   ],
+   "excerpt": "아이와 아내에게 남기고 싶은 말을 글과 목소리로 적어 두고, 정한 날까지 봉해 두는 안드로이드 앱입니다. 기록은 휴대폰 안에만 저장되고, 앱에는 인터넷 권한이 없습니다."
+  },
+  {
+   "name": "daddy-log",
+   "description": "두피케어기록 · Daddy Log — 두피·모발 상태, 각도별 사진, 케어 루틴을 기기 안에 기록하고 변화를 비교하는 로컬 전용 Android 앱",
+   "url": "https://github.com/jeiel85/daddy-log",
+   "homepage": "https://jeiel85.github.io/daddy-log/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-06-15T01:51:16Z",
+   "pushedAt": "2026-12-31T08:04:40Z",
+   "archived": false,
+   "sizeKb": 14860,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 299458
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "camerax",
+    "hair-care",
+    "health",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "privacy",
+    "room",
+    "scalp-care"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 13,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/daddy-log/main/docs/assets/feature-graphic.png",
+     "alt": "두피케어기록"
+    }
+   ],
+   "excerpt": "지난 사진에 겹쳐 같은 각도로 찍고, 약과 관리를 챙기는 안드로이드 앱입니다. 사진과 기록은 휴대폰 안에만 저장되고, 앱에는 인터넷 권한이 없습니다."
+  },
+  {
+   "name": "daddy-weekend",
+   "description": "40~50대 아빠를 위한 현실적이고 부담 없는 주말 자녀 맞춤형 코스 추천 및 일정 저장 관리 앱 (Android · Local-First · Room · MVVM)",
+   "url": "https://github.com/jeiel85/daddy-weekend",
+   "homepage": "https://jeiel85.github.io/daddy-weekend/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-06-15T01:48:49Z",
+   "pushedAt": "2026-12-31T07:21:45Z",
+   "archived": false,
+   "sizeKb": 6809,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 295131
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "mvvm",
+    "offline-first",
+    "parenting",
+    "room-database"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 11,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/daddy-weekend/main/docs/assets/feature-graphic.png",
+     "alt": "주말 코스"
+    }
+   ],
+   "excerpt": "아이와 갈 곳을 고르고 하루 시간표를 짜는 안드로이드 앱입니다. 기록과 사진은 휴대폰 안에만 두고, 앱에는 인터넷 권한이 없습니다."
+  },
+  {
+   "name": "daddy-mode-switch",
+   "description": "퇴근길 3분, 따뜻한 아빠로 전환하는 안드로이드 앱 · A 3-minute commute ritual to switch into warm dad mode (Android · Jetpack Compose)",
+   "url": "https://github.com/jeiel85/daddy-mode-switch",
+   "homepage": "https://jeiel85.github.io/daddy-mode-switch/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-06-15T01:49:57Z",
+   "pushedAt": "2026-12-31T06:06:57Z",
+   "archived": false,
+   "sizeKb": 12649,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 208465
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "mental-wellness",
+    "mindfulness",
+    "mvvm",
+    "parenting",
+    "room-database",
+    "self-care",
+    "work-life-balance"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 10,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/daddy-mode-switch/main/docs/assets/feature-graphic.png",
+     "alt": "아빠모드"
+    }
+   ],
+   "excerpt": "퇴근하면 회사 알림을 맡아 두었다가 출근할 때 한꺼번에 돌려주는 안드로이드 앱입니다. 맡은 알림은 휴대폰 안에만 7일 동안 두고, 앱에는 인터넷 권한이 없습니다."
+  },
+  {
+   "name": "daddy-easy-pocket-money",
+   "description": "4050 아빠들을 위한 쉽고 간편한 복잡하지 않은 용돈 및 카드 지출 정리 및 가계부 앱 (Android MVVM Room Local-First)",
+   "url": "https://github.com/jeiel85/daddy-easy-pocket-money",
+   "homepage": "https://jeiel85.github.io/daddy-easy-pocket-money/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-06-15T01:45:02Z",
+   "pushedAt": "2026-12-31T04:31:12Z",
+   "archived": false,
+   "sizeKb": 8906,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 306267
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "budget-manager",
+    "expense-tracker",
+    "household-ledger",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "offline-first",
+    "room-database"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 8,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/daddy-easy-pocket-money/main/docs/assets/feature-graphic.png",
+     "alt": "아빠 용돈"
+    }
+   ],
+   "excerpt": "카드를 쓰면 알림을 읽어 저절로 적고, 다음 용돈까지 오늘 얼마를 쓸 수 있는지 보여 주는 안드로이드 용돈 장부입니다. 기록은 휴대폰 안에만 저장되고, 앱에는 인터넷 권한이 없습니다."
   },
   {
    "name": "jeiel85",
@@ -175,7 +963,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-30T03:32:15Z",
+   "pushedAt": "2026-12-31T03:43:29Z",
    "archived": false,
    "sizeKb": 61,
    "license": null,
@@ -195,51 +983,106 @@
    "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
   },
   {
-   "name": "jeiel85.github.io",
-   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
+   "name": "daddy-gift-tracker",
+   "description": "경조사 인맥 관리 — 경조사비·인맥·일정 알림·통계를 로컬에서 관리하는 Android 장부 앱 (Daddy Gift Tracker: a local-first Android ledger for Korean social-event gifts & relationships)",
+   "url": "https://github.com/jeiel85/daddy-gift-tracker",
+   "homepage": "https://jeiel85.github.io/daddy-gift-tracker/",
    "stars": 0,
    "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-30T01:42:08Z",
+   "createdAt": "2026-06-15T01:50:52Z",
+   "pushedAt": "2026-12-31T03:16:03Z",
    "archived": false,
-   "sizeKb": 19420,
-   "license": null,
-   "primaryLanguage": "HTML",
+   "sizeKb": 15505,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
    "languages": [
     {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1175644
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 297928
     }
    ],
    "topics": [
     "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "portfolio",
-    "github-pages",
-    "indie-developer",
-    "static-site"
+    "android-app",
+    "contacts",
+    "gift-tracker",
+    "jetpack-compose",
+    "korean",
+    "kotlin",
+    "ledger",
+    "local-first",
+    "material3",
+    "mvvm",
+    "no-tracking",
+    "offline",
+    "privacy-friendly",
+    "room-database"
    ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 211,
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.1",
+    "date": "2026-06-15T05:15:54Z",
+    "url": "https://github.com/jeiel85/daddy-gift-tracker/releases/tag/v1.1"
+   },
+   "commits": 18,
    "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/daddy-gift-tracker/main/docs/assets/feature.png",
+     "alt": "경조사 인맥 관리"
+    }
+   ],
+   "excerpt": "누구에게 얼마를 보내고 받았는지 적는 안드로이드 장부입니다. 기록은 휴대폰 안에만 저장되고, 앱에는 인터넷 권한이 없습니다."
+  },
+  {
+   "name": "daddy-car-book",
+   "description": "4050 아빠들을 위한 쉽고 직관적인 차량 주유비 및 정비 내역 관리 가계부 앱 (Android · Kotlin · Jetpack Compose · Room · Local-First)",
+   "url": "https://github.com/jeiel85/daddy-car-book",
+   "homepage": "https://jeiel85.github.io/daddy-car-book/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-06-15T01:48:06Z",
+   "pushedAt": "2026-12-31T02:48:05Z",
+   "archived": false,
+   "sizeKb": 6631,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 296695
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "car-maintenance",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "offline-first",
+    "room-database",
+    "household-ledger",
+    "vehicle-care"
+   ],
+   "releases": 1,
+   "latestRelease": {
+    "tag": "v1.0.1",
+    "date": "2026-06-18T04:37:02Z",
+    "url": "https://github.com/jeiel85/daddy-car-book/releases/tag/v1.0.1"
+   },
+   "commits": 16,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/daddy-car-book/main/docs/assets/feature-graphic.png",
+     "alt": "아빠 차 차계부"
+    }
+   ],
+   "excerpt": "주유와 정비를 적어 두면 연비와 소모품 교체 시기를 알려 주는 안드로이드 차계부입니다. 기록은 휴대폰 안에만 저장되고, 앱에는 인터넷 권한이 없습니다."
   },
   {
    "name": "ruby-momentum-web",
@@ -4916,75 +5759,6 @@
    "excerpt": "정전된 작은 마을. 낮에는 골목을 뒤져 퓨즈를 모으고, 밤에는 손전등과 가로등 불빛에 기대 어둠 속 그늘이를 버틴다. 꺼진 배전함에 하나씩 퓨즈를 끼워 마을 전체에 다시 불을 밝히는 아이소메트릭 생존 게임입니다. 그날 밤 세상의 불이 꺼진 뒤, 할머니의 무전과 마을에 남은 생존자들의 기록을 따라가면 어둠이 어디서 시작됐는지와 마지막으로 켜야 할 불이 드러납니다."
   },
   {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-29T01:09:00Z",
-   "archived": false,
-   "sizeKb": 5187,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 3102487
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1515041
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 89925
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 7365
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4664
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 125,
-   "latestRelease": {
-    "tag": "v0.78.3",
-    "date": "2026-12-29T01:19:32Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.78.3"
-   },
-   "commits": 312,
-   "workflows": 6,
-   "images": [],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
-  },
-  {
    "name": "dockmode-android",
    "description": "DockMode: 충전 거치대에 올려 둔 폰과 태블릿을 시계·위젯·사진 액자로 바꾸는 Android 앱. 어두우면 붉은 야간 화면으로 · Kotlin · Jetpack Compose",
    "url": "https://github.com/jeiel85/dockmode-android",
@@ -5528,259 +6302,6 @@
    "excerpt": "폰에서 바로 하는 3D 드리프트 레이싱 1:1 대결 게임. 모바일 우선으로 설계했고, 브라우저·홈 화면 설치(PWA)·Android 앱(APK)으로 실행돼요. 엄지 두 개로 코너에서 미끄러지며 니트로를 모으고, AI 라이벌을 꺾으세요."
   },
   {
-   "name": "pulpit-ink-android",
-   "description": "Mobile sermon assistant for Android — record sermons and let AI transcribe (Whisper), format scripture, and generate outlines (Gemini).",
-   "url": "https://github.com/jeiel85/pulpit-ink-android",
-   "homepage": "https://jeiel85.github.io/pulpit-ink-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-23T13:26:24Z",
-   "pushedAt": "2026-12-26T05:16:57Z",
-   "archived": false,
-   "sizeKb": 77949,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 446336
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 15966
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 9231
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 4677
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1442
-    }
-   ],
-   "topics": [
-    "ai-app",
-    "android",
-    "bible",
-    "christian",
-    "gemini-api",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "on-device-ai",
-    "openai",
-    "room-database",
-    "sermon",
-    "speech-to-text",
-    "transcription",
-    "whisper"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.8.3",
-    "date": "2026-06-19T02:25:07Z",
-    "url": "https://github.com/jeiel85/pulpit-ink-android/releases/tag/v1.8.3"
-   },
-   "commits": 49,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/feature-graphic-1024x500.png",
-     "alt": "Pulpit Ink"
-    }
-   ],
-   "excerpt": "Sermons, transcribed in ink. 설교를 녹음하면 기기 안에서 글로, 성경 구절로, 아웃라인으로 옮겨 줍니다."
-  },
-  {
-   "name": "breath-space-android",
-   "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
-   "url": "https://github.com/jeiel85/breath-space-android",
-   "homepage": "https://jeiel85.github.io/breath-space-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T08:41:01Z",
-   "pushedAt": "2026-12-26T00:47:33Z",
-   "archived": false,
-   "sizeKb": 19346,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 156630
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "breathing-exercises",
-    "calm",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "meditation",
-    "mindfulness",
-    "relaxation",
-    "room-database"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.0.0",
-    "date": "2026-06-19T02:25:35Z",
-    "url": "https://github.com/jeiel85/breath-space-android/releases/tag/v1.0.0"
-   },
-   "commits": 23,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/breath-space-android/main/docs/assets/key-visual.png",
-     "alt": "Breath Space Key Visual"
-    }
-   ],
-   "excerpt": "바쁜 일상 속에서 온전히 나를 위해 숨을 고르는 고요한 공간"
-  },
-  {
-   "name": "veritas-bible-android",
-   "description": "오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱",
-   "url": "https://github.com/jeiel85/veritas-bible-android",
-   "homepage": "https://jeiel85.github.io/veritas-bible-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-22T01:06:37Z",
-   "pushedAt": "2026-12-26T00:47:28Z",
-   "archived": false,
-   "sizeKb": 17673,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 687750
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 23879
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 20265
-    }
-   ],
-   "topics": [
-    "android",
-    "bible",
-    "bible-study",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 11,
-   "latestRelease": {
-    "tag": "v1.8.5",
-    "date": "2026-12-26T00:51:18Z",
-    "url": "https://github.com/jeiel85/veritas-bible-android/releases/tag/v1.8.5"
-   },
-   "commits": 123,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/veritas-bible-android/main/docs/assets/feature-graphic.png",
-     "alt": "Veritas Bible feature graphic"
-    }
-   ],
-   "excerpt": "Veritas Bible은 오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱입니다. Veritas는 라틴어로 “진리”를 뜻하며, 성경 본문과 개인 연구 기록을 조용하고 신뢰할 수 있는 방식으로 다루는 것을 목표로 합니다."
-  },
-  {
-   "name": "zephyr-sky-android",
-   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
-   "url": "https://github.com/jeiel85/zephyr-sky-android",
-   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-20T02:03:18Z",
-   "pushedAt": "2026-12-26T00:47:25Z",
-   "archived": false,
-   "sizeKb": 2035,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 149188
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 20918
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 19362
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 13693
-    },
-    {
-     "name": "Dart",
-     "color": "#00B4AB",
-     "bytes": 5328
-    }
-   ],
-   "topics": [
-    "android",
-    "github-pages",
-    "gradle",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "open-meteo",
-    "play-store",
-    "weather-app"
-   ],
-   "releases": 16,
-   "latestRelease": {
-    "tag": "v2.0.8",
-    "date": "2026-12-26T00:52:25Z",
-    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v2.0.8"
-   },
-   "commits": 159,
-   "workflows": 4,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
-     "alt": "Zephyr Sky feature graphic"
-    }
-   ],
-   "excerpt": "Zephyr Sky는 도시명 검색 또는 선택형 현재 위치로 실시간 날씨, 시간별 예보, 대기질 정보를 정제된 그라데이션 UI에 담아 보여주는 Android 날씨 앱입니다. Kotlin, Jetpack Compose, Material 3 기반으로 작성되었고, Open-Meteo의 무료 API를 사용합니다."
-  },
-  {
    "name": "stargaze-explorer-android",
    "description": "별자리 탐험: 별자리 그림 지도와 도감, 구름량으로 보는 오늘 밤 관측 안내, 유성우 알림, 사진 관측 일기를 묶은 Android 앱. 기록은 기기에만 저장 · Kotlin",
    "url": "https://github.com/jeiel85/stargaze-explorer-android",
@@ -5835,172 +6356,6 @@
    "workflows": 1,
    "images": [],
    "excerpt": "별자리 그림 지도, 구름량 기반 관측 안내, 별자리 도감, 사진 관측 일기를 묶은 Android 별자리 앱입니다. 계정이나 서버 없이 기록을 기기에만 저장하고, 날씨는 Open-Meteo에서 받아 옵니다. 화면 문구는 한국어만 제공합니다."
-  },
-  {
-   "name": "badasugi",
-   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
-   "url": "https://github.com/jeiel85/badasugi",
-   "homepage": "https://jeiel85.github.io/badasugi/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-12-24T07:05:16Z",
-   "archived": false,
-   "sizeKb": 9465,
-   "license": "MIT",
-   "primaryLanguage": "Rust",
-   "languages": [
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 1505122
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 458023
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 317310
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 88196
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 64607
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 29999
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6302
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1322
-    }
-   ],
-   "topics": [
-    "dictation",
-    "korean",
-    "meeting-notes",
-    "onnx",
-    "rust",
-    "silero-vad",
-    "speaker-diarization",
-    "speech-to-text",
-    "stt",
-    "tauri",
-    "transcription",
-    "tray-app",
-    "whisper",
-    "whisper-cpp",
-    "windows"
-   ],
-   "releases": 74,
-   "latestRelease": {
-    "tag": "v0.9.11",
-    "date": "2026-12-24T07:05:31Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.11"
-   },
-   "commits": 116,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
-     "alt": "받아쓰기 화면 (어두운 테마)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
-     "alt": "받아쓰기 화면 (밝은 테마)"
-    }
-   ],
-   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
-  },
-  {
-   "name": "claude-usage-tray-windows",
-   "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱",
-   "url": "https://github.com/jeiel85/claude-usage-tray-windows",
-   "homepage": "https://jeiel85.github.io/claude-usage-tray-windows/",
-   "stars": 2,
-   "forks": 0,
-   "createdAt": "2026-03-27T03:55:01Z",
-   "pushedAt": "2026-12-23T23:34:31Z",
-   "archived": false,
-   "sizeKb": 10399,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 2614339
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 533860
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 72192
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 32393
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 7603
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "bytes": 4101
-    }
-   ],
-   "topics": [
-    "claude-ai",
-    "codex",
-    "dotnet",
-    "gemini-cli",
-    "github-pages",
-    "ntfy",
-    "opencode",
-    "system-tray",
-    "usage-monitor",
-    "windows",
-    "wpf"
-   ],
-   "releases": 298,
-   "latestRelease": {
-    "tag": "v1.83.0",
-    "date": "2026-12-22T08:16:48Z",
-    "url": "https://github.com/jeiel85/claude-usage-tray-windows/releases/tag/v1.83.0"
-   },
-   "commits": 768,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/claude-usage-tray-windows/master/docs/screenshot.png",
-     "alt": "Claude Usage Tray 스크린샷"
-    }
-   ],
-   "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
   },
   {
    "name": "clear-pdf-local",
@@ -7076,152 +7431,6 @@
     }
    ],
    "excerpt": "아기자기한 가상 반려동물을 입양해 키우고, 한적한 소나무 숲을 탐험하며 귀여운 보물을 모으는 평화로운 오프라인 펫 가든 시뮬레이션"
-  },
-  {
-   "name": "daddy-log",
-   "description": "두피케어기록 · Daddy Log — 두피·모발 상태, 각도별 사진, 케어 루틴을 기기 안에 기록하고 변화를 비교하는 로컬 전용 Android 앱",
-   "url": "https://github.com/jeiel85/daddy-log",
-   "homepage": "https://jeiel85.github.io/daddy-log/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-06-15T01:51:16Z",
-   "pushedAt": "2026-12-03T07:36:35Z",
-   "archived": false,
-   "sizeKb": 1426,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 137782
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 12639
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "camerax",
-    "hair-care",
-    "health",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "privacy",
-    "room",
-    "scalp-care"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 6,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-log/main/docs/assets/landing-hero.png",
-     "alt": "두피케어기록 랜딩 이미지"
-    }
-   ],
-   "excerpt": "두피와 모발의 변화를 차분히 기록하는 로컬 전용 Android 앱"
-  },
-  {
-   "name": "daddy-mode-switch",
-   "description": "퇴근길 3분, 따뜻한 아빠로 전환하는 안드로이드 앱 · A 3-minute commute ritual to switch into warm dad mode (Android · Jetpack Compose)",
-   "url": "https://github.com/jeiel85/daddy-mode-switch",
-   "homepage": "https://jeiel85.github.io/daddy-mode-switch/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-06-15T01:49:57Z",
-   "pushedAt": "2026-12-03T07:36:30Z",
-   "archived": false,
-   "sizeKb": 7710,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 163002
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "mental-wellness",
-    "mindfulness",
-    "mvvm",
-    "parenting",
-    "room-database",
-    "self-care",
-    "work-life-balance"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 7,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-mode-switch/main/docs/assets/landing-hero.png",
-     "alt": "아빠모드 랜딩 이미지"
-    }
-   ],
-   "excerpt": "퇴근길 3분 동안 회사의 긴장을 내려놓고, 집 문 앞에서 따뜻한 아빠로 전환하도록 돕는 Android 앱입니다. 기분 점검, 짧은 호흡, 사랑 한마디, 오늘의 작은 가족 행동을 하나의 루틴으로 이어줍니다."
-  },
-  {
-   "name": "daddy-car-book",
-   "description": "4050 아빠들을 위한 쉽고 직관적인 차량 주유비 및 정비 내역 관리 가계부 앱 (Android · Kotlin · Jetpack Compose · Room · Local-First)",
-   "url": "https://github.com/jeiel85/daddy-car-book",
-   "homepage": "https://jeiel85.github.io/daddy-car-book/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-06-15T01:48:06Z",
-   "pushedAt": "2026-12-03T07:36:24Z",
-   "archived": false,
-   "sizeKb": 2566,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 204044
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "car-maintenance",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "offline-first",
-    "room-database",
-    "household-ledger",
-    "vehicle-care"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.0.1",
-    "date": "2026-06-18T04:37:02Z",
-    "url": "https://github.com/jeiel85/daddy-car-book/releases/tag/v1.0.1"
-   },
-   "commits": 11,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-car-book/main/docs/assets/feature-graphic.png",
-     "alt": "아빠 차 차계부 Key Visual"
-    }
-   ],
-   "excerpt": "4050 아빠들을 위한 쉽고 직관적인 차량 주유비 및 정비 내역 관리 가계부 앱"
   },
   {
    "name": "day-bits",
@@ -11235,51 +11444,6 @@
    "excerpt": "🎮 지금 바로 브라우저에서 플레이하기 (Live Demo) 🎮"
   },
   {
-   "name": "daddy-easy-pocket-money",
-   "description": "4050 아빠들을 위한 쉽고 간편한 복잡하지 않은 용돈 및 카드 지출 정리 및 가계부 앱 (Android MVVM Room Local-First)",
-   "url": "https://github.com/jeiel85/daddy-easy-pocket-money",
-   "homepage": "https://jeiel85.github.io/daddy-easy-pocket-money/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-06-15T01:45:02Z",
-   "pushedAt": "2026-10-20T05:49:38Z",
-   "archived": false,
-   "sizeKb": 2713,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 155294
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "budget-manager",
-    "expense-tracker",
-    "household-ledger",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "offline-first",
-    "room-database"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 5,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-easy-pocket-money/main/docs/assets/feature-graphic.png",
-     "alt": "아빠 용돈 Key Visual"
-    }
-   ],
-   "excerpt": "4050 아빠들을 위한 쉽고 간편한, 복잡하지 않은 용돈·카드 지출 정리 가계부 앱"
-  },
-  {
    "name": "haan-3d-gta",
    "description": "🚗 GTA: 하안사거리 (GTA: Haan Sageori) - 경기도 광명시 하안사거리 배경 3D 웹 오픈월드 액션 드라이빙 게임 (Three.js & WebGL)",
    "url": "https://github.com/jeiel85/haan-3d-gta",
@@ -11548,58 +11712,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": "Three.js를 활용하여 외부 에셋(이미지, 3D 모델) 없이 100% 코드로 구현된 절차적 3D 복셀 스타일의 Crossy Road 확장판 웹 게임입니다."
-  },
-  {
-   "name": "daddy-weekend",
-   "description": "40~50대 아빠를 위한 현실적이고 부담 없는 주말 자녀 맞춤형 코스 추천 및 일정 저장 관리 앱 (Android · Local-First · Room · MVVM)",
-   "url": "https://github.com/jeiel85/daddy-weekend",
-   "homepage": "https://jeiel85.github.io/daddy-weekend/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-06-15T01:48:49Z",
-   "pushedAt": "2026-10-20T05:27:22Z",
-   "archived": false,
-   "sizeKb": 2135,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 184072
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "mvvm",
-    "offline-first",
-    "parenting",
-    "room-database"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 6,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-weekend/main/store-graphics/play-console-current/screenshots/01-home.png",
-     "alt": "홈 — 2-Step 코스 추천"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-weekend/main/store-graphics/play-console-current/screenshots/02-results.png",
-     "alt": "추천 코스 결과"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-weekend/main/store-graphics/play-console-current/screenshots/03-templates.png",
-     "alt": "코스 도감"
-    }
-   ],
-   "excerpt": "4050대 아빠를 위한 현실적이고 부담 없는 주말 자녀 맞춤 코스 추천·관리 앱입니다."
   },
   {
    "name": "skylines-antigravity",
@@ -12246,7 +12358,7 @@
    "description": "💥 HAVOC LAB: 극한의 양자 물리 & 래그돌 카오스 놀이터 | Interactive 2D Physics Sandbox with Black Holes, Portals, Bullet-Time & Web Audio Synthesizer",
    "url": "https://github.com/jeiel85/havoc-lab",
    "homepage": "https://jeiel85.github.io/havoc-lab/",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "createdAt": "2026-09-03T01:14:09Z",
    "pushedAt": "2026-10-20T05:22:31Z",
@@ -13976,51 +14088,6 @@
    "excerpt": "Location-aware sunlight terminator boundary calculations with ultra-low resource footprint."
   },
   {
-   "name": "daddy-heart-journal",
-   "description": "글과 목소리로 가족에게 남기는 마음을 기기 안에 보관하는 아빠 전용 로컬 감성 일기장 (Android · Jetpack Compose)",
-   "url": "https://github.com/jeiel85/daddy-heart-journal",
-   "homepage": "https://jeiel85.github.io/daddy-heart-journal/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-06-15T01:49:35Z",
-   "pushedAt": "2026-06-15T04:52:17Z",
-   "archived": false,
-   "sizeKb": 7739,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 135284
-    }
-   ],
-   "topics": [
-    "android",
-    "diary",
-    "family",
-    "jetpack-compose",
-    "journal",
-    "kotlin",
-    "local-first",
-    "material3",
-    "privacy",
-    "room",
-    "voice-memo"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 3,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/daddy-heart-journal/main/docs/assets/landing-hero.png",
-     "alt": "아빠의 기록장 랜딩 이미지"
-    }
-   ],
-   "excerpt": "아빠의 기록장은 가족에게 남기고 싶은 말, 아이에게 해주고 싶은 조언, 아내에게 고마운 마음을 글과 음성으로 차곡차곡 저장하는 Android 로컬 감성 일기장입니다. 기록은 서버로 전송하지 않고 기기 안에 보관하는 것을 기본 원칙으로 합니다."
-  },
-  {
    "name": "homebrew-tap",
    "description": "LocalPDF Studio를 macOS에 설치하는 Homebrew tap",
    "url": "https://github.com/jeiel85/homebrew-tap",
@@ -14100,7 +14167,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 17142,
+  "total": 17251,
   "days": [
    {
     "date": "2025-12-28",
@@ -15488,7 +15555,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 90
+    "count": 88
    },
    {
     "date": "2026-12-10",
@@ -15576,7 +15643,7 @@
    },
    {
     "date": "2026-12-31",
-    "count": 16
+    "count": 127
    }
   ]
  }
