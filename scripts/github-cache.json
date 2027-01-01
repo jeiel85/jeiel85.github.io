@@ -1,6 +1,484 @@
 {
- "fetchedAt": "2026-12-31T16:39:07.902Z",
+ "fetchedAt": "2027-01-01T01:42:28.294Z",
  "repos": [
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 173,
+   "forks": 22,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2027-01-01T00:06:45Z",
+   "archived": false,
+   "sizeKb": 115885,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3676464
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 92268
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 166,
+   "latestRelease": {
+    "tag": "v2.80.0",
+    "date": "2026-12-31T01:56:02Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.80.0"
+   },
+   "commits": 1439,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
+     "alt": "Watch the Markleaf film on YouTube"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "veritas-bible-android",
+   "description": "오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱",
+   "url": "https://github.com/jeiel85/veritas-bible-android",
+   "homepage": "https://jeiel85.github.io/veritas-bible-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-22T01:06:37Z",
+   "pushedAt": "2026-12-31T23:36:29Z",
+   "archived": false,
+   "sizeKb": 71759,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 811146
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 32900
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 23879
+    }
+   ],
+   "topics": [
+    "android",
+    "bible",
+    "bible-study",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 13,
+   "latestRelease": {
+    "tag": "v2.1.0",
+    "date": "2026-12-31T23:42:53Z",
+    "url": "https://github.com/jeiel85/veritas-bible-android/releases/tag/v2.1.0"
+   },
+   "commits": 145,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/veritas-bible-android/main/docs/assets/feature-graphic.png",
+     "alt": "Veritas Bible feature graphic"
+    }
+   ],
+   "excerpt": "Veritas Bible은 오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱입니다. 성경 66권이 저마다 하나의 창이고, 창밖에는 책마다 다른 풍경이 있습니다. 유리 한 칸이 한 장이며, 다 읽은 장은 뿌옇던 유리가 맑아집니다."
+  },
+  {
+   "name": "pulpit-ink-android",
+   "description": "Mobile sermon assistant for Android — record sermons and let AI transcribe (Whisper), format scripture, and generate outlines (Gemini).",
+   "url": "https://github.com/jeiel85/pulpit-ink-android",
+   "homepage": "https://jeiel85.github.io/pulpit-ink-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-23T13:26:24Z",
+   "pushedAt": "2026-12-31T23:36:03Z",
+   "archived": false,
+   "sizeKb": 105138,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 447192
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 12176
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 11552
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 8063
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 4677
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1442
+    }
+   ],
+   "topics": [
+    "ai-app",
+    "android",
+    "bible",
+    "christian",
+    "gemini-api",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "on-device-ai",
+    "openai",
+    "room-database",
+    "sermon",
+    "speech-to-text",
+    "transcription",
+    "whisper"
+   ],
+   "releases": 2,
+   "latestRelease": {
+    "tag": "v2.0.0",
+    "date": "2026-12-31T20:32:59Z",
+    "url": "https://github.com/jeiel85/pulpit-ink-android/releases/tag/v2.0.0"
+   },
+   "commits": 56,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/feature-graphic-1024x500.png",
+     "alt": "Pulpit Ink"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/1-recording.png",
+     "alt": "녹음 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/2-writing.png",
+     "alt": "글로 옮기는 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/3-listening.png",
+     "alt": "들으며 읽는 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/4-shelf.png",
+     "alt": "설교 서재"
+    }
+   ],
+   "excerpt": "Sermons, transcribed in ink. 설교를 녹음하면 기기 안에서 글로, 성경 구절로, 아웃라인으로 옮겨 줍니다."
+  },
+  {
+   "name": "tail-keeper",
+   "description": "Tailscale이 꺼지거나 통신이 안 되면 폰 안에서 스스로 다시 켜는 안드로이드 상주 앱 · Keeps Tailscale connected on Android, no root or ADB",
+   "url": "https://github.com/jeiel85/tail-keeper",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-31T13:14:47Z",
+   "pushedAt": "2026-12-31T22:03:08Z",
+   "archived": false,
+   "sizeKb": 12547,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 89429
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 19575
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 1336
+    }
+   ],
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "tailscale",
+    "vpn",
+    "watchdog"
+   ],
+   "releases": 3,
+   "latestRelease": {
+    "tag": "v0.2.1",
+    "date": "2026-12-31T22:01:18Z",
+    "url": "https://github.com/jeiel85/tail-keeper/releases/tag/v0.2.1"
+   },
+   "commits": 6,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/tail-keeper/main/store/feature.png",
+     "alt": "후미등을 따라 달리는 밤 터널"
+    }
+   ],
+   "excerpt": "안드로이드 폰에 상주하면서 Tailscale이 꺼지거나 통신이 안 되면 다시 켜는 앱. 루트·ADB·PC·시즈쿠가 필요 없다. 주로 쓰는 기기는 갤럭시 S24다. Tailscale Inc.와 관계없는 개인 앱이다."
+  },
+  {
+   "name": "mvp-list",
+   "description": "MVP 봇이 하루 세 번 만드는 작은 웹앱의 목록과 작업량. 완성된 앱은 브라우저에서 바로 열어 볼 수 있습니다",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "https://jeiel85.github.io/mvp-list/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2026-12-31T21:14:49Z",
+   "archived": false,
+   "sizeKb": 2677,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 14055
+    }
+   ],
+   "topics": [
+    "ai-agent",
+    "ai-generated",
+    "automation",
+    "claude",
+    "demos",
+    "github-pages",
+    "korean",
+    "mvp",
+    "web-apps"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 71,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2027-01-01 06:14 KST"
+  },
+  {
+   "name": "zephyr-sky-android",
+   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
+   "url": "https://github.com/jeiel85/zephyr-sky-android",
+   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-20T02:03:18Z",
+   "pushedAt": "2026-12-31T17:02:37Z",
+   "archived": false,
+   "sizeKb": 29432,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 202883
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 32462
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 21674
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 20918
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 16819
+    }
+   ],
+   "topics": [
+    "android",
+    "github-pages",
+    "gradle",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "open-meteo",
+    "play-store",
+    "weather-app"
+   ],
+   "releases": 17,
+   "latestRelease": {
+    "tag": "v3.0.0",
+    "date": "2026-12-31T11:01:33Z",
+    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v3.0.0"
+   },
+   "commits": 164,
+   "workflows": 4,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
+     "alt": "Zephyr Sky feature graphic"
+    }
+   ],
+   "excerpt": "Zephyr Sky는 화면 전체가 그 순간의 하늘인 Android 날씨 앱입니다. 해와 달의 높이, 구름의 두께, 비와 눈의 세기, 바람, 미세먼지, 쌓인 눈까지 예보대로 그려지고, 손가락으로 밀면 어제부터 열흘 뒤까지 시간이 흐릅니다. 광고와 계정, 분석 도구가 없습니다."
+  },
+  {
+   "name": "badasugi",
+   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
+   "url": "https://github.com/jeiel85/badasugi",
+   "homepage": "https://jeiel85.github.io/badasugi/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-12T09:49:33Z",
+   "pushedAt": "2026-12-31T16:59:02Z",
+   "archived": false,
+   "sizeKb": 24010,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
+   "languages": [
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 1507165
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 466322
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 318834
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 92072
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 67151
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 29999
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6302
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1322
+    }
+   ],
+   "topics": [
+    "dictation",
+    "korean",
+    "meeting-notes",
+    "onnx",
+    "rust",
+    "silero-vad",
+    "speaker-diarization",
+    "speech-to-text",
+    "stt",
+    "tauri",
+    "transcription",
+    "tray-app",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+   ],
+   "releases": 75,
+   "latestRelease": {
+    "tag": "v0.9.12",
+    "date": "2026-12-31T16:59:20Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.12"
+   },
+   "commits": 117,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
+     "alt": "받아쓰기 화면 (어두운 테마)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
+     "alt": "받아쓰기 화면 (밝은 테마)"
+    }
+   ],
+   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+  },
   {
    "name": "jeiel85.github.io",
    "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
@@ -9,16 +487,16 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-31T16:38:53Z",
+   "pushedAt": "2026-12-31T16:40:34Z",
    "archived": false,
-   "sizeKb": 19568,
+   "sizeKb": 22826,
    "license": null,
    "primaryLanguage": "HTML",
    "languages": [
     {
      "name": "HTML",
      "color": "#e34c26",
-     "bytes": 1198143
+     "bytes": 1205835
     },
     {
      "name": "JavaScript",
@@ -43,59 +521,10 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 215,
+   "commits": 216,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
-  },
-  {
-   "name": "tail-keeper",
-   "description": "Tailscale이 꺼지거나 통신이 안 되면 폰 안에서 스스로 다시 켜는 안드로이드 상주 앱 · Keeps Tailscale connected on Android, no root or ADB",
-   "url": "https://github.com/jeiel85/tail-keeper",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-31T13:14:47Z",
-   "pushedAt": "2026-12-31T16:38:48Z",
-   "archived": false,
-   "sizeKb": 1818,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 71490
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 2753
-    }
-   ],
-   "topics": [
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "tailscale",
-    "vpn",
-    "watchdog"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v0.1.1",
-    "date": "2026-12-31T13:56:37Z",
-    "url": "https://github.com/jeiel85/tail-keeper/releases/tag/v0.1.1"
-   },
-   "commits": 3,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/tail-keeper/main/store/feature.png",
-     "alt": "후미등을 따라 달리는 밤 터널"
-    }
-   ],
-   "excerpt": "안드로이드 폰에 상주하면서 Tailscale이 꺼지거나 통신이 안 되면 다시 켜는 앱. 루트·ADB·PC·시즈쿠가 필요 없다. 주로 쓰는 기기는 갤럭시 S24다. Tailscale Inc.와 관계없는 개인 앱이다."
   },
   {
    "name": "claude-usage-tray-windows",
@@ -107,7 +536,7 @@
    "createdAt": "2026-03-27T03:55:01Z",
    "pushedAt": "2026-12-31T16:16:47Z",
    "archived": false,
-   "sizeKb": 11288,
+   "sizeKb": 11903,
    "license": "MIT",
    "primaryLanguage": "C#",
    "languages": [
@@ -119,7 +548,7 @@
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 539856
+     "bytes": 542551
     },
     {
      "name": "PowerShell",
@@ -170,156 +599,6 @@
     }
    ],
    "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
-   "name": "veritas-bible-android",
-   "description": "오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱",
-   "url": "https://github.com/jeiel85/veritas-bible-android",
-   "homepage": "https://jeiel85.github.io/veritas-bible-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-22T01:06:37Z",
-   "pushedAt": "2026-12-31T16:11:13Z",
-   "archived": false,
-   "sizeKb": 54655,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 687750
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 23879
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 20265
-    }
-   ],
-   "topics": [
-    "android",
-    "bible",
-    "bible-study",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 12,
-   "latestRelease": {
-    "tag": "v2.0.0",
-    "date": "2026-12-31T16:18:38Z",
-    "url": "https://github.com/jeiel85/veritas-bible-android/releases/tag/v2.0.0"
-   },
-   "commits": 139,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/veritas-bible-android/main/docs/assets/feature-graphic.png",
-     "alt": "Veritas Bible feature graphic"
-    }
-   ],
-   "excerpt": "Veritas Bible은 오프라인 한·영 성경 읽기와 귀납적 성경연구를 위한 Android 네이티브 앱입니다. 성경 66권이 저마다 하나의 스테인드글라스 창이고, 창의 유리 한 묶음이 한 장입니다. 장을 열면 그 유리로 다가가고, 다 읽은 장은 유리에 불이 켜집니다."
-  },
-  {
-   "name": "badasugi",
-   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
-   "url": "https://github.com/jeiel85/badasugi",
-   "homepage": "https://jeiel85.github.io/badasugi/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-12-31T15:49:43Z",
-   "archived": false,
-   "sizeKb": 24006,
-   "license": "MIT",
-   "primaryLanguage": "Rust",
-   "languages": [
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 1505122
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 458023
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 317310
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 88196
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 64607
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 29999
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6302
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1322
-    }
-   ],
-   "topics": [
-    "dictation",
-    "korean",
-    "meeting-notes",
-    "onnx",
-    "rust",
-    "silero-vad",
-    "speaker-diarization",
-    "speech-to-text",
-    "stt",
-    "tauri",
-    "transcription",
-    "tray-app",
-    "whisper",
-    "whisper-cpp",
-    "windows"
-   ],
-   "releases": 74,
-   "latestRelease": {
-    "tag": "v0.9.11",
-    "date": "2026-12-24T07:05:31Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.11"
-   },
-   "commits": 117,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
-     "alt": "받아쓰기 화면 (어두운 테마)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
-     "alt": "받아쓰기 화면 (밝은 테마)"
-    }
-   ],
-   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
   },
   {
    "name": "homebase",
@@ -401,175 +680,6 @@
    "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
   },
   {
-   "name": "pulpit-ink-android",
-   "description": "Mobile sermon assistant for Android — record sermons and let AI transcribe (Whisper), format scripture, and generate outlines (Gemini).",
-   "url": "https://github.com/jeiel85/pulpit-ink-android",
-   "homepage": "https://jeiel85.github.io/pulpit-ink-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-23T13:26:24Z",
-   "pushedAt": "2026-12-31T13:55:46Z",
-   "archived": false,
-   "sizeKb": 105133,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 447192
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 12176
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 11552
-    },
-    {
-     "name": "GLSL",
-     "color": "#5686a5",
-     "bytes": 8063
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 4677
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1442
-    }
-   ],
-   "topics": [
-    "ai-app",
-    "android",
-    "bible",
-    "christian",
-    "gemini-api",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "on-device-ai",
-    "openai",
-    "room-database",
-    "sermon",
-    "speech-to-text",
-    "transcription",
-    "whisper"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.8.3",
-    "date": "2026-06-19T02:25:07Z",
-    "url": "https://github.com/jeiel85/pulpit-ink-android/releases/tag/v1.8.3"
-   },
-   "commits": 54,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/feature-graphic-1024x500.png",
-     "alt": "Pulpit Ink"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/1-recording.png",
-     "alt": "녹음 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/2-writing.png",
-     "alt": "글로 옮기는 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/3-listening.png",
-     "alt": "들으며 읽는 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/pulpit-ink-android/main/play-console/assets/screenshots/phone/4-shelf.png",
-     "alt": "설교 서재"
-    }
-   ],
-   "excerpt": "Sermons, transcribed in ink. 설교를 녹음하면 기기 안에서 글로, 성경 구절로, 아웃라인으로 옮겨 줍니다."
-  },
-  {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 173,
-   "forks": 22,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2026-12-31T13:25:42Z",
-   "archived": false,
-   "sizeKb": 115875,
-   "license": "Apache-2.0",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 3676464
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 92268
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
-    }
-   ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 166,
-   "latestRelease": {
-    "tag": "v2.80.0",
-    "date": "2026-12-31T01:56:02Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.80.0"
-   },
-   "commits": 1439,
-   "workflows": 5,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
-     "alt": "Watch the Markleaf film on YouTube"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
-    }
-   ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
-  },
-  {
    "name": "breath-space-android",
    "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
    "url": "https://github.com/jeiel85/breath-space-android",
@@ -633,111 +743,6 @@
     }
    ],
    "excerpt": "깊은 바다의 해파리를 따라 숨을 고르는 안드로이드 앱입니다. 들이마시면 해파리가 부풀고, 내쉬면 오므라듭니다."
-  },
-  {
-   "name": "zephyr-sky-android",
-   "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
-   "url": "https://github.com/jeiel85/zephyr-sky-android",
-   "homepage": "https://jeiel85.github.io/zephyr-sky-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-20T02:03:18Z",
-   "pushedAt": "2026-12-31T10:58:15Z",
-   "archived": false,
-   "sizeKb": 29430,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 202883
-    },
-    {
-     "name": "GLSL",
-     "color": "#5686a5",
-     "bytes": 32462
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 21674
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 20918
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 16819
-    }
-   ],
-   "topics": [
-    "android",
-    "github-pages",
-    "gradle",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "open-meteo",
-    "play-store",
-    "weather-app"
-   ],
-   "releases": 17,
-   "latestRelease": {
-    "tag": "v3.0.0",
-    "date": "2026-12-31T11:01:33Z",
-    "url": "https://github.com/jeiel85/zephyr-sky-android/releases/tag/v3.0.0"
-   },
-   "commits": 163,
-   "workflows": 4,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/zephyr-sky-android/main/website/assets/feature_1024x500.png",
-     "alt": "Zephyr Sky feature graphic"
-    }
-   ],
-   "excerpt": "Zephyr Sky는 화면 전체가 그 순간의 하늘인 Android 날씨 앱입니다. 해와 달의 높이, 구름의 두께, 비와 눈의 세기, 바람, 미세먼지, 쌓인 눈까지 예보대로 그려지고, 손가락으로 밀면 어제부터 열흘 뒤까지 시간이 흐릅니다. 광고와 계정, 분석 도구가 없습니다."
-  },
-  {
-   "name": "mvp-list",
-   "description": "MVP 봇이 하루 세 번 만드는 작은 웹앱의 목록과 작업량. 완성된 앱은 브라우저에서 바로 열어 볼 수 있습니다",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "https://jeiel85.github.io/mvp-list/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-31T09:23:06Z",
-   "archived": false,
-   "sizeKb": 2650,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 14055
-    }
-   ],
-   "topics": [
-    "ai-agent",
-    "ai-generated",
-    "automation",
-    "claude",
-    "demos",
-    "github-pages",
-    "korean",
-    "mvp",
-    "web-apps"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 70,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2026-12-31 18:23 KST"
   },
   {
    "name": "daddy-heart-journal",
@@ -14177,7 +14182,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 17264,
+  "total": 17308,
   "days": [
    {
     "date": "2025-12-28",
@@ -15654,6 +15659,10 @@
    {
     "date": "2026-12-31",
     "count": 140
+   },
+   {
+    "date": "2027-01-01",
+    "count": 44
    }
   ]
  }
