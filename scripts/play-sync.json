@@ -121,8 +121,8 @@
   },
   "com.jeiel85.ponerdi": {
     "title": "포너디",
-    "summary": "벨을 누르면 가족 폰이 울립니다. 무음이어도 들리고, 거절할 수 있고, 모두 기록됩니다",
-    "icon": "56a1da75ae5227cc0ff36135947db3bc4502978feba4a8ae7a16761889d8cf35"
+    "summary": "한 번 누르면 가족 폰이 울립니다. 무음이어도 들리고, 거절할 수 있고, 모두 기록됩니다",
+    "icon": "585abd336c924efcdc25f767ac2ef50d243fd1332f5439ef8b793a0791793313"
   },
   "com.jeiel85.ppopgi": {
     "title": "인형 뽑기",
