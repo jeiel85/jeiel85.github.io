@@ -176,7 +176,7 @@ main { padding-bottom: 120px; }
 .thumb:hover, .thumb.is-active { opacity: 1; border-color: var(--lamp); }
 .feature-media--phones { justify-content: center; padding: 28px 0 28px 28px; }
 .phones { display: flex; gap: 14px; overflow-x: auto; padding-right: 28px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
-.phones img { flex: 0 0 auto; height: 380px; width: auto; border-radius: 14px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--dusk-2); }
+.phones img { flex: 0 0 auto; height: 380px; width: auto; aspect-ratio: auto 9 / 16; border-radius: 14px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--dusk-2); }
 .feature-body { padding: 36px 36px 32px; display: flex; flex-direction: column; min-width: 0; }
 .feature-title { display: flex; align-items: center; gap: 14px; font-family: var(--f-display); font-weight: 700; font-size: clamp(1.4rem, 2.4vw, 1.85rem); line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 12px; }
 .title-icon { width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0; }

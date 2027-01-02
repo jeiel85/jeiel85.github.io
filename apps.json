@@ -15,8 +15,7 @@
       "platform": "android",
       "status": "production",
       "githubUrl": "https://github.com/jeiel85/briodo-android",
-      "iconUrl": "icons/app.briodo.png",
-      "featured": true
+      "iconUrl": "icons/app.briodo.png"
     },
     {
       "name": "DockMode — 거치대 시계 & 일정",
@@ -51,8 +50,8 @@
       "platform": "android",
       "status": "production",
       "githubUrl": "https://github.com/jeiel85/markleaf-android",
-      "featured": true,
-      "iconUrl": "icons/com.markleaf.notes.png"
+      "iconUrl": "icons/com.markleaf.notes.png",
+      "featured": true
     },
     {
       "name": "나이트시드 배스천 — Nightseed Bastion",
@@ -125,24 +124,6 @@
       ]
     },
     {
-      "name": "와일드 헤이븐 — Wild Haven",
-      "package": "com.jeiel85.wildhavenidle",
-      "platform": "android",
-      "status": "closed_testing",
-      "githubUrl": "https://github.com/jeiel85/wild-haven-idle-android",
-      "iconUrl": "icons/com.jeiel85.wildhavenidle.png",
-      "description": "마른 골짜기를 되살리고, 다친 야생동물을 돌봐 야생으로 돌려보내는 게임입니다.",
-      "screenshots": [
-        "https://lh3.googleusercontent.com/pcsb/AEecphY2PmEDLyVnL46fiatpfzYJccpqZRmwRfC3fKt3qdirlQ4M2QyFs8th6FQsheSiiX69jsQ41pAYMwhB6GPRaziQU9vLTfvw",
-        "https://lh3.googleusercontent.com/pcsb/AEecpha3mZJzm5wsQZnt42pWG0DXL2bE516vuXU9ta214RUT6RAnTPY3vCNrOSODgJzgYtwwvuHndG-qjGlTtb54ZGpjRwGAQouY",
-        "https://lh3.googleusercontent.com/pcsb/AEecphY2AnUYiGh8z0QoCf38Fu99QK6AkR31HXlO_61mF3EGwRXq1MoCwd6KP9501hxEkjASIH0EpHWvR4PaNp_T_FqTv3fR_KQ",
-        "https://lh3.googleusercontent.com/pcsb/AEecphafMw19KnmdArGwOlgou5RQCNpM-PK8QjcBqts80-a5Ozt0UTuz0dC0g_Jzz8Ei_RZcCJf63GoFiwnO0tAQjqr9hphdiNM",
-        "https://lh3.googleusercontent.com/pcsb/AEecphZNWrOhYO7xddlp9xCrE6X90epw63h4vRxUtHe_AFKJpOxEoZ0h-5-UyXabfoLzUEmRIFQc8fCk9ITbe97288koYWgAalUZ",
-        "https://lh3.googleusercontent.com/pcsb/AEecphb2adnLSLfSP_WJcDiu7_Vt9oSdxDDmgQxRd-MNz177feGGpd8cBIMI7HFzBXUmohcArbi5fdk_bJPV9YllmR4-Z_5km8rE",
-        "https://lh3.googleusercontent.com/pcsb/AEecphb5y_yS7WmSUHqJTcebBUN80lZwMg1JYVL8yoAA4vYTGygGxTfREbYJuqXU3scl42TvarYnVi8_CNjfW-o6SVHemffR--4"
-      ]
-    },
-    {
       "name": "Zephyr Sky",
       "package": "com.jeiel.zephyr_sky",
       "platform": "android",
@@ -158,7 +139,27 @@
         "https://lh3.googleusercontent.com/pcsb/AEecphYGmp1915O-n30Cry6kUDqUXhiw-iMjlqDPMlG6MyOl-yxg7BIBoOjVqWnw3QyBESutV6XgYWIMDRUHAWk3TLNEL-oLoGvG",
         "https://lh3.googleusercontent.com/pcsb/AEecphZmWOMgCL5LF6XhuTT-vf7FiTkZpbsDj9diSrdKtgh2iGvZqV4PKe0bv5JapeCZLKeg58xZxP0AEwZng_oi6Eodh9-Zv6Qo",
         "https://lh3.googleusercontent.com/pcsb/AEecphaVjIEN-hYoFsxKkeUzJxxx9GTOfwlZK4I2yre-zbR78cLye3G4ZOhgZ3P11wXJI7lJtXPPNwR2nGsIHCBpEi46esUdPT4"
-      ]
+      ],
+      "featured": true
+    },
+    {
+      "name": "와일드 헤이븐 — Wild Haven",
+      "package": "com.jeiel85.wildhavenidle",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/wild-haven-idle-android",
+      "iconUrl": "icons/com.jeiel85.wildhavenidle.png",
+      "description": "마른 골짜기를 되살리고, 다친 야생동물을 돌봐 야생으로 돌려보내는 게임입니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphY2PmEDLyVnL46fiatpfzYJccpqZRmwRfC3fKt3qdirlQ4M2QyFs8th6FQsheSiiX69jsQ41pAYMwhB6GPRaziQU9vLTfvw",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha3mZJzm5wsQZnt42pWG0DXL2bE516vuXU9ta214RUT6RAnTPY3vCNrOSODgJzgYtwwvuHndG-qjGlTtb54ZGpjRwGAQouY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY2AnUYiGh8z0QoCf38Fu99QK6AkR31HXlO_61mF3EGwRXq1MoCwd6KP9501hxEkjASIH0EpHWvR4PaNp_T_FqTv3fR_KQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphafMw19KnmdArGwOlgou5RQCNpM-PK8QjcBqts80-a5Ozt0UTuz0dC0g_Jzz8Ei_RZcCJf63GoFiwnO0tAQjqr9hphdiNM",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZNWrOhYO7xddlp9xCrE6X90epw63h4vRxUtHe_AFKJpOxEoZ0h-5-UyXabfoLzUEmRIFQc8fCk9ITbe97288koYWgAalUZ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb2adnLSLfSP_WJcDiu7_Vt9oSdxDDmgQxRd-MNz177feGGpd8cBIMI7HFzBXUmohcArbi5fdk_bJPV9YllmR4-Z_5km8rE",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb5y_yS7WmSUHqJTcebBUN80lZwMg1JYVL8yoAA4vYTGygGxTfREbYJuqXU3scl42TvarYnVi8_CNjfW-o6SVHemffR--4"
+      ],
+      "featured": true
     },
     {
       "name": "베베컵 — 아기 사진 월드컵",
@@ -249,7 +250,8 @@
         "https://lh3.googleusercontent.com/pcsb/AEecphacqJMe-OPaTCNhBMkcO0UpWzo7A0McX4znYorXT7wlKy33yTH3BgVevQBkGP0QVfAdy5Vw2IeCP0beCbEFu9G-3L3yjZw",
         "https://lh3.googleusercontent.com/pcsb/AEecphYGfTylltbDQwoiSlp0p6K7yJHxrb-NIhHesNSJWKn799cga6j6r2284HV0DUUQPEKZrpOapPysfeYClEghAZLoBE3L7sg",
         "https://lh3.googleusercontent.com/pcsb/AEecphbkq0n5ZImZnQPgRPGQ1euw9XlKbB0PvTC5X8qpxetdeA6TXGdcJVEjPS5aoKqNOf3wr29jIKMlNE6QqrQCj6frSUZJPqU"
-      ]
+      ],
+      "featured": true
     },
     {
       "name": "Homebase",
@@ -868,7 +870,6 @@
       "name": "ScriptureFlux — 성경 교차 참조 시각화 네트워크",
       "platform": "web",
       "status": "production",
-      "featured": true,
       "description": "성경 66권 전체의 긴밀한 상호 연관성(34만 개 이상의 교차 참조)을 HTML5 Canvas 2D 기반의 수려한 무지개 곡선 네트워크로 시각화해 주는 모던 인터랙티브 웹앱 (SPA).",
       "url": "https://jeiel85.github.io/scripture-flux-web/",
       "githubUrl": "https://github.com/jeiel85/scripture-flux-web",
@@ -907,8 +908,7 @@
       "status": "production",
       "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱.",
       "githubUrl": "https://github.com/jeiel85/claude-usage-tray-windows",
-      "iconUrl": "icons/claude-usage-tray-windows.ico",
-      "featured": true
+      "iconUrl": "icons/claude-usage-tray-windows.ico"
     },
     {
       "name": "받아쓰기 — 회의 전사",

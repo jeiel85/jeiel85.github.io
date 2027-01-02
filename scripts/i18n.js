@@ -93,7 +93,7 @@ const LOCALES = {
     // featured
     featuredEyebrow: 'Featured',
     featuredTitle: "What I'd show you first",
-    featuredSub: 'Apps on the store, or projects polished over hundreds of commits. Every number is pulled from the repos and stores at build time.',
+    featuredSub: 'Apps released on the store, and apps in closed testing that you can join as a tester. Every number is pulled from the repos and stores at build time.',
 
     // Google Play
     playEyebrow: 'Google Play',
@@ -269,7 +269,7 @@ const LOCALES = {
 
     featuredEyebrow: '대표작',
     featuredTitle: '먼저 보여드리고 싶은 것들',
-    featuredSub: '스토어에 올라가 있거나, 수백 번 커밋하며 다듬은 프로젝트입니다. 숫자는 모두 레포와 스토어에서 빌드할 때 가져옵니다.',
+    featuredSub: '스토어에 출시한 앱과, 테스터로 가입하면 써 볼 수 있는 비공개 테스트 앱입니다. 숫자는 모두 레포와 스토어에서 빌드할 때 가져옵니다.',
 
     playEyebrow: 'Google Play',
     playTitle: 'Play 스토어에서 받기',
