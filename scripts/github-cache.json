@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T14:04:07.529Z",
+ "fetchedAt": "2027-01-02T14:14:43.840Z",
  "repos": [
   {
    "name": "jeiel85.github.io",
@@ -9,7 +9,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2027-01-02T14:03:52Z",
+   "pushedAt": "2027-01-02T14:14:31Z",
    "archived": false,
    "sizeKb": 23118,
    "license": null,
@@ -43,10 +43,101 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 223,
+   "commits": 225,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
+  {
+   "name": "find-my-wife-phone",
+   "description": "포너디 — “폰 어디?” 소파 밑 폰도 버튼 한 번에. 무음·방해 금지여도 울리고, 찾으면 원래대로. 받는 사람이 거절할 수 있는 가족용 Android 앱 (E2E 암호화, Cloudflare Worker + FCM)",
+   "url": "https://github.com/jeiel85/find-my-wife-phone",
+   "homepage": "https://jeiel85.github.io/find-my-wife-phone/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-15T06:18:39Z",
+   "pushedAt": "2027-01-02T14:05:23Z",
+   "archived": false,
+   "sizeKb": 18466,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 548930
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 91183
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 48238
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 20665
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 3232
+    }
+   ],
+   "topics": [
+    "android",
+    "cloudflare-workers",
+    "do-not-disturb",
+    "end-to-end-encryption",
+    "family",
+    "find-my-phone",
+    "firebase-cloud-messaging",
+    "jetpack-compose",
+    "korean",
+    "kotlin",
+    "privacy",
+    "qr-code"
+   ],
+   "releases": 18,
+   "latestRelease": {
+    "tag": "v1.1.0",
+    "date": "2027-01-02T00:47:09Z",
+    "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v1.1.0"
+   },
+   "commits": 101,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/design/hero-states.jpg",
+     "alt": "찾는 폰의 네 순간(보냄, 확인 10초, 울리는 중, 찾음)과 찾아지는 폰의 두 순간(거절할 수 있는 10초, 울리는 중)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/home.webp",
+     "alt": "벨이 있는 첫 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/ringing.webp",
+     "alt": "울리는 중과 거리 눈금"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/countdown.webp",
+     "alt": "거절하기 단추가 있는 10초"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/found-me.webp",
+     "alt": "찾았어요 단추가 있는 울림 화면"
+    }
+   ],
+   "excerpt": "벨을 누르면 가족 폰이 울리는 Android 앱입니다. 무음이어도 울리고, 찾으면 소리 설정은 원래대로 돌아갑니다."
   },
   {
    "name": "markleaf-android",
@@ -422,97 +513,6 @@
     }
    ],
    "excerpt": "Threads 게시물 링크 하나로 사진·영상·글(작성자가 이어 쓴 연속 게시물 포함)을 내 컴퓨터에 저장하는 개인 백업용 데스크톱 앱입니다. X 게시물은 함께 들어 있는 브라우저 확장으로 저장합니다."
-  },
-  {
-   "name": "find-my-wife-phone",
-   "description": "포너디 — “폰 어디?” 소파 밑 폰도 버튼 한 번에. 무음·방해 금지여도 울리고, 찾으면 원래대로. 받는 사람이 거절할 수 있는 가족용 Android 앱 (E2E 암호화, Cloudflare Worker + FCM)",
-   "url": "https://github.com/jeiel85/find-my-wife-phone",
-   "homepage": "https://jeiel85.github.io/find-my-wife-phone/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-15T06:18:39Z",
-   "pushedAt": "2027-01-02T01:12:43Z",
-   "archived": false,
-   "sizeKb": 18466,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 548930
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 91183
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 48238
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 20665
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "GLSL",
-     "color": "#5686a5",
-     "bytes": 3232
-    }
-   ],
-   "topics": [
-    "android",
-    "cloudflare-workers",
-    "do-not-disturb",
-    "end-to-end-encryption",
-    "family",
-    "find-my-phone",
-    "firebase-cloud-messaging",
-    "jetpack-compose",
-    "korean",
-    "kotlin",
-    "privacy",
-    "qr-code"
-   ],
-   "releases": 18,
-   "latestRelease": {
-    "tag": "v1.1.0",
-    "date": "2027-01-02T00:47:09Z",
-    "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v1.1.0"
-   },
-   "commits": 101,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/design/hero-states.jpg",
-     "alt": "찾는 폰의 네 순간(보냄, 확인 10초, 울리는 중, 찾음)과 찾아지는 폰의 두 순간(거절할 수 있는 10초, 울리는 중)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/home.webp",
-     "alt": "벨이 있는 첫 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/ringing.webp",
-     "alt": "울리는 중과 거리 눈금"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/countdown.webp",
-     "alt": "거절하기 단추가 있는 10초"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/found-me.webp",
-     "alt": "찾았어요 단추가 있는 울림 화면"
-    }
-   ],
-   "excerpt": "벨을 누르면 가족 폰이 울리는 Android 앱입니다. 무음이어도 울리고, 찾으면 소리 설정은 원래대로 돌아갑니다."
   },
   {
    "name": "dockmode-android",
@@ -14256,7 +14256,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 17477,
+  "total": 17479,
   "days": [
    {
     "date": "2025-12-28",
@@ -15740,7 +15740,7 @@
    },
    {
     "date": "2027-01-02",
-    "count": 49
+    "count": 51
    }
   ]
  }
