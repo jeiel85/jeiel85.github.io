@@ -1,17 +1,594 @@
 {
- "fetchedAt": "2027-01-01T01:42:28.294Z",
+ "fetchedAt": "2027-01-02T01:43:30.964Z",
  "repos": [
+  {
+   "name": "pangnova",
+   "description": "팡노바 (Pangnova): 떠다니는 공이 모이는 순간 한 번 눌러 연쇄로 터뜨리는 세로형 원터치 아케이드 게임. 광고·계정·네트워크 없이 오프라인. 한 번 터치 연쇄 폭발 게임, Android · JavaScript · WebGL2 · Capacitor",
+   "url": "https://github.com/jeiel85/pangnova",
+   "homepage": "https://jeiel85.github.io/pangnova/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-23T13:04:35Z",
+   "pushedAt": "2027-01-02T01:42:53Z",
+   "archived": false,
+   "sizeKb": 83265,
+   "license": "NOASSERTION",
+   "primaryLanguage": "JavaScript",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 141123
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 9861
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1249
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 1020
+    }
+   ],
+   "topics": [
+    "android",
+    "arcade-game",
+    "capacitor",
+    "chain-reaction",
+    "javascript",
+    "korean",
+    "one-touch",
+    "webgl2"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 16,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "무작위로 떠다니는 공이 모이는 순간을 노려 터뜨리는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
+  },
+  {
+   "name": "find-my-wife-phone",
+   "description": "포너디 — “폰 어디?” 소파 밑 폰도 버튼 한 번에. 무음·방해 금지여도 울리고, 찾으면 원래대로. 받는 사람이 거절할 수 있는 가족용 Android 앱 (E2E 암호화, Cloudflare Worker + FCM)",
+   "url": "https://github.com/jeiel85/find-my-wife-phone",
+   "homepage": "https://jeiel85.github.io/find-my-wife-phone/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-15T06:18:39Z",
+   "pushedAt": "2027-01-02T01:12:43Z",
+   "archived": false,
+   "sizeKb": 18466,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 548930
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 91183
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 48238
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 20665
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 3232
+    }
+   ],
+   "topics": [
+    "android",
+    "cloudflare-workers",
+    "do-not-disturb",
+    "end-to-end-encryption",
+    "family",
+    "find-my-phone",
+    "firebase-cloud-messaging",
+    "jetpack-compose",
+    "korean",
+    "kotlin",
+    "privacy",
+    "qr-code"
+   ],
+   "releases": 18,
+   "latestRelease": {
+    "tag": "v1.1.0",
+    "date": "2027-01-02T00:47:09Z",
+    "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v1.1.0"
+   },
+   "commits": 101,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/design/hero-states.jpg",
+     "alt": "찾는 폰의 네 순간(보냄, 확인 10초, 울리는 중, 찾음)과 찾아지는 폰의 두 순간(거절할 수 있는 10초, 울리는 중)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/home.webp",
+     "alt": "벨이 있는 첫 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/ringing.webp",
+     "alt": "울리는 중과 거리 눈금"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/countdown.webp",
+     "alt": "거절하기 단추가 있는 10초"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/found-me.webp",
+     "alt": "찾았어요 단추가 있는 울림 화면"
+    }
+   ],
+   "excerpt": "벨을 누르면 가족 폰이 울리는 Android 앱입니다. 무음이어도 울리고, 찾으면 소리 설정은 원래대로 돌아갑니다."
+  },
+  {
+   "name": "dockmode-android",
+   "description": "DockMode: 충전 거치대에 올려 둔 폰과 태블릿을 시계·위젯·사진 액자로 바꾸는 Android 앱. 어두우면 붉은 야간 화면으로 · Kotlin · Jetpack Compose",
+   "url": "https://github.com/jeiel85/dockmode-android",
+   "homepage": "https://jeiel85.github.io/dockmode-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-22T07:01:23Z",
+   "pushedAt": "2027-01-02T00:56:01Z",
+   "archived": false,
+   "sizeKb": 12167,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 279059
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 6652
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 4231
+    }
+   ],
+   "topics": [
+    "android",
+    "calendar",
+    "clock",
+    "dreamservice",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "standby",
+    "dock",
+    "photo-frame",
+    "screensaver",
+    "smart-display",
+    "widgets"
+   ],
+   "releases": 7,
+   "latestRelease": {
+    "tag": "v2.0.1",
+    "date": "2027-01-02T00:59:14Z",
+    "url": "https://github.com/jeiel85/dockmode-android/releases/tag/v2.0.1"
+   },
+   "commits": 66,
+   "workflows": 1,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/clock-bold.png",
+     "alt": "볼드 시계"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/clock-sky.png",
+     "alt": "하늘 시계"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/widgets.png",
+     "alt": "아날로그 시계와 달력 위젯"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/night.png",
+     "alt": "붉은 야간 화면"
+    }
+   ],
+   "excerpt": "Android 충전 거치대용 시계·위젯·사진 액자 앱입니다."
+  },
+  {
+   "name": "wild-haven-idle-android",
+   "description": "Wild Haven Idle은 야생동물 보호구역을 복원하고 구조 동물의 회복을 지원하는 로컬 우선 Android 방치형 시뮬레이션입니다.",
+   "url": "https://github.com/jeiel85/wild-haven-idle-android",
+   "homepage": "https://jeiel85.github.io/wild-haven-idle-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-13T01:42:45Z",
+   "pushedAt": "2027-01-02T00:55:45Z",
+   "archived": false,
+   "sizeKb": 211245,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 502690
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 151409
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 29334
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 4033
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "datastore",
+    "github-pages",
+    "gradle",
+    "idle-game",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "play-store",
+    "wildlife"
+   ],
+   "releases": 14,
+   "latestRelease": {
+    "tag": "v1.0.0",
+    "date": "2027-01-02T00:38:19Z",
+    "url": "https://github.com/jeiel85/wild-haven-idle-android/releases/tag/v1.0.0"
+   },
+   "commits": 77,
+   "workflows": 4,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/wild-haven-idle-android/main/docs/assets/valley.jpg",
+     "alt": "해 질 녘의 골짜기"
+    }
+   ],
+   "excerpt": "물이 돌아오는 골짜기. 불이 지나가고 물이 마른 땅을 되살리고, 다친 야생동물을 돌봐 야생으로 돌려보내는 안드로이드 게임입니다."
+  },
+  {
+   "name": "mvp-list",
+   "description": "MVP 봇이 하루 세 번 만드는 작은 웹앱의 목록과 작업량. 완성된 앱은 브라우저에서 바로 열어 볼 수 있습니다",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "https://jeiel85.github.io/mvp-list/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2027-01-01T21:21:24Z",
+   "archived": false,
+   "sizeKb": 2787,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 14055
+    }
+   ],
+   "topics": [
+    "ai-agent",
+    "ai-generated",
+    "automation",
+    "claude",
+    "demos",
+    "github-pages",
+    "korean",
+    "mvp",
+    "web-apps"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 74,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2027-01-02 06:21 KST"
+  },
+  {
+   "name": "bebecup-android",
+   "description": "베베컵 · Bebecup — 직접 고른 아기 사진으로 만드는 가족 사진 월드컵 Android 앱",
+   "url": "https://github.com/jeiel85/bebecup-android",
+   "homepage": "https://jeiel85.github.io/bebecup-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-23T04:55:14Z",
+   "pushedAt": "2027-01-01T18:05:21Z",
+   "archived": false,
+   "sizeKb": 57034,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 764292
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 67723
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 9196
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 6640
+    }
+   ],
+   "topics": [
+    "android",
+    "baby",
+    "family",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "on-device",
+    "parenting",
+    "photo",
+    "privacy-friendly",
+    "room",
+    "tournament"
+   ],
+   "releases": 13,
+   "latestRelease": {
+    "tag": "v1.0.0",
+    "date": "2027-01-01T18:16:14Z",
+    "url": "https://github.com/jeiel85/bebecup-android/releases/tag/v1.0.0"
+   },
+   "commits": 98,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/bebecup-android/main/fastlane/metadata/android/ko-KR/images/featureGraphic/featureGraphic.png",
+     "alt": "누빔 이불 위에 놓인 아기 사진들. 베베컵, 아기 사진 월드컵"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/bebecup-android/main/fastlane/metadata/android/ko-KR/images/phoneScreenshots/1_duel_day.png",
+     "alt": "두 사진이 겨루는 월드컵"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/bebecup-android/main/fastlane/metadata/android/ko-KR/images/phoneScreenshots/2_home_day.png",
+     "alt": "첫 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/bebecup-android/main/fastlane/metadata/android/ko-KR/images/phoneScreenshots/3_result_day.png",
+     "alt": "추천 후보"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/bebecup-android/main/fastlane/metadata/android/ko-KR/images/phoneScreenshots/8_duel_later_night.png",
+     "alt": "어두운 화면의 월드컵"
+    }
+   ],
+   "excerpt": "쌓인 아기 사진에서 베스트를 추리고, 가족이 월드컵으로 한 장을 뽑아 인화까지 이어 주는 Android 앱 Find the best of your baby photos, then pick one together."
+  },
+  {
+   "name": "lumina-daily-android",
+   "description": "Lumina Daily: 하루 한 장, 종이에 눌러 찍은 문장 하나를 펼치는 Android 앱. 빛을 끌면 글자의 요철이 드러납니다. 저작권이 끝난 책의 문장, 4개 언어 · Kotlin",
+   "url": "https://github.com/jeiel85/lumina-daily-android",
+   "homepage": "https://jeiel85.github.io/lumina-daily-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-03-31T01:40:34Z",
+   "pushedAt": "2027-01-01T14:57:09Z",
+   "archived": false,
+   "sizeKb": 81877,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 73106
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 11546
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 10569
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 4367
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 3991
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 3976
+    }
+   ],
+   "topics": [
+    "android",
+    "daily-quotes",
+    "firebase",
+    "korean",
+    "quotes",
+    "android-widget",
+    "glsl",
+    "kotlin",
+    "literature",
+    "opengl-es",
+    "public-domain",
+    "typography"
+   ],
+   "releases": 39,
+   "latestRelease": {
+    "tag": "v2.0.0",
+    "date": "2027-01-01T14:59:54Z",
+    "url": "https://github.com/jeiel85/lumina-daily-android/releases/tag/v2.0.0"
+   },
+   "commits": 219,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumina-daily-android/main/store-screenshots/2.0/ko-feature.png",
+     "alt": "하루 한 장"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumina-daily-android/main/store-screenshots/2.0/ko-1.png",
+     "alt": "오늘의 장"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumina-daily-android/main/store-screenshots/2.0/ko-2.png",
+     "alt": "빛을 끌어 자국이 드러난 문장"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/lumina-daily-android/main/store-screenshots/2.0/ko-5.png",
+     "alt": "지난 장 목록"
+    }
+   ],
+   "excerpt": "하루 한 장, 종이에 눌러 찍은 문장 하나를 펼치는 Android 앱입니다. 손가락으로 빛을 끌면 글자의 요철이 드러나고, 창으로 드는 빛은 실제 시각을 따라 바뀝니다."
+  },
+  {
+   "name": "caduceus-android",
+   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
+   "url": "https://github.com/jeiel85/caduceus-android",
+   "homepage": "https://jeiel85.github.io/caduceus-android/",
+   "stars": 3,
+   "forks": 0,
+   "createdAt": "2026-11-27T16:45:30Z",
+   "pushedAt": "2027-01-01T14:12:58Z",
+   "archived": false,
+   "sizeKb": 30866,
+   "license": "MIT",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1222837
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 158251
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 8978
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2291
+    }
+   ],
+   "topics": [
+    "agent-console",
+    "ai-agent",
+    "android",
+    "android-app",
+    "hermes-agent",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "material3",
+    "mobile-client",
+    "nous-research",
+    "self-hosted",
+    "ssh-tunnel",
+    "tailscale"
+   ],
+   "releases": 40,
+   "latestRelease": {
+    "tag": "v1.0.0",
+    "date": "2027-01-01T14:00:52Z",
+    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v1.0.0"
+   },
+   "commits": 116,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.webp",
+     "alt": "Home: the staff of light and what waits for you"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.webp",
+     "alt": "Approval: the whole command and three permissions"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.webp",
+     "alt": "A conversation being written"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/tasks-day.webp",
+     "alt": "Tasks: what waits for you"
+    }
+   ],
+   "excerpt": "Talk to your agents, read and approve the commands they want to run, and check on tasks and automations."
+  },
   {
    "name": "markleaf-android",
    "description": "A lightweight, local-first Markdown note app for Android.",
    "url": "https://github.com/jeiel85/markleaf-android",
    "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 173,
+   "stars": 174,
    "forks": 22,
    "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2027-01-01T00:06:45Z",
+   "pushedAt": "2027-01-01T13:54:46Z",
    "archived": false,
-   "sizeKb": 115885,
+   "sizeKb": 115886,
    "license": "Apache-2.0",
    "primaryLanguage": "Kotlin",
    "languages": [
@@ -75,6 +652,588 @@
     }
    ],
    "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "homebase",
+   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
+   "url": "https://github.com/jeiel85/homebase",
+   "homepage": "https://jeiel85.github.io/homebase/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-07-07T05:48:11Z",
+   "pushedAt": "2027-01-01T12:53:51Z",
+   "archived": false,
+   "sizeKb": 8510,
+   "license": "MIT",
+   "primaryLanguage": "C#",
+   "languages": [
+    {
+     "name": "C#",
+     "color": "#7355dd",
+     "bytes": 3112567
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1519960
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 89925
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 51735
+    },
+    {
+     "name": "Inno Setup",
+     "color": "#264b99",
+     "bytes": 4664
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 2026
+    }
+   ],
+   "topics": [
+    "bot",
+    "csharp",
+    "dotnet",
+    "monitoring",
+    "pc-monitoring",
+    "sqlite",
+    "telegram",
+    "windows",
+    "windows-service",
+    "wpf",
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "push-notifications",
+    "tailscale",
+    "unifiedpush"
+   ],
+   "releases": 127,
+   "latestRelease": {
+    "tag": "v0.79.1",
+    "date": "2027-01-01T13:04:11Z",
+    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.79.1"
+   },
+   "commits": 314,
+   "workflows": 6,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/homebase/main/docs/assets/og.png",
+     "alt": "Homebase — 집을 비워도, PC의 불빛이 보입니다"
+    }
+   ],
+   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
+  },
+  {
+   "name": "flux-hourglass-android",
+   "description": "Ultra-minimalist particle-physics hourglass timer for Android. Real sand falls and slumps under the device's own gravity. Black-and-white, no network, no analytics, no ads.",
+   "url": "https://github.com/jeiel85/flux-hourglass-android",
+   "homepage": "https://jeiel85.github.io/flux-hourglass-android/",
+   "stars": 17,
+   "forks": 2,
+   "createdAt": "2026-05-27T08:36:10Z",
+   "pushedAt": "2027-01-01T12:09:21Z",
+   "archived": false,
+   "sizeKb": 160311,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 177253
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "bytes": 32449
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 30127
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 26806
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 25647
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 18830
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 7677
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 3079
+    }
+   ],
+   "topics": [
+    "accelerometer",
+    "android",
+    "android-app",
+    "canvas",
+    "compose",
+    "focus-timer",
+    "hourglass",
+    "jetpack-compose",
+    "kotlin",
+    "meditation-app",
+    "minimalism",
+    "no-tracking",
+    "open-source",
+    "particle-physics",
+    "pomodoro",
+    "privacy-friendly",
+    "timer"
+   ],
+   "releases": 15,
+   "latestRelease": {
+    "tag": "v2.0.2",
+    "date": "2027-01-01T12:12:03Z",
+    "url": "https://github.com/jeiel85/flux-hourglass-android/releases/tag/v2.0.2"
+   },
+   "commits": 69,
+   "workflows": 4,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/flux-hourglass-android/main/docs/assets/setup.png",
+     "alt": "Flux Hourglass 2.0: choosing a time, sand running, and the glass laid on its side while paused"
+    }
+   ],
+   "excerpt": "A glass hourglass timer for Android, and a lighter version for the web. The sand left in the top bulb is the time left. No ads, no analytics, no internet permission."
+  },
+  {
+   "name": "doran",
+   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
+   "url": "https://github.com/jeiel85/doran",
+   "homepage": "https://jeiel85.github.io/doran/",
+   "stars": 0,
+   "forks": 1,
+   "createdAt": "2026-11-17T11:37:58Z",
+   "pushedAt": "2027-01-01T10:30:49Z",
+   "archived": false,
+   "sizeKb": 49325,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 1456812
+    },
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 206578
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 86516
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 28380
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 23806
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 15887
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 627
+    }
+   ],
+   "topics": [
+    "android",
+    "budget",
+    "cloudflare-workers",
+    "family",
+    "jetpack-compose",
+    "kotlin",
+    "cloudflare-d1",
+    "end-to-end-encryption",
+    "expense-tracker",
+    "family-sharing",
+    "firebase-cloud-messaging",
+    "household-budget",
+    "korean",
+    "notification-listener",
+    "personal-finance",
+    "privacy",
+    "qr-code",
+    "self-update",
+    "sms-parser"
+   ],
+   "releases": 29,
+   "latestRelease": {
+    "tag": "v1.0.0",
+    "date": "2027-01-01T10:08:53Z",
+    "url": "https://github.com/jeiel85/doran/releases/tag/v1.0.0"
+   },
+   "commits": 128,
+   "workflows": 3,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/art/scene-light.webp",
+     "alt": "달을 감싼 동백 가지와 둥지의 새 두 마리"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
+     "alt": "홈"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
+     "alt": "달력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
+     "alt": "통계"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
+     "alt": "자산"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
+     "alt": "입력"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
+     "alt": "시작"
+    }
+   ],
+   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
+  },
+  {
+   "name": "stargaze-explorer-android",
+   "description": "별자리 탐험: 별자리 그림 지도와 도감, 구름량으로 보는 오늘 밤 관측 안내, 유성우 알림, 사진 관측 일기를 묶은 Android 앱. 기록은 기기에만 저장 · Kotlin",
+   "url": "https://github.com/jeiel85/stargaze-explorer-android",
+   "homepage": "https://jeiel85.github.io/stargaze-explorer-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-27T01:27:00Z",
+   "pushedAt": "2027-01-01T09:56:05Z",
+   "archived": false,
+   "sizeKb": 38551,
+   "license": null,
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 305250
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 40178
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 14637
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 5222
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 1121
+    }
+   ],
+   "topics": [
+    "android",
+    "astronomy",
+    "constellation",
+    "jetpack-compose",
+    "kotlin",
+    "stargazing",
+    "camerax",
+    "korean",
+    "local-first",
+    "meteor-shower",
+    "open-meteo",
+    "room",
+    "workmanager"
+   ],
+   "releases": 2,
+   "latestRelease": {
+    "tag": "v2.0.0",
+    "date": "2027-01-01T06:26:13Z",
+    "url": "https://github.com/jeiel85/stargaze-explorer-android/releases/tag/v2.0.0"
+   },
+   "commits": 25,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "휴대전화를 하늘로 들면 그 방향의 별과 별자리를 제자리에 그려 주는 Android 앱입니다. 지금 있는 곳과 시각으로 별의 방위와 고도를 계산하고, 오늘 밤 안내, 여든여덟 별자리 도감, 관측 일기, 관측 명소를 같은 하늘 위에 얹었습니다. 계정이나 서버 없이 기록은 기기에만 저장합니다. 화면 글은 한국어만 있습니다."
+  },
+  {
+   "name": "badasugi",
+   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
+   "url": "https://github.com/jeiel85/badasugi",
+   "homepage": "https://jeiel85.github.io/badasugi/",
+   "stars": 1,
+   "forks": 0,
+   "createdAt": "2026-11-12T09:49:33Z",
+   "pushedAt": "2027-01-01T04:48:41Z",
+   "archived": false,
+   "sizeKb": 24127,
+   "license": "MIT",
+   "primaryLanguage": "Rust",
+   "languages": [
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 1507165
+    },
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 466322
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 318834
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 92072
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 67151
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 29999
+    },
+    {
+     "name": "C++",
+     "color": "#f34b7d",
+     "bytes": 6302
+    },
+    {
+     "name": "CMake",
+     "color": "#DA3434",
+     "bytes": 1322
+    }
+   ],
+   "topics": [
+    "dictation",
+    "korean",
+    "meeting-notes",
+    "onnx",
+    "rust",
+    "silero-vad",
+    "speaker-diarization",
+    "speech-to-text",
+    "stt",
+    "tauri",
+    "transcription",
+    "tray-app",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+   ],
+   "releases": 75,
+   "latestRelease": {
+    "tag": "v0.9.12",
+    "date": "2026-12-31T16:59:20Z",
+    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.12"
+   },
+   "commits": 118,
+   "workflows": 0,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
+     "alt": "받아쓰기 화면 (어두운 테마)"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
+     "alt": "받아쓰기 화면 (밝은 테마)"
+    }
+   ],
+   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
+  },
+  {
+   "name": "jeiel85",
+   "description": "EL Studio(jeiel85) GitHub 프로필 README",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2027-01-01T03:49:48Z",
+   "archived": false,
+   "sizeKb": 61,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [
+    "github-profile",
+    "portfolio",
+    "profile-readme",
+    "el-studio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
+  {
+   "name": "breath-space-android",
+   "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
+   "url": "https://github.com/jeiel85/breath-space-android",
+   "homepage": "https://jeiel85.github.io/breath-space-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T08:41:01Z",
+   "pushedAt": "2027-01-01T02:27:14Z",
+   "archived": false,
+   "sizeKb": 40459,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 165858
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 17804
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 15200
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 1930
+    }
+   ],
+   "topics": [
+    "android",
+    "android-app",
+    "breathing-exercises",
+    "calm",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "meditation",
+    "mindfulness",
+    "relaxation",
+    "room-database"
+   ],
+   "releases": 2,
+   "latestRelease": {
+    "tag": "v2.0.0",
+    "date": "2027-01-01T02:46:27Z",
+    "url": "https://github.com/jeiel85/breath-space-android/releases/tag/v2.0.0"
+   },
+   "commits": 30,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/breath-space-android/main/docs/assets/key-visual.png",
+     "alt": "숨 쉴 틈"
+    }
+   ],
+   "excerpt": "깊은 바다의 해파리를 따라 숨을 고르는 안드로이드 앱입니다. 들이마시면 해파리가 부풀고, 내쉬면 오므라듭니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2027-01-01T01:44:02Z",
+   "archived": false,
+   "sizeKb": 22968,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1205882
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "portfolio",
+    "github-pages",
+    "indie-developer",
+    "static-site"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 217,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "veritas-bible-android",
@@ -283,44 +1442,6 @@
    "excerpt": "안드로이드 폰에 상주하면서 Tailscale이 꺼지거나 통신이 안 되면 다시 켜는 앱. 루트·ADB·PC·시즈쿠가 필요 없다. 주로 쓰는 기기는 갤럭시 S24다. Tailscale Inc.와 관계없는 개인 앱이다."
   },
   {
-   "name": "mvp-list",
-   "description": "MVP 봇이 하루 세 번 만드는 작은 웹앱의 목록과 작업량. 완성된 앱은 브라우저에서 바로 열어 볼 수 있습니다",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "https://jeiel85.github.io/mvp-list/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2026-12-31T21:14:49Z",
-   "archived": false,
-   "sizeKb": 2677,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 14055
-    }
-   ],
-   "topics": [
-    "ai-agent",
-    "ai-generated",
-    "automation",
-    "claude",
-    "demos",
-    "github-pages",
-    "korean",
-    "mvp",
-    "web-apps"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 71,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2027-01-01 06:14 KST"
-  },
-  {
    "name": "zephyr-sky-android",
    "description": "Zephyr Sky는 Open-Meteo 기반의 미니멀 Android 날씨 앱입니다.",
    "url": "https://github.com/jeiel85/zephyr-sky-android",
@@ -386,145 +1507,6 @@
     }
    ],
    "excerpt": "Zephyr Sky는 화면 전체가 그 순간의 하늘인 Android 날씨 앱입니다. 해와 달의 높이, 구름의 두께, 비와 눈의 세기, 바람, 미세먼지, 쌓인 눈까지 예보대로 그려지고, 손가락으로 밀면 어제부터 열흘 뒤까지 시간이 흐릅니다. 광고와 계정, 분석 도구가 없습니다."
-  },
-  {
-   "name": "badasugi",
-   "description": "🎙️ 말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱 · Rust + Tauri · whisper.cpp 로컬 AI / Groq·OpenAI API · 화자 분리 · AI 회의록 요약",
-   "url": "https://github.com/jeiel85/badasugi",
-   "homepage": "https://jeiel85.github.io/badasugi/",
-   "stars": 1,
-   "forks": 0,
-   "createdAt": "2026-11-12T09:49:33Z",
-   "pushedAt": "2026-12-31T16:59:02Z",
-   "archived": false,
-   "sizeKb": 24010,
-   "license": "MIT",
-   "primaryLanguage": "Rust",
-   "languages": [
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 1507165
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 466322
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 318834
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 92072
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 67151
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 29999
-    },
-    {
-     "name": "C++",
-     "color": "#f34b7d",
-     "bytes": 6302
-    },
-    {
-     "name": "CMake",
-     "color": "#DA3434",
-     "bytes": 1322
-    }
-   ],
-   "topics": [
-    "dictation",
-    "korean",
-    "meeting-notes",
-    "onnx",
-    "rust",
-    "silero-vad",
-    "speaker-diarization",
-    "speech-to-text",
-    "stt",
-    "tauri",
-    "transcription",
-    "tray-app",
-    "whisper",
-    "whisper-cpp",
-    "windows"
-   ],
-   "releases": 75,
-   "latestRelease": {
-    "tag": "v0.9.12",
-    "date": "2026-12-31T16:59:20Z",
-    "url": "https://github.com/jeiel85/badasugi/releases/tag/v0.9.12"
-   },
-   "commits": 117,
-   "workflows": 0,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-dark.png",
-     "alt": "받아쓰기 화면 (어두운 테마)"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/badasugi/main/docs/assets/screenshot-light.png",
-     "alt": "받아쓰기 화면 (밝은 테마)"
-    }
-   ],
-   "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2026-12-31T16:40:34Z",
-   "archived": false,
-   "sizeKb": 22826,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1205835
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "portfolio",
-    "github-pages",
-    "indie-developer",
-    "static-site"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 216,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "claude-usage-tray-windows",
@@ -599,150 +1581,6 @@
     }
    ],
    "excerpt": "Windows 시스템 트레이에서 Claude, Codex(ChatGPT), OpenCode, Antigravity AI 사용량과 날씨 알림을 함께 확인하는 통합 모니터링 앱입니다."
-  },
-  {
-   "name": "homebase",
-   "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
-   "url": "https://github.com/jeiel85/homebase",
-   "homepage": "https://jeiel85.github.io/homebase/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-07-07T05:48:11Z",
-   "pushedAt": "2026-12-31T15:36:49Z",
-   "archived": false,
-   "sizeKb": 8288,
-   "license": "MIT",
-   "primaryLanguage": "C#",
-   "languages": [
-    {
-     "name": "C#",
-     "color": "#7355dd",
-     "bytes": 3105792
-    },
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1519960
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 89925
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 51735
-    },
-    {
-     "name": "Inno Setup",
-     "color": "#264b99",
-     "bytes": 4664
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 2026
-    }
-   ],
-   "topics": [
-    "bot",
-    "csharp",
-    "dotnet",
-    "monitoring",
-    "pc-monitoring",
-    "sqlite",
-    "telegram",
-    "windows",
-    "windows-service",
-    "wpf",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "push-notifications",
-    "tailscale",
-    "unifiedpush"
-   ],
-   "releases": 126,
-   "latestRelease": {
-    "tag": "v0.79.0",
-    "date": "2026-12-31T16:03:00Z",
-    "url": "https://github.com/jeiel85/homebase/releases/tag/v0.79.0"
-   },
-   "commits": 313,
-   "workflows": 6,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/homebase/main/docs/assets/og.png",
-     "alt": "Homebase — 집을 비워도, PC의 불빛이 보입니다"
-    }
-   ],
-   "excerpt": "Claude Code·Codex 세션이 입력을 기다리거나 일을 마치면 휴대폰이 알려 주고, Claude Code의 권한 요청은 알림에서 바로 허용·거부합니다. 인터넷에 포트를 열지 않습니다. 휴대폰 앱은 같은 LAN(TLS)이나 Tailscale로 PC에 직접 연결하고, 푸시는 outbound HTTPS입니다. Telegram 봇은 선택해서 쓰는 대체 채널입니다."
-  },
-  {
-   "name": "breath-space-android",
-   "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
-   "url": "https://github.com/jeiel85/breath-space-android",
-   "homepage": "https://jeiel85.github.io/breath-space-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T08:41:01Z",
-   "pushedAt": "2026-12-31T12:13:56Z",
-   "archived": false,
-   "sizeKb": 40452,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 165858
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "GLSL",
-     "color": "#5686a5",
-     "bytes": 15200
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 1930
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "breathing-exercises",
-    "calm",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "meditation",
-    "mindfulness",
-    "relaxation",
-    "room-database"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.0.0",
-    "date": "2026-06-19T02:25:35Z",
-    "url": "https://github.com/jeiel85/breath-space-android/releases/tag/v1.0.0"
-   },
-   "commits": 28,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/breath-space-android/main/docs/assets/key-visual.png",
-     "alt": "숨 쉴 틈"
-    }
-   ],
-   "excerpt": "깊은 바다의 해파리를 따라 숨을 고르는 안드로이드 앱입니다. 들이마시면 해파리가 부풀고, 내쉬면 오므라듭니다."
   },
   {
    "name": "daddy-heart-journal",
@@ -969,33 +1807,6 @@
     }
    ],
    "excerpt": "카드를 쓰면 알림을 읽어 저절로 적고, 다음 용돈까지 오늘 얼마를 쓸 수 있는지 보여 주는 안드로이드 용돈 장부입니다. 기록은 휴대폰 안에만 저장되고, 앱에는 인터넷 권한이 없습니다."
-  },
-  {
-   "name": "jeiel85",
-   "description": "EL Studio(jeiel85) GitHub 프로필 README",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2026-12-31T03:43:29Z",
-   "archived": false,
-   "sizeKb": 61,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [
-    "github-profile",
-    "portfolio",
-    "profile-readme",
-    "el-studio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
   },
   {
    "name": "daddy-gift-tracker",
@@ -2582,98 +3393,6 @@
    "excerpt": "Windows 트레이에 상주하면서 내 Cloudflare 계정의 Workers 상태를 보여 주는 가벼운 데스크톱 앱입니다. 웹 대시보드에서 보던 주요 정보를 한 창에 정리해 보여 줍니다."
   },
   {
-   "name": "lumina-daily-android",
-   "description": "Lumina Daily: 하루 한 장, 종이에 눌러 찍은 문장 하나를 펼치는 Android 앱. 빛을 끌면 글자의 요철이 드러납니다. 저작권이 끝난 책의 문장, 4개 언어 · Kotlin",
-   "url": "https://github.com/jeiel85/lumina-daily-android",
-   "homepage": "https://jeiel85.github.io/lumina-daily-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-03-31T01:40:34Z",
-   "pushedAt": "2026-12-30T01:10:35Z",
-   "archived": false,
-   "sizeKb": 81876,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 73106
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 11546
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 10569
-    },
-    {
-     "name": "GLSL",
-     "color": "#5686a5",
-     "bytes": 4367
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 3991
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 3976
-    }
-   ],
-   "topics": [
-    "android",
-    "daily-quotes",
-    "firebase",
-    "korean",
-    "quotes",
-    "android-widget",
-    "glsl",
-    "kotlin",
-    "literature",
-    "opengl-es",
-    "public-domain",
-    "typography"
-   ],
-   "releases": 38,
-   "latestRelease": {
-    "tag": "v1.4.4",
-    "date": "2026-06-15T01:10:51Z",
-    "url": "https://github.com/jeiel85/lumina-daily-android/releases/tag/v1.4.4"
-   },
-   "commits": 217,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumina-daily-android/main/store-screenshots/2.0/ko-feature.png",
-     "alt": "하루 한 장"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumina-daily-android/main/store-screenshots/2.0/ko-1.png",
-     "alt": "오늘의 장"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumina-daily-android/main/store-screenshots/2.0/ko-2.png",
-     "alt": "빛을 끌어 자국이 드러난 문장"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/lumina-daily-android/main/store-screenshots/2.0/ko-5.png",
-     "alt": "지난 장 목록"
-    }
-   ],
-   "excerpt": "하루 한 장, 종이에 눌러 찍은 문장 하나를 펼치는 Android 앱입니다. 손가락으로 빛을 끌면 글자의 요철이 드러나고, 창으로 드는 빛은 실제 시각을 따라 바뀝니다."
-  },
-  {
    "name": "morning-briefing",
    "description": "잠든 사이 (zam-dun): 밤사이 뉴스를 모아 AI로 요약하고 아침에 웹 푸시로 보내는 3분 브리핑. 직접 배포해 쓰는 Next.js 앱",
    "url": "https://github.com/jeiel85/morning-briefing",
@@ -2735,58 +3454,6 @@
     }
    ],
    "excerpt": "잠든 사이, 세상은 움직입니다. 밤사이 뉴스를 당신의 소스에서 모아 AI로 요약하고, 아침에 웹 푸시로 3분짜리 브리핑을 전달합니다."
-  },
-  {
-   "name": "pangnova",
-   "description": "팡노바 (Pangnova): 떠다니는 공이 모이는 순간 한 번 눌러 연쇄로 터뜨리는 세로형 원터치 아케이드 게임. 광고·계정·네트워크 없이 오프라인. 한 번 터치 연쇄 폭발 게임, Android · JavaScript · WebGL2 · Capacitor",
-   "url": "https://github.com/jeiel85/pangnova",
-   "homepage": "https://jeiel85.github.io/pangnova/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-23T13:04:35Z",
-   "pushedAt": "2026-12-30T01:04:53Z",
-   "archived": false,
-   "sizeKb": 83265,
-   "license": "NOASSERTION",
-   "primaryLanguage": "JavaScript",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 141123
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 9861
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1249
-    },
-    {
-     "name": "Java",
-     "color": "#b07219",
-     "bytes": 1020
-    }
-   ],
-   "topics": [
-    "android",
-    "arcade-game",
-    "capacitor",
-    "chain-reaction",
-    "javascript",
-    "korean",
-    "one-touch",
-    "webgl2"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 16,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "무작위로 떠다니는 공이 모이는 순간을 노려 터뜨리는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
   },
   {
    "name": "silmungchi",
@@ -5774,80 +6441,6 @@
    "excerpt": "정전된 작은 마을. 낮에는 골목을 뒤져 퓨즈를 모으고, 밤에는 손전등과 가로등 불빛에 기대 어둠 속 그늘이를 버틴다. 꺼진 배전함에 하나씩 퓨즈를 끼워 마을 전체에 다시 불을 밝히는 아이소메트릭 생존 게임입니다. 그날 밤 세상의 불이 꺼진 뒤, 할머니의 무전과 마을에 남은 생존자들의 기록을 따라가면 어둠이 어디서 시작됐는지와 마지막으로 켜야 할 불이 드러납니다."
   },
   {
-   "name": "dockmode-android",
-   "description": "DockMode: 충전 거치대에 올려 둔 폰과 태블릿을 시계·위젯·사진 액자로 바꾸는 Android 앱. 어두우면 붉은 야간 화면으로 · Kotlin · Jetpack Compose",
-   "url": "https://github.com/jeiel85/dockmode-android",
-   "homepage": "https://jeiel85.github.io/dockmode-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-22T07:01:23Z",
-   "pushedAt": "2026-12-28T08:45:17Z",
-   "archived": false,
-   "sizeKb": 12167,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 279059
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 6652
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 4231
-    }
-   ],
-   "topics": [
-    "android",
-    "calendar",
-    "clock",
-    "dreamservice",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "standby",
-    "dock",
-    "photo-frame",
-    "screensaver",
-    "smart-display",
-    "widgets"
-   ],
-   "releases": 6,
-   "latestRelease": {
-    "tag": "v2.0.0",
-    "date": "2026-12-28T08:17:04Z",
-    "url": "https://github.com/jeiel85/dockmode-android/releases/tag/v2.0.0"
-   },
-   "commits": 63,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/clock-bold.png",
-     "alt": "볼드 시계"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/clock-sky.png",
-     "alt": "하늘 시계"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/widgets.png",
-     "alt": "아날로그 시계와 달력 위젯"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/dockmode-android/main/docs/screenshots/night.png",
-     "alt": "붉은 야간 화면"
-    }
-   ],
-   "excerpt": "Android 충전 거치대용 시계·위젯·사진 액자 앱입니다."
-  },
-  {
    "name": "briodo-android",
    "description": "AI와 Google 캘린더가 손잡은 가장 빠른 할 일 앱 · Smart AI-powered todo manager for Android · Do it with brio.",
    "url": "https://github.com/jeiel85/briodo-android",
@@ -6185,61 +6778,6 @@
    "excerpt": "이 저장소의 실제 제품 구현은 Android 네이티브 앱입니다 — Kotlin + Jetpack Compose, 소스는 app/, 빌드는 Gradle. 현재 버전은 v1.1.1 (vc14) 이고, Play Console 비공개 테스트(alpha) 트랙으로 배포합니다."
   },
   {
-   "name": "wild-haven-idle-android",
-   "description": "Wild Haven Idle은 야생동물 보호구역을 복원하고 구조 동물의 회복을 지원하는 로컬 우선 Android 방치형 시뮬레이션입니다.",
-   "url": "https://github.com/jeiel85/wild-haven-idle-android",
-   "homepage": "https://jeiel85.github.io/wild-haven-idle-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-13T01:42:45Z",
-   "pushedAt": "2026-12-28T01:34:04Z",
-   "archived": false,
-   "sizeKb": 49159,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 217636
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 7040
-    }
-   ],
-   "topics": [
-    "android",
-    "android-app",
-    "datastore",
-    "github-pages",
-    "gradle",
-    "idle-game",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "material3",
-    "play-store",
-    "wildlife"
-   ],
-   "releases": 13,
-   "latestRelease": {
-    "tag": "v0.8.0",
-    "date": "2026-12-27T11:17:16Z",
-    "url": "https://github.com/jeiel85/wild-haven-idle-android/releases/tag/v0.8.0"
-   },
-   "commits": 74,
-   "workflows": 3,
-   "images": [],
-   "excerpt": "숲속 보호구역을 복원하고, 다친 야생동물을 돌보는 방치형 힐링 게임"
-  },
-  {
    "name": "drift-duel",
    "description": "📱🏎️ 브라우저에서 바로 하는 3D 드리프트 레이싱 1:1 대결 — Mobile-friendly 3D drift racing duel built with Three.js. Drift to charge nitro and beat the AI rival.",
    "url": "https://github.com/jeiel85/drift-duel",
@@ -6317,62 +6855,6 @@
    "excerpt": "폰에서 바로 하는 3D 드리프트 레이싱 1:1 대결 게임. 모바일 우선으로 설계했고, 브라우저·홈 화면 설치(PWA)·Android 앱(APK)으로 실행돼요. 엄지 두 개로 코너에서 미끄러지며 니트로를 모으고, AI 라이벌을 꺾으세요."
   },
   {
-   "name": "stargaze-explorer-android",
-   "description": "별자리 탐험: 별자리 그림 지도와 도감, 구름량으로 보는 오늘 밤 관측 안내, 유성우 알림, 사진 관측 일기를 묶은 Android 앱. 기록은 기기에만 저장 · Kotlin",
-   "url": "https://github.com/jeiel85/stargaze-explorer-android",
-   "homepage": "https://jeiel85.github.io/stargaze-explorer-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-27T01:27:00Z",
-   "pushedAt": "2026-12-25T21:28:29Z",
-   "archived": false,
-   "sizeKb": 24914,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 231012
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 10858
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 5222
-    }
-   ],
-   "topics": [
-    "android",
-    "astronomy",
-    "constellation",
-    "jetpack-compose",
-    "kotlin",
-    "stargazing",
-    "camerax",
-    "korean",
-    "local-first",
-    "meteor-shower",
-    "open-meteo",
-    "room",
-    "workmanager"
-   ],
-   "releases": 1,
-   "latestRelease": {
-    "tag": "v1.1",
-    "date": "2026-06-19T02:27:23Z",
-    "url": "https://github.com/jeiel85/stargaze-explorer-android/releases/tag/v1.1"
-   },
-   "commits": 17,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "별자리 그림 지도, 구름량 기반 관측 안내, 별자리 도감, 사진 관측 일기를 묶은 Android 별자리 앱입니다. 계정이나 서버 없이 기록을 기기에만 저장하고, 날씨는 Open-Meteo에서 받아 옵니다. 화면 문구는 한국어만 제공합니다."
-  },
-  {
    "name": "clear-pdf-local",
    "description": "Fast, private, and lightweight offline PDF reader & document scanner. Built with Kotlin and Jetpack Compose.",
    "url": "https://github.com/jeiel85/clear-pdf-local",
@@ -6421,86 +6903,6 @@
     }
    ],
    "excerpt": "open-local-scan — 유료 스캐너(vFlat 등)의 프리미엄 기능을, 오픈소스로 그리고 100% 오프라인으로."
-  },
-  {
-   "name": "flux-hourglass-android",
-   "description": "Ultra-minimalist particle-physics hourglass timer for Android. Real sand falls and slumps under the device's own gravity. Black-and-white, no network, no analytics, no ads.",
-   "url": "https://github.com/jeiel85/flux-hourglass-android",
-   "homepage": "https://jeiel85.github.io/flux-hourglass-android/",
-   "stars": 17,
-   "forks": 2,
-   "createdAt": "2026-05-27T08:36:10Z",
-   "pushedAt": "2026-12-23T00:08:40Z",
-   "archived": false,
-   "sizeKb": 15923,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 143348
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 30127
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 18830
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 16058
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 3079
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 2489
-    }
-   ],
-   "topics": [
-    "accelerometer",
-    "android",
-    "android-app",
-    "canvas",
-    "compose",
-    "focus-timer",
-    "hourglass",
-    "jetpack-compose",
-    "kotlin",
-    "meditation-app",
-    "minimalism",
-    "no-tracking",
-    "open-source",
-    "particle-physics",
-    "pomodoro",
-    "privacy-friendly",
-    "timer"
-   ],
-   "releases": 12,
-   "latestRelease": {
-    "tag": "v1.11.0",
-    "date": "2026-12-07T05:14:50Z",
-    "url": "https://github.com/jeiel85/flux-hourglass-android/releases/tag/v1.11.0"
-   },
-   "commits": 36,
-   "workflows": 4,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/flux-hourglass-android/main/docs/assets/setup.png",
-     "alt": "Flux Hourglass setup screen"
-    }
-   ],
-   "excerpt": "An ultra-minimalist particle-physics hourglass timer — for Android and the web. Pure black-and-white, no analytics, no ads."
   },
   {
    "name": "pulpit-ink-desktop",
@@ -6696,212 +7098,6 @@
    "excerpt": "Windows 트레이에 상주하면서 내 OCI(Oracle Cloud Infrastructure) 계정의 Compute 인스턴스 상태를 보여 주는 가벼운 데스크톱 앱입니다."
   },
   {
-   "name": "doran",
-   "description": "둥지 — 가족 공동 가계부. 카드·은행 알림이 오면 바로 장부에, 배우자 폰에는 \"남편이 현대카드로 12,300원 썼어요\" 알림. 부모님 카드 알림도 사람별로 합산, 달력·통계·자산·예산. Android, 종단 암호화(Cloudflare Worker + FCM)",
-   "url": "https://github.com/jeiel85/doran",
-   "homepage": "https://jeiel85.github.io/doran/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-17T11:37:58Z",
-   "pushedAt": "2026-12-10T07:19:22Z",
-   "archived": false,
-   "sizeKb": 20010,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1378123
-    },
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 168375
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 85522
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 15814
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 15646
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 15158
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 464
-    }
-   ],
-   "topics": [
-    "android",
-    "budget",
-    "cloudflare-workers",
-    "family",
-    "jetpack-compose",
-    "kotlin",
-    "cloudflare-d1",
-    "end-to-end-encryption",
-    "expense-tracker",
-    "family-sharing",
-    "firebase-cloud-messaging",
-    "household-budget",
-    "korean",
-    "notification-listener",
-    "personal-finance",
-    "privacy",
-    "qr-code",
-    "self-update",
-    "sms-parser"
-   ],
-   "releases": 28,
-   "latestRelease": {
-    "tag": "v0.3.25",
-    "date": "2026-12-10T07:19:23Z",
-    "url": "https://github.com/jeiel85/doran/releases/tag/v0.3.25"
-   },
-   "commits": 125,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/home.webp",
-     "alt": "홈"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/calendar.webp",
-     "alt": "달력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/stats.webp",
-     "alt": "통계"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/assets.webp",
-     "alt": "자산"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/entry.webp",
-     "alt": "입력"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/doran/main/docs/assets/screens/onboarding.webp",
-     "alt": "시작"
-    }
-   ],
-   "excerpt": "카드 알림이 오면 바로 장부에, 가족 모두의 폰에. 부부가 같은 장부를 실시간으로 쓰고, 부모님 카드 알림도 사람별로 받아 합계에 더하는 가족용 Android 가계부."
-  },
-  {
-   "name": "find-my-wife-phone",
-   "description": "포너디 — “폰 어디?” 소파 밑 폰도 버튼 한 번에. 무음·방해 금지여도 울리고, 찾으면 원래대로. 받는 사람이 거절할 수 있는 가족용 Android 앱 (E2E 암호화, Cloudflare Worker + FCM)",
-   "url": "https://github.com/jeiel85/find-my-wife-phone",
-   "homepage": "https://jeiel85.github.io/find-my-wife-phone/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-11-15T06:18:39Z",
-   "pushedAt": "2026-12-10T06:52:12Z",
-   "archived": false,
-   "sizeKb": 5131,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 413940
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 43162
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 31021
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 17804
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 11573
-    }
-   ],
-   "topics": [
-    "android",
-    "cloudflare-workers",
-    "do-not-disturb",
-    "end-to-end-encryption",
-    "family",
-    "find-my-phone",
-    "firebase-cloud-messaging",
-    "jetpack-compose",
-    "korean",
-    "kotlin",
-    "privacy",
-    "qr-code"
-   ],
-   "releases": 16,
-   "latestRelease": {
-    "tag": "v0.6.1",
-    "date": "2026-12-10T06:52:12Z",
-    "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v0.6.1"
-   },
-   "commits": 82,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/home.webp",
-     "alt": "홈: 울리기 버튼"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/ringing.webp",
-     "alt": "단계별 진행 상황"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/countdown.webp",
-     "alt": "10초 거절 창"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/found-me.webp",
-     "alt": "여기 있어요"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/map.webp",
-     "alt": "위치 지도"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/history.webp",
-     "alt": "기록"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/empty.webp",
-     "alt": "처음 화면"
-    }
-   ],
-   "excerpt": "“폰 어디?” — 소파 밑에 있어도, 버튼 한 번이면 울려요. 무음·방해 금지여도 크게 울리고, 찾으면 소리 설정이 원래대로 돌아가는 가족용 Android 앱."
-  },
-  {
    "name": "rclick-monitor",
    "description": "노트북 우클릭이 혼자 눌린 채 멈추는 순간을 잡아 알려 주는 Windows 감시 도구",
    "url": "https://github.com/jeiel85/rclick-monitor",
@@ -6939,80 +7135,6 @@
    "workflows": 0,
    "images": [],
    "excerpt": "노트북에서 마우스 우클릭이 저절로 눌린 채 멈추는 증상이 있을 때, 그 순간을 잡아내 알려 주는 Windows용 작은 감시 도구입니다. 원인이 무선 마우스인지 터치패드인지 가리는 데 씁니다."
-  },
-  {
-   "name": "caduceus-android",
-   "description": "Unofficial Android client for self-hosted Hermes Agent — streaming chat, approvals, cron automations and a built-in SSH tunnel. Kotlin + Jetpack Compose.",
-   "url": "https://github.com/jeiel85/caduceus-android",
-   "homepage": "https://jeiel85.github.io/caduceus-android/",
-   "stars": 3,
-   "forks": 0,
-   "createdAt": "2026-11-27T16:45:30Z",
-   "pushedAt": "2026-12-07T01:08:55Z",
-   "archived": false,
-   "sizeKb": 14009,
-   "license": "MIT",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 1059743
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 106500
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1660
-    }
-   ],
-   "topics": [
-    "agent-console",
-    "ai-agent",
-    "android",
-    "android-app",
-    "hermes-agent",
-    "jetpack-compose",
-    "kotlin",
-    "llm",
-    "material3",
-    "mobile-client",
-    "nous-research",
-    "self-hosted",
-    "ssh-tunnel",
-    "tailscale"
-   ],
-   "releases": 39,
-   "latestRelease": {
-    "tag": "v0.19.1",
-    "date": "2026-12-07T01:04:14Z",
-    "url": "https://github.com/jeiel85/caduceus-android/releases/tag/v0.19.1"
-   },
-   "commits": 105,
-   "workflows": 1,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/home.png",
-     "alt": "Home"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/chat.png",
-     "alt": "Chat"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/approval.png",
-     "alt": "Approval"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/caduceus-android/main/docs/assets/screens/automations.png",
-     "alt": "Automations"
-    }
-   ],
-   "excerpt": "Chat with your agents, approve risky commands, and keep an eye on automations — from your phone."
   },
   {
    "name": "media-trace",
@@ -7540,7 +7662,7 @@
    "description": "Port of the 1995 MS-DOS game Mine Bombers 3.11 to modern systems: a Rust/SDL2 native engine and a browser edition. Code: MIT OR Apache-2.0. Bring your own copy of the game files.",
    "url": "https://github.com/jeiel85/minebombers-reloaded",
    "homepage": "https://jeiel85.github.io/minebombers-reloaded/",
-   "stars": 1,
+   "stars": 2,
    "forks": 0,
    "createdAt": "2026-09-20T07:44:52Z",
    "pushedAt": "2026-12-03T07:35:40Z",
@@ -9129,70 +9251,6 @@
     }
    ],
    "excerpt": "위에서 내려다본 농장 지도로 작물 · 가축 · 물주기 · 수확 · 재고를 관리하는 Flutter 앱"
-  },
-  {
-   "name": "bebecup-android",
-   "description": "베베컵 · Bebecup — 직접 고른 아기 사진으로 만드는 가족 사진 월드컵 Android 앱",
-   "url": "https://github.com/jeiel85/bebecup-android",
-   "homepage": "https://jeiel85.github.io/bebecup-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-23T04:55:14Z",
-   "pushedAt": "2026-12-02T23:57:08Z",
-   "archived": false,
-   "sizeKb": 13299,
-   "license": null,
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 650042
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 42597
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "bytes": 6640
-    }
-   ],
-   "topics": [
-    "android",
-    "baby",
-    "family",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "on-device",
-    "parenting",
-    "photo",
-    "privacy-friendly",
-    "room",
-    "tournament"
-   ],
-   "releases": 12,
-   "latestRelease": {
-    "tag": "v0.13.0",
-    "date": "2026-11-23T09:23:37Z",
-    "url": "https://github.com/jeiel85/bebecup-android/releases/tag/v0.13.0"
-   },
-   "commits": 77,
-   "workflows": 3,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/bebecup-android/main/fastlane/metadata/android/ko-KR/images/phoneScreenshots/1_home.png",
-     "alt": "홈 화면"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/bebecup-android/main/fastlane/metadata/android/ko-KR/images/phoneScreenshots/2_hall_of_fame.png",
-     "alt": "명예의 전당"
-    }
-   ],
-   "excerpt": "직접 고른 아기 사진으로 만드는 가족 사진 월드컵 A family photo tournament made from baby photos you choose."
   },
   {
    "name": "powder-line",
@@ -14182,7 +14240,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 17308,
+  "total": 17461,
   "days": [
    {
     "date": "2025-12-28",
@@ -15662,7 +15720,11 @@
    },
    {
     "date": "2027-01-01",
-    "count": 44
+    "count": 164
+   },
+   {
+    "date": "2027-01-02",
+    "count": 33
    }
   ]
  }
