@@ -34,6 +34,16 @@ const readJson = file => JSON.parse(fs.readFileSync(file, 'utf-8'));
 const writeJson = (file, data) => fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n', 'utf-8');
 const git = (...args) => execFileSync('git', ['-C', ROOT, ...args], { encoding: 'utf-8' }).trim();
 
+// Play answers bursts of requests with 429 or 503 for a while; wait and retry.
+async function withRetry(request, delaysMs = [2000, 5000, 12000]) {
+  for (const delay of delaysMs) {
+    const res = await request();
+    if (res.status !== 429 && res.status < 500) return res;
+    await new Promise(resolve => setTimeout(resolve, delay));
+  }
+  return request();
+}
+
 // ─── Play API ────────────────────────────────────────
 async function getToken() {
   if (!fs.existsSync(KEY_FILE)) throw new Error(`Play service account key not found: ${KEY_FILE}`);
@@ -55,9 +65,9 @@ async function getToken() {
 // Returns null when the account has no such app (404) or no access to it (403).
 async function readPlayApp(pkg, token) {
   const call = async (method, url, body) => {
-    const res = await fetch(`${API}/${pkg}/edits${url}`, {
+    const res = await withRetry(() => fetch(`${API}/${pkg}/edits${url}`, {
       method, body, headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(30000),
-    });
+    }));
     if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
     const text = await res.text();
     return text ? JSON.parse(text) : {};
@@ -197,7 +207,7 @@ async function main(args) {
   const token = await getToken();
   const results = new Map();
   const queue = [...packages];
-  await Promise.all(Array.from({ length: 8 }, async () => {
+  await Promise.all(Array.from({ length: 6 }, async () => {
     for (let pkg; (pkg = queue.shift());) {
       results.set(pkg, await readPlayApp(pkg, token).catch(error => ({ error })));
     }
@@ -266,4 +276,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { applyStoreData, lockPackage };
+module.exports = { applyStoreData, lockPackage, withRetry };
