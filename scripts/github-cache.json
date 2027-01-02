@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T14:14:43.840Z",
+ "fetchedAt": "2027-01-02T14:26:04.487Z",
  "repos": [
   {
    "name": "jeiel85.github.io",
@@ -9,7 +9,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2027-01-02T14:14:31Z",
+   "pushedAt": "2027-01-02T14:25:51Z",
    "archived": false,
    "sizeKb": 23118,
    "license": null,
@@ -43,7 +43,7 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 225,
+   "commits": 227,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
@@ -56,7 +56,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-15T06:18:39Z",
-   "pushedAt": "2027-01-02T14:05:23Z",
+   "pushedAt": "2027-01-02T14:19:08Z",
    "archived": false,
    "sizeKb": 18466,
    "license": "MIT",
@@ -113,16 +113,16 @@
     "date": "2027-01-02T00:47:09Z",
     "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v1.1.0"
    },
-   "commits": 101,
+   "commits": 104,
    "workflows": 3,
    "images": [
     {
      "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/design/hero-states.jpg",
-     "alt": "찾는 폰의 네 순간(보냄, 확인 10초, 울리는 중, 찾음)과 찾아지는 폰의 두 순간(거절할 수 있는 10초, 울리는 중)"
+     "alt": "찾는 폰의 세 순간(평소, 울리는 중, 찾음)과 찾아지는 폰의 두 순간(거절할 수 있는 10초, 울리는 중)"
     },
     {
      "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/home.webp",
-     "alt": "벨이 있는 첫 화면"
+     "alt": "둥근 울리기 단추가 있는 첫 화면"
     },
     {
      "url": "https://raw.githubusercontent.com/jeiel85/find-my-wife-phone/main/docs/assets/screens/ringing.webp",
@@ -137,7 +137,7 @@
      "alt": "찾았어요 단추가 있는 울림 화면"
     }
    ],
-   "excerpt": "벨을 누르면 가족 폰이 울리는 Android 앱입니다. 무음이어도 울리고, 찾으면 소리 설정은 원래대로 돌아갑니다."
+   "excerpt": "한 번 누르면 가족 폰이 울리는 Android 앱입니다. 무음이어도 울리고, 찾으면 소리 설정은 원래대로 돌아갑니다."
   },
   {
    "name": "markleaf-android",
@@ -14256,7 +14256,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 17479,
+  "total": 17483,
   "days": [
    {
     "date": "2025-12-28",
@@ -15740,7 +15740,7 @@
    },
    {
     "date": "2027-01-02",
-    "count": 51
+    "count": 55
    }
   ]
  }
