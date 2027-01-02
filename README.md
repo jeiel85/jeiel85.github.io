@@ -39,7 +39,7 @@ Google Play 스토어 페이지 ┘        │                 └─▶ ko/inde
 - **GitHub (`scripts/github.js`)**: GraphQL 한 번의 페이지네이션으로 공개·비포크 레포 전체의 언어, 토픽, ★, 커밋 수, 릴리스, `.github/workflows` 개수, README 이미지(배지·로고·SVG 제외)와 첫 문단을 가져오고, 기여 캘린더를 따로 가져옵니다. **토큰이 필요합니다**(`GITHUB_TOKEN` 또는 `GH_TOKEN`).
 - **Google Play**: 출시된 앱은 스토어 페이지에서 아이콘·요약·스크린샷·다운로드 수를 읽습니다. 비공개 테스트 앱은 스토어에 공개 페이지가 생기면 자동으로 `production`으로 승격됩니다.
 - **Play 새 앱 발견**: 빌드마다 [개발자 페이지](https://play.google.com/store/apps/dev?id=6375329746023339599)의 출시 앱 목록을 읽습니다. `apps.json`에 없는 앱은 `production`으로 추가하고(이름은 스토어 제목, 아이콘은 `icons/<패키지>.png`로 내려받음), 목록에 있는데 `closed_testing`·`github_only`인 앱은 `production`으로 올립니다. 추가된 앱에는 `githubUrl`이 없으므로 Actions 실행 요약의 경고(`New Play app added`)를 보고 `githubUrl`을 적고 `LOCKED_ANDROID_PACKAGES`에 등록합니다. 비공개 테스트 앱은 공개 목록에 없어 직접 추가해야 합니다. 개발자 페이지를 못 읽으면 경고만 남기고 발견 단계를 건너뜁니다.
-- **비공개 테스트 앱은 자동으로 갱신되지 않습니다**: 새 비공개 테스트 앱을 올리거나 이름·간단한 설명·아이콘·스크린샷을 바꾸면 `apps.json`의 해당 항목과 `icons/<패키지>.png`를 함께 고칩니다. 출시된 앱은 스토어 아이콘이 바뀌면 빌드가 새로 내려받습니다.
+- **비공개 테스트 앱은 매일 빌드로 갱신되지 않습니다**: 공개 페이지가 없어서입니다. 새 앱을 비공개 테스트에 올리거나 이름·간단한 설명·아이콘·스크린샷을 바꾸면 PC에서 아래 [Play 정보로 맞추기](#play-정보로-맞추기)를 실행합니다. 출시된 앱은 스토어 아이콘이 바뀌면 빌드가 새로 내려받습니다.
 - **비공개 테스트 설치 경로**: 비공개 테스트 앱마다 참여 링크(`https://play.google.com/apps/testing/<패키지>`)와 스토어 링크를 붙입니다. 방문자는 `developer.testerGroup` 그룹에 가입해야 참여할 수 있으므로, Play Console에서 각 비공개 테스트 트랙의 테스터를 **Google 그룹스 → 이 그룹**으로 지정해 두어야 합니다(이메일 목록 방식이면 초대받은 사람만 설치 가능).
 - **이미지 확인 (`scripts/images.js`)**: 페이지에 나갈 이미지(README 이미지, 스토어 스크린샷)마다 빌드 때 HEAD 요청을 한 번 보냅니다. 링크가 깨졌거나(4xx, 이미지 대신 HTML) 3MB를 넘는 이미지는 페이지에서 빼고 빌드 로그에 레포와 URL을 남깁니다(Actions 실행 요약에는 경고 한 줄). 확인 자체가 실패하면(네트워크 오류, 시간 초과, 5xx) 이미지를 그대로 둡니다. 캐시에는 걸러지기 전 목록이 남아 있어서, README를 고치면 다음 빌드에 다시 나옵니다.
 - **실패 처리**: GitHub 또는 Play 호출이 실패하면 경고를 남기고 직전 캐시로 빌드합니다. 캐시도 없으면 해당 섹션만 빠집니다. GitHub GraphQL은 한 번에 레포 10개씩 가져오고(25개씩이면 GitHub의 10초 제한에 걸려 502/504가 났음), 게이트웨이 시간 초과는 한 번 다시 시도합니다.
@@ -70,11 +70,28 @@ GITHUB_TOKEN=$(gh auth token) node build.js
 | --- | --- |
 | `scripts/build.js` | 검증 → GitHub·Play 수집 → 모델 조립 → 렌더 |
 | `scripts/github.js` | GitHub GraphQL 수집, README 이미지·발췌 추출, 캐시 |
+| `scripts/sync-play.js` | PC에서만 쓰는 Play 동기화(비공개 테스트 앱 포함) |
 | `scripts/images.js` | 빌드 시 이미지 확인(깨진 링크, 3MB 초과) |
 | `scripts/test/*.test.js` | 단위 테스트(`npm test`) |
 | `scripts/render.js` | 정적 HTML 렌더(스카이라인 SVG 포함). 언어마다 한 번씩 호출 |
 | `scripts/i18n.js` | 화면 문구의 언어별 표(영어 기본, 한국어). `client.js`에도 페이지에 넣어 전달 |
 | `scripts/styles.css`, `scripts/client.js` | 빌드 시 `index.html`에 인라인되는 스타일·스크립트(탐색기, 상세 창, 툴팁) |
+
+## Play 정보로 맞추기
+
+비공개 테스트 앱까지 포함해 `apps.json`과 `icons/`를 Play Console의 지금 내용으로 맞춥니다. Play 서비스 계정 키가 있는 PC에서만 돌아가며, **키는 이 저장소나 GitHub Secrets에 올리지 않습니다**(앱을 출시할 수 있는 키입니다). Play 쪽은 읽기만 합니다.
+
+```bash
+cd scripts
+node sync-play.js --check   # 무엇이 바뀔지만 보기
+node sync-play.js           # 파일만 고치기(커밋하지 않음)
+node sync-play.js --push    # 고치고 커밋·푸시까지. 배포는 Actions가 함
+```
+
+- 키는 `%USERPROFILE%\.play\play-service-account.json`에서 읽습니다(`PLAY_SERVICE_ACCOUNT_FILE`로 바꿀 수 있음).
+- 새 앱은 `play-publish` 스킬의 `store-icons.json`에서 찾습니다. 비공개 테스트 트랙에 올라간 앱만 더하고, 공개 레포가 있을 때만 `githubUrl`을 적습니다. 방금 만든 레포는 다음 매일 빌드 뒤에 잡히므로, 경고가 나오면 직접 적습니다.
+- 직접 다듬은 이름과 설명은 그대로 둡니다. 지난번에 본 스토어 글(`scripts/play-sync.json`)에서 **Play 쪽이 바뀌었을 때만** 새 글로 바꿉니다.
+- 같은 앱을 Play에 올리는 중에는 돌리지 않습니다. 임시 편집을 새로 열면 진행 중이던 업로드가 무효가 될 수 있습니다.
 
 ## `apps.json` 관리
 

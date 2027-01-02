@@ -1,0 +1,222 @@
+{
+  "app.briodo": {
+    "title": "BrioDo — Do it with brio.",
+    "summary": "문장으로 적으면 하루 눈금자의 제 시각에 놓이는 할 일 앱입니다.",
+    "icon": "16f874ecf2d639dabbd290405cea7bc0a8e9b2d709789e92981842eff273c04b"
+  },
+  "com.bebecup.app": {
+    "title": "베베컵 - 아기 사진 고르기와 월드컵",
+    "summary": "쌓인 아기 사진에서 베스트를 추리고, 가족이 월드컵으로 한 장을 뽑아 인화까지 이어 줍니다.",
+    "icon": "addad69218535a03876fb604b8b785e2ef192419e3a37ac34cbbfef0b7595542"
+  },
+  "com.flux.hourglass": {
+    "title": "아워 글래스 - Flux Hourglass",
+    "summary": "알갱이 2만 개가 흐르는 유리 모래시계. 남은 모래가 곧 남은 시간입니다. 광고와 인터넷 권한은 없습니다.",
+    "icon": "62b05e9fe2e25c88816c21861c0b4929bcfc8f37177c8bd8d0d9e2b35de8672e"
+  },
+  "com.jeiel.zephyr_sky": {
+    "title": "Zephyr Sky",
+    "summary": "화면이 곧 하늘. 밀면 예보대로 시간이 흐르는 날씨 앱",
+    "icon": "6913a739fa7c3c5c2dbe4f3a9fceb4df8fff3e2a64e4ace961bd1f85f14a5a07"
+  },
+  "com.jeiel85.aiusage": {
+    "title": "AI 사용량",
+    "summary": "PC의 Claude·Codex 사용량과 한도 알림을 휴대폰에서 바로 확인하세요.",
+    "icon": "873a4ed67954a1b53cc6237f1dac280a412e9d1aa490010f5e5508792e8d7541"
+  },
+  "com.jeiel85.alkkagi": {
+    "title": "알까기",
+    "summary": "알을 당겼다 놓아 지우개, 병뚜껑, 자명종을 책상 밖으로 떨어뜨리세요. 한 번에 둘이면 한 번 더. 물건들과 벌이는 알까기.",
+    "icon": "cdb70bfbbea994e18d8de9f5d4057ef17858675143104022b90abc326ce67e71"
+  },
+  "com.jeiel85.badasugi": {
+    "title": "받아쓰기",
+    "summary": "녹음을 글로 받아 적습니다. 휴대폰에서 바로, 또는 내 PC로 보내 처리합니다.",
+    "icon": "01f5d378457af1e57dfbccedeff705a6b0ed2d7b6bceb6b4562f69a8749bb08c"
+  },
+  "com.jeiel85.batterymoa": {
+    "title": "배터리 모아 - 내 기기 배터리 한눈에",
+    "summary": "휴대폰과 태블릿의 배터리를 한 화면에서. 계정도 서버도 없이 기기끼리 직접 주고받습니다.",
+    "icon": "eabf4b25ee18c544a7b557b85d4b17179deff90c29258fe2a1395d30956b11d7"
+  },
+  "com.jeiel85.breathspace": {
+    "title": "숨 쉴 틈 - Breath Space",
+    "summary": "깊은 바다의 해파리를 따라 1분 동안 숨을 고릅니다. 광고와 가입이 없습니다.",
+    "icon": "eb876c7e43948a237c645785a71616bbaf34d3b4e6323c52d44541d99f54bd68"
+  },
+  "com.jeiel85.bungeoppang": {
+    "title": "붕어빵",
+    "summary": "여섯 틀을 손가락으로 쓸어 붓고, 뒤집고, 꺼내세요. 노릇할 때 딱 맞추면 줄 선 손님이 웃습니다. 겨울 골목 붕어빵 장사.",
+    "icon": "e8ed5835648983cfc9fac14cb061c897fbd847dfbfc32f8ba96737983d359b34"
+  },
+  "com.jeiel85.caduceus": {
+    "title": "Caduceus: Agent Console",
+    "summary": "내 서버의 Hermes Agent와 대화하고, 명령을 끝까지 읽고 승인하는 비공식 앱",
+    "icon": "4f19638f426a48cf298a12cbcfc6b5cbd3d55c711b77cad3849c11cf07d299d1"
+  },
+  "com.jeiel85.doran": {
+    "title": "둥지 - 우리 가족 가계부",
+    "summary": "카드 알림이 오면 바로 장부에, 가족 폰에. 이번 달이 그림 한 장으로 보이는 가족 가계부",
+    "icon": "69e868b3d019ac59ea820d6fe41b991e812c4ab67c5e6bc0625554eaf4f43093"
+  },
+  "com.jeiel85.dotori": {
+    "title": "도토리 달리기",
+    "summary": "도토리를 굴려 닥치는 대로 부수세요. 5cm 도토리가 버섯을 지나 도시와 달까지 삼킵니다.",
+    "icon": "8a28f3b3f55b8785bc36610b23f87adbf81c693651fe610ceca78641f5514bae"
+  },
+  "com.jeiel85.dusonnote": {
+    "title": "두손 노트 - 기도 제목 노트",
+    "summary": "기도 제목 하나가 밀 한 포기가 됩니다. 두 손을 모으면 아침 볕이 들고, 응답받은 기도는 밀단이 되어 밭에 섭니다.",
+    "icon": "396ac4a1f3c65e3811f4c3c8c2dc28ee08430753c6a55245306a17f901094f4d"
+  },
+  "com.jeiel85.echofall": {
+    "title": "에코폴 ECHOFALL",
+    "summary": "황혼의 행성에서 위스프를 몰아 비컨 세 기를 깨우고, 코러스의 포위망을 뚫는 3인칭 호버 액션.",
+    "icon": "176e3b90b753ef65eb576fbbb49fa3d9d8a6f712825112258090cce492bfbdfe"
+  },
+  "com.jeiel85.eoreum": {
+    "title": "얼음 깨기",
+    "summary": "빙하의 약한 목을 눈덩이로 끊어 통째로 무너뜨리세요. 얼음 속 유물 18개가 기다립니다.",
+    "icon": "7c1907a3a668a37b0bb883cc788a774977bb4cfe289b2e19ff0143266b41b849"
+  },
+  "com.jeiel85.jangdan": {
+    "title": "장단",
+    "summary": "도깨비가 북에 내려앉는 순간, 덩! 그림자극 속 호랑이가 되어 장구로 도깨비를 날려 보내는 리듬 게임.",
+    "icon": "2d7e38f71f687afe6b168a092a35f4fe24de3682f06ae7c4b13ac3ac710557e4"
+  },
+  "com.jeiel85.lumenhollow": {
+    "title": "Lumen Hollow: 빛으로 버티는 밤",
+    "summary": "정전된 읍내에 다시 불을 켜고, 손전등 하나로 그림자의 밤을 버티는 생존 이야기",
+    "icon": "b4755fc6d51dc1a1913400a40a99bf1a82cc4305053774028945ac18ad6aafdd"
+  },
+  "com.jeiel85.luminadaily": {
+    "title": "Lumina Daily - 하루 한 장의 문장",
+    "summary": "책에서 고른 문장 365편. 하루에 한 장씩 펼치고, 빛을 끌어 눌러 찍은 글자를 봅니다.",
+    "icon": "55509c9baac1beee7531e7dee297ffa336a5074fbe104239c6c83ef39c53516a"
+  },
+  "com.jeiel85.mikki": {
+    "title": "미끼",
+    "summary": "잡은 물고기가 다음 미끼가 됩니다. 전갱이로 시작해 더 큰 놈을 걸고, 줄이 끊어지기 전에 감아올리세요.",
+    "icon": "dfe039a237f0c87fcbfed409df5c367ad111a0a145f90dfbec86806c21de1a22"
+  },
+  "com.jeiel85.nightseedbastion": {
+    "title": "나이트시드 배스천",
+    "summary": "낮에는 성벽에 짓고, 밤에는 벽을 오르는 적을 그어 떨어뜨립니다. 일곱 밤을 지키는 디펜스.",
+    "icon": "52daaf1279b2641eb3cbcac1058a28c92cdecb49b502d21503e16c6c45480c86"
+  },
+  "com.jeiel85.nungil": {
+    "title": "골목 제설차",
+    "summary": "제설차를 끌어 마을 길의 눈을 밀어내요. 쌓이고 흐르는 진짜 눈, 부품 12가지, 터보. 길이 뚫리면 버스가 지나갑니다.",
+    "icon": "57e04d16ce2656cf29d2032fd93cc10c4a982ba961de8c824b4756d49cf28c98"
+  },
+  "com.jeiel85.omok": {
+    "title": "오목",
+    "summary": "다섯을 이으면 돌이 날아가 상대를 때립니다. 재주 있는 돌을 모아 호랑이, 도깨비, 산신령까지 이기는 결투 오목.",
+    "icon": "eeebe7e7d8cb6782e4c7afa1231d53accbae530a2e7bc052438c50b1345d342c"
+  },
+  "com.jeiel85.pangnova": {
+    "title": "팡노바: 한 방 연쇄 폭발",
+    "summary": "떠다니는 공이 모이는 순간을 노려 연쇄 폭발을 일으키는 한 손 게임",
+    "icon": "510f5fc440ce9fdac5bff42423737c3bdfa93afa9c3496a237997badc5d3cd05"
+  },
+  "com.jeiel85.ponerdi": {
+    "title": "포너디",
+    "summary": "벨을 누르면 가족 폰이 울립니다. 무음이어도 들리고, 거절할 수 있고, 모두 기록됩니다",
+    "icon": "56a1da75ae5227cc0ff36135947db3bc4502978feba4a8ae7a16761889d8cf35"
+  },
+  "com.jeiel85.ppopgi": {
+    "title": "인형 뽑기",
+    "summary": "못생긴 펠트 인형을 한 움큼씩 뽑아 올리세요. 무거우면 후드득 떨어집니다. 부품 20가지로 기계를 뜯어고치는 뽑기 게임.",
+    "icon": "557cdbacd3231fcba1796dc67599e959bad1d0bb99f9d16311a2b4bfea411bb5"
+  },
+  "com.jeiel85.retropixelracer": {
+    "title": "Retro Pixel Racer",
+    "summary": "꼴찌로 출발해 앞차의 바람을 타고 백 대를 추월하는 픽셀 레이싱",
+    "icon": "f81a708efc64c1e3f0d5d25374e05050b49f281f7c24a1385b910ea0d853236a"
+  },
+  "com.jeiel85.sodam": {
+    "title": "소담 런처 - 조각보 홈 화면",
+    "summary": "볕 드는 창에 건 모시 조각보가 홈 화면이 됩니다. 우리말 시계, 초성 검색, 인터넷 권한 없음.",
+    "icon": "ef58e31a35667e4e3770874fde514104630f35671a296beba66dbcf4ffdf0bd2"
+  },
+  "com.jeiel85.songi": {
+    "title": "송이송이",
+    "summary": "새총으로 열매를 떨어뜨리고, 상자에서 합쳐 키우세요. 연쇄가 터지면 수박까지 자랍니다.",
+    "icon": "ba7669df475126c9dae9ed95f4fc4778c304065b5521b9685b0156c03527401e"
+  },
+  "com.jeiel85.sseolmae": {
+    "title": "눈썰매",
+    "summary": "눈사태를 탄 설인이 쫓아온다! 손 흔드는 친구들을 태워 길게 잇고, 셋이면 하나로 키우며 산장까지 달아나는 눈썰매.",
+    "icon": "fc3fd65d6cbc850ebda3e91401d04899d94ac59eb296eed29a8d7fd2c393fb83"
+  },
+  "com.jeiel85.tailkeeper": {
+    "title": "테일라이트 - VPN 자동 재연결",
+    "summary": "Tailscale 연결이 끊기면 폰 안에서 스스로 다시 켭니다. 루트도 PC도 필요 없습니다.",
+    "icon": "01d4eb93c4a986a43539d0a4a8cfe4d940be7806d6587e2be7f3f59af1e1f463"
+  },
+  "com.jeiel85.toegeun": {
+    "title": "퇴근열차",
+    "summary": "일하는 동안에도 달리는 밤 열차를 키웁니다. 하루 몇 번, 30초면 충분한 방치형 게임.",
+    "icon": "38f9e6085d2619f344a2a0d5a8bc1c584bba958a8a7ceda9242f5dfc7b3fc1ff"
+  },
+  "com.jeiel85.ttaeppaego": {
+    "title": "때 빼고 광내고",
+    "summary": "꼬질꼬질한 도자기 손님을 쓱쓱 문질러 반짝반짝하게! 물이 식기 전에 때를 벗기고 헹구는 때밀이 액션 게임.",
+    "icon": "2e11656c8233e8c89b3386a5546261eb2c49741d6aece94dd4bfa95cd905382d"
+  },
+  "com.jeiel85.wildhavenidle": {
+    "title": "와일드 헤이븐",
+    "summary": "마른 골짜기를 되살리고, 다친 야생동물을 돌봐 야생으로 돌려보내는 게임입니다.",
+    "icon": "b3109a929b57c078cb04fb1b4ff955f4ae5dfacdb306f81e6444e8712b850396"
+  },
+  "com.jeiel85.wonkadeu": {
+    "title": "원카드",
+    "summary": "차례 없는 원카드! 무늬나 숫자가 같으면 먼저 내리치는 사람이 임자. 2, A, 조커를 받아치고 한 장 남으면 먼저 외치세요.",
+    "icon": "27d6828cfeaf84dd32148bd608c531d821719e6550d7113299a1765a045c9a84"
+  },
+  "com.jeiel85.yutmadang": {
+    "title": "윷마당",
+    "summary": "윷을 던져 말을 몰고 윷판 위에 집을 지으세요. 윷과 모가 터지면 엽전이 쏟아집니다. 업고, 잡고, 불리는 새 윷놀이.",
+    "icon": "bf73bcdb006e069c4ba1ea7aba41a349a6e0e94f71ba95889f8d6da599c83cb3"
+  },
+  "com.markleaf.notes": {
+    "title": "Markleaf — 마크다운 노트앱",
+    "summary": "안드로이드를 위한 조용한 마크다운 노트. 계정·광고·인터넷 권한 모두 없음.",
+    "icon": "f2d25d4324be435f0e1b43b6ac0d6635a8a86358bc9f7fe6757de8a005d3d9ea"
+  },
+  "com.markscene.app": {
+    "title": "MarkScene - 사진 일기",
+    "summary": "사진을 고르면 그날의 지면이 됩니다. 인터넷 권한이 없는 사진 일기.",
+    "icon": "71f73f50d823358089ae74cd108e5464d4ecb8f0278451c54c2534c85166e1d5"
+  },
+  "com.nightseed.survivor": {
+    "title": "잔불의 밤",
+    "summary": "5분 생존 액션. 영웅 5명 중 하나를 골라 몰려드는 밤의 군단을 버텨내세요.",
+    "icon": "9ddcc465f4eb7b0ad83690a4a2d5a362b2e6b47dafd49447d5cc9cef36b108a1"
+  },
+  "com.veritasbible.app": {
+    "title": "Veritas Bible — 오프라인 한영 성경",
+    "summary": "읽은 장마다 창 한 칸이 맑아지는 한국어·영어 성경. 인터넷 없이 읽고 연구합니다.",
+    "icon": "48d14dcba713f848913d094dce0ee1974c8bf29e5fb9757d5c44ec2b29546b85"
+  },
+  "io.github.jeiel85.homebase": {
+    "title": "Homebase",
+    "summary": "Windows PC 여러 대를 휴대폰에서 실시간으로 보고, 경보·알림은 암호화 푸시로 받으세요.",
+    "icon": "546ba44ffd0bde85b4e398dc7b721dc378df8b70db4948dc2deae94b8a68300a"
+  },
+  "io.jeiel85.dockmode": {
+    "title": "DockMode - 거치대 시계 & 일정",
+    "summary": "충전 거치대 위의 시계, 위젯, 사진 액자. 밤에는 붉고 어두운 화면으로 바뀝니다.",
+    "icon": "3f5cdeae8527b09ced7a415bab2fd5a85f131a0d2dd450b93ed0ad2f62c665f1"
+  },
+  "io.pulpit.ink": {
+    "title": "Pulpit Ink — 설교 녹음·필기",
+    "summary": "설교를 녹음하면 이 기기가 받아 적고, 성경 구절과 개요까지 정리합니다.",
+    "icon": "c46fa913c0eb2d6187a7ab1bbf00cf71bce920fb1d5dc177da23d28d0ddc7d88"
+  },
+  "io.stargaze.explorer": {
+    "title": "별자리 탐험: 밤하늘 가이드",
+    "summary": "하늘로 들면 그 방향의 별과 별자리가 제자리에 보입니다. 밤 구름 예보와 관측 일기도 있습니다.",
+    "icon": "6045cc74230be6402d5eca7b5c80b8996a4f4c681aac049d2cb0881effa71527"
+  }
+}

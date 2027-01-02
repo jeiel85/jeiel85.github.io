@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "build": "node build.js",
+    "sync-play": "node sync-play.js",
     "test": "node --test"
   },
   "dependencies": {
