@@ -29,36 +29,60 @@ const EXPLORER_EXCLUDED_SUFFIXES = ['-designguide'];
 // ─── Android Package Lockdown & Validation ───────────
 const LOCKED_ANDROID_PACKAGES = {
   "app.briodo": "BrioDo — Do it with brio.",
-  "io.jeiel85.dockmode": "DockMode - Standby Clock",
-  "com.jeiel85.luminadaily": "Lumina Daily - 오늘의 명언",
+  "io.jeiel85.dockmode": "DockMode — 거치대 시계 & 일정",
+  "com.jeiel85.luminadaily": "Lumina Daily — 하루 한 장의 문장",
   "com.markleaf.notes": "Markleaf",
-  "com.jeiel85.nightseedbastion": "Nightseed Bastion",
-  "com.nightseed.survivor": "Nightseed Survivor",
+  "com.jeiel85.nightseedbastion": "나이트시드 배스천 — Nightseed Bastion",
+  "com.nightseed.survivor": "잔불의 밤 — Nightseed Survivor",
   "io.pulpit.ink": "Pulpit Ink — 설교 녹음·필기",
   "com.veritasbible.app": "Veritas Bible — 오프라인 한영 성경",
-  "com.jeiel85.wildhavenidle": "Wild Haven Idle",
+  "com.jeiel85.wildhavenidle": "와일드 헤이븐 — Wild Haven",
   "com.jeiel.zephyr_sky": "Zephyr Sky",
-  "com.bebecup.app": "베베컵",
-  "com.markscene.app": "MarkScene",
-  "io.stargaze.explorer": "별자리 탐험: AR 별자리 가이드",
+  "com.bebecup.app": "베베컵 — 아기 사진 월드컵",
+  "com.markscene.app": "MarkScene — 사진 일기",
+  "io.stargaze.explorer": "별자리 탐험 — 밤하늘 가이드",
   "com.jeiel85.breathspace": "숨 쉴 틈 — Breath Space",
-  "com.jeiel85.daddypocket": "아빠 용돈 — Daddy Pocket",
-  "com.flux.hourglass": "아워 글래스 — Flux Hourglass",
-  "com.jeiel85.retropixelracer": "Retro Pixel Racer — 레트로 픽셀 레이서",
   "com.jeiel85.doran": "둥지 — 우리 가족 가계부",
   "io.github.jeiel85.homebase": "Homebase",
-  "com.jeiel85.ponerdi": "포너디 — 폰 어디?",
+  "com.jeiel85.ponerdi": "포너디",
   "com.jeiel85.aiusage": "AI 사용량",
+  "com.jeiel85.daddypocket": "아빠 용돈",
+  "com.flux.hourglass": "아워 글래스 — Flux Hourglass",
+  "com.jeiel85.retropixelracer": "Retro Pixel Racer",
+  "com.jeiel85.alkkagi": "알까기",
+  "com.jeiel85.badasugi": "받아쓰기 모바일",
+  "com.jeiel85.batterymoa": "배터리 모아",
+  "com.jeiel85.bungeoppang": "붕어빵",
+  "com.jeiel85.caduceus": "Caduceus — Agent Console",
+  "com.jeiel85.dotori": "도토리 달리기",
+  "com.jeiel85.dusonnote": "두손 노트 — 기도 제목 노트",
+  "com.jeiel85.echofall": "에코폴 — ECHOFALL",
+  "com.jeiel85.eoreum": "얼음 깨기",
+  "com.jeiel85.jangdan": "장단",
+  "com.jeiel85.lumenhollow": "Lumen Hollow — 빛으로 버티는 밤",
+  "com.jeiel85.mikki": "미끼",
+  "com.jeiel85.nungil": "골목 제설차",
+  "com.jeiel85.omok": "오목",
+  "com.jeiel85.pangnova": "팡노바 — Pangnova",
+  "com.jeiel85.ppopgi": "인형 뽑기",
+  "com.jeiel85.sodam": "소담 런처 — 조각보 홈 화면",
+  "com.jeiel85.songi": "송이송이",
+  "com.jeiel85.sseolmae": "눈썰매",
+  "com.jeiel85.tailkeeper": "테일라이트 — VPN 자동 재연결",
+  "com.jeiel85.toegeun": "퇴근열차",
+  "com.jeiel85.ttaeppaego": "때 빼고 광내고",
+  "com.jeiel85.wonkadeu": "원카드",
+  "com.jeiel85.yutmadang": "윷마당",
   "com.dualframe.recorder": "DualFrame Recorder",
   "com.jeiel85.daybits": "DayBits — 1일 1클립 비디오 다이어리",
   "com.jeiel85.forestpetgarden": "Forest Pet Garden — 포레스트 펫 가든",
-  "com.jeiel85.daddycarbook": "가족 차량 관리 — Daddy Car Book",
+  "com.jeiel85.daddycarbook": "아빠 차 차계부",
   "com.jeiel85.clearpdflocal": "ClearPDF Local — 로컬 PDF 리더",
-  "com.jeiel85.daddyweekend": "Daddy Weekend — 아빠 주말 코스",
-  "com.jeiel.daddylog": "Daddy Log — 두피케어기록",
-  "com.jeiel.daddygifttracker": "Daddy Gift Tracker — 경조사 장부",
-  "com.jeiel.daddyheartjournal": "Daddy Heart Journal — 마음 일기장",
-  "com.jeiel85.daddymode": "Daddy Mode Switch — 아빠 모드 전환",
+  "com.jeiel85.daddyweekend": "주말 코스",
+  "com.jeiel85.daddylog": "두피케어기록",
+  "com.jeiel85.daddygifttracker": "경조사 인맥 관리",
+  "com.jeiel85.daddyheartjournal": "아빠의 기록장",
+  "com.jeiel85.daddymode": "아빠모드",
   "com.jeiel85.healingfishing": "Yoonseul Fishing — 윤슬낚시",
   "com.jeiel.contextactionassistant": "Context Action Assistant"
 };
@@ -345,10 +369,17 @@ function downloadFile(url, outputPath, redirectCount = 0) {
   });
 }
 
-async function ensureLocalIcon(project, scraped) {
+// previousIcon is the store icon URL seen on the last build; when the store icon
+// changed since then, the local copy is replaced.
+function needsIconDownload(exists, previousIcon, currentIcon) {
+  const base = url => (url || '').split('=')[0];
+  return !exists || Boolean(previousIcon && base(previousIcon) !== base(currentIcon));
+}
+
+async function ensureLocalIcon(project, scraped, previousIcon) {
   if (!project.iconUrl || !scraped || !scraped.icon) return;
   const fullIconPath = path.join(ROOT, project.iconUrl);
-  if (fs.existsSync(fullIconPath)) return;
+  if (!needsIconDownload(fs.existsSync(fullIconPath), previousIcon, scraped.icon)) return;
   try {
     const iconUrl = scraped.icon.includes('=')
       ? scraped.icon.replace(/=[^=]*$/, '=w512-h512-rw')
@@ -428,9 +459,12 @@ function buildProject({ project, repo, scraped, developer, sharedRepo = false })
   let description = (project && project.description) || (repo && repo.description) || '';
   if (isAndroid && scraped && scraped.summary) description = scraped.summary;
 
+  // Closed testing apps have no public listing to scrape, so their store
+  // screenshots come from apps.json.
+  const storeShots = (scraped && scraped.screenshots) || (project && project.screenshots);
   const images = [];
-  if (scraped && Array.isArray(scraped.screenshots)) {
-    scraped.screenshots.filter(isHttpsUrl).forEach(url => images.push({ url: playScreenshotUrl(url), alt: '', portrait: true }));
+  if (Array.isArray(storeShots)) {
+    storeShots.filter(isHttpsUrl).forEach(url => images.push({ url: playScreenshotUrl(url), alt: '', portrait: true }));
   }
   if (repo) repo.images.filter(img => isHttpsUrl(img.url)).forEach(img => images.push({ url: img.url, alt: img.alt || '' }));
 
@@ -710,8 +744,9 @@ async function main() {
       let data = await scrapeApp(app.package);
       if (!data) data = await scrapePlayStoreHTML(app.package);
       if (data) {
+        const previousIcon = (cache[app.package] || {}).icon;
         cache[app.package] = { ...(cache[app.package] || {}), ...data, _lastScraped: new Date().toISOString() };
-        await ensureLocalIcon(app, data);
+        await ensureLocalIcon(app, data, previousIcon);
         console.log(`  ✓ ${app.name}`);
       } else {
         console.log(`  ✗ No data for ${app.name} (keeping cached store data)`);
@@ -745,6 +780,7 @@ module.exports = {
   buildProject,
   categorize,
   fromLibraryApp,
+  needsIconDownload,
   parsePlayStoreHTML,
   repoDisplayName,
   repoNameFromUrl,

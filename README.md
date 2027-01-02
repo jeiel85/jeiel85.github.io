@@ -39,6 +39,7 @@ Google Play 스토어 페이지 ┘        │                 └─▶ ko/inde
 - **GitHub (`scripts/github.js`)**: GraphQL 한 번의 페이지네이션으로 공개·비포크 레포 전체의 언어, 토픽, ★, 커밋 수, 릴리스, `.github/workflows` 개수, README 이미지(배지·로고·SVG 제외)와 첫 문단을 가져오고, 기여 캘린더를 따로 가져옵니다. **토큰이 필요합니다**(`GITHUB_TOKEN` 또는 `GH_TOKEN`).
 - **Google Play**: 출시된 앱은 스토어 페이지에서 아이콘·요약·스크린샷·다운로드 수를 읽습니다. 비공개 테스트 앱은 스토어에 공개 페이지가 생기면 자동으로 `production`으로 승격됩니다.
 - **Play 새 앱 발견**: 빌드마다 [개발자 페이지](https://play.google.com/store/apps/dev?id=6375329746023339599)의 출시 앱 목록을 읽습니다. `apps.json`에 없는 앱은 `production`으로 추가하고(이름은 스토어 제목, 아이콘은 `icons/<패키지>.png`로 내려받음), 목록에 있는데 `closed_testing`·`github_only`인 앱은 `production`으로 올립니다. 추가된 앱에는 `githubUrl`이 없으므로 Actions 실행 요약의 경고(`New Play app added`)를 보고 `githubUrl`을 적고 `LOCKED_ANDROID_PACKAGES`에 등록합니다. 비공개 테스트 앱은 공개 목록에 없어 직접 추가해야 합니다. 개발자 페이지를 못 읽으면 경고만 남기고 발견 단계를 건너뜁니다.
+- **비공개 테스트 앱은 자동으로 갱신되지 않습니다**: 새 비공개 테스트 앱을 올리거나 이름·간단한 설명·아이콘·스크린샷을 바꾸면 `apps.json`의 해당 항목과 `icons/<패키지>.png`를 함께 고칩니다. 출시된 앱은 스토어 아이콘이 바뀌면 빌드가 새로 내려받습니다.
 - **비공개 테스트 설치 경로**: 비공개 테스트 앱마다 참여 링크(`https://play.google.com/apps/testing/<패키지>`)와 스토어 링크를 붙입니다. 방문자는 `developer.testerGroup` 그룹에 가입해야 참여할 수 있으므로, Play Console에서 각 비공개 테스트 트랙의 테스터를 **Google 그룹스 → 이 그룹**으로 지정해 두어야 합니다(이메일 목록 방식이면 초대받은 사람만 설치 가능).
 - **이미지 확인 (`scripts/images.js`)**: 페이지에 나갈 이미지(README 이미지, 스토어 스크린샷)마다 빌드 때 HEAD 요청을 한 번 보냅니다. 링크가 깨졌거나(4xx, 이미지 대신 HTML) 3MB를 넘는 이미지는 페이지에서 빼고 빌드 로그에 레포와 URL을 남깁니다(Actions 실행 요약에는 경고 한 줄). 확인 자체가 실패하면(네트워크 오류, 시간 초과, 5xx) 이미지를 그대로 둡니다. 캐시에는 걸러지기 전 목록이 남아 있어서, README를 고치면 다음 빌드에 다시 나옵니다.
 - **실패 처리**: GitHub 또는 Play 호출이 실패하면 경고를 남기고 직전 캐시로 빌드합니다. 캐시도 없으면 해당 섹션만 빠집니다. GitHub GraphQL은 한 번에 레포 10개씩 가져오고(25개씩이면 GitHub의 10초 제한에 걸려 502/504가 났음), 게이트웨이 시간 초과는 한 번 다시 시도합니다.
@@ -114,6 +115,7 @@ GitHub의 공개 레포는 `apps.json`에 없어도 전체 프로젝트 목록�
 | `url` | 라이브 데모·소개 페이지. 없으면 레포의 homepage를 씁니다 |
 | `featured` | 대표작 섹션에 크게 노출 |
 | `description` | 직접 쓴 한 줄 설명. 없으면 Play 요약 → 레포 설명 순으로 씁니다 |
+| `screenshots` | 비공개 테스트 앱의 스토어 스크린샷 주소 목록. 공개 페이지가 없어 빌드가 읽어 올 수 없으므로 직접 적습니다. 출시되면 스토어에서 읽은 것을 씁니다 |
 | `hidden` | 목록에서 숨김 |
 | `developer.tagline`, `developer.taglineEn` | 히어로 소개 문구. 한국어 페이지는 `tagline`, 영어 페이지는 `taglineEn`(없으면 `tagline`) |
 | `developer.testerGroup` | 비공개 테스트 트랙에 연결한, 누구나 가입할 수 있는 Google 그룹 주소(`@googlegroups.com`). 페이지의 "그룹 가입하기" 링크가 됩니다 |

@@ -19,15 +19,26 @@
       "featured": true
     },
     {
-      "name": "DockMode - Standby Clock",
+      "name": "DockMode — 거치대 시계 & 일정",
       "package": "io.jeiel85.dockmode",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/dockmode-android",
-      "iconUrl": "icons/io.jeiel85.dockmode.png"
+      "iconUrl": "icons/io.jeiel85.dockmode.png",
+      "description": "충전 거치대 위의 시계, 위젯, 사진 액자. 밤에는 붉고 어두운 화면으로 바뀝니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphYtY-xXQD9j2nCAvpuJFtuWOkaBSSKlHlteapzGCTW9vTVELLtjdEukfu7KsFosHw9NFwywStgEdOxVjMmyon4pYahNQw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYrN0J-1bOa6rlmtEtY4GcP-QlGPSfZqZx3B6xIhC6EzWwLaGQeV8qevEuml_FSNRa9lwOJojjz6K2byNCNuoDcBTzRS9I",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbNdnuobJraqmUlNIWztMiwwLlacgI_KD62oeVG0N5X_Gsi264UnUOS17Ihw2O3kF4CGQA_qy6jgvXXlvIinw4YCZnupVY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbgj7h7adMFi-BdvWwJgOmAvXQRUGef_vIjySOBm6W582sPOti1nlY68AcXW5LIDdG9fwxTrlBEpE5_WSKU_NAxamzVAg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZel312PQM9tGS4S20FG7suNsQCNBPYH-Jd4Ug6Q8A_a2eW0UEiG5ZVidmTSJ85EHTta0CocJb8fnxyh1vT4dCLmZMtQEfd",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZhlokSKsGjDDL3LEUZrgpw3hXeJ55CbwF8rlLagnT2OmPf734k7kRGKO6HszYTUVyfuqKO80fcU2hsQFHOIG2x4XGtCg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ_uAZNjJlgckiqDOMApBfChzOTlnDXuA2SHFf_rkrTiyYGcdkWOvIE9JQp0UNsyOniOxp6eBJcWKn7xZodxboXpwOjg1A",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYDOpPDi7gNr3dVypAbdg3Xh37YLXGYHaRxmb132qPK_7e54hZ-mux6s01e4fRXnF1VdskF64DNMz2imQmDQc1a6RbDzdMN"
+      ]
     },
     {
-      "name": "Lumina Daily - 오늘의 명언",
+      "name": "Lumina Daily — 하루 한 장의 문장",
       "package": "com.jeiel85.luminadaily",
       "platform": "android",
       "status": "production",
@@ -44,20 +55,38 @@
       "iconUrl": "icons/com.markleaf.notes.png"
     },
     {
-      "name": "Nightseed Bastion",
+      "name": "나이트시드 배스천 — Nightseed Bastion",
       "package": "com.jeiel85.nightseedbastion",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/nightseed-bastion-android",
-      "iconUrl": "icons/com.jeiel85.nightseedbastion.png"
+      "iconUrl": "icons/com.jeiel85.nightseedbastion.png",
+      "description": "낮에는 성벽에 짓고, 밤에는 벽을 오르는 적을 그어 떨어뜨립니다. 일곱 밤을 지키는 디펜스.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphYDyugL6r05zGYnwQXGN33gtI7ivyCuSk6fskOfJVE8v9FNSUym6qkL0FsNvL3bFuGCrcg9Fh2qlJjysbQnd18U2EpNgyc",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZv_sZLt0yd5nGcyDMN2mfv1QJn2vkLuZ1mtzznTREikK27Z6vADaaln0UZTUlxULQu-P3YAXgQg0jGVT_XN6uI6mHItg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphboWIGicM2be7j8F5d2OHmUrqDd-QbG8J0kCe__EB13StgINtbuiGxn9cZa-rItaSZwJ0f2dI37_BaSxEbeFWHkJJLXq8c",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbKEhbRGq4O9kFZFC-UFQoeEBcgqggAHlk7wMVul00dhQVoNR27LJ6s1wpBdnLqFIj6FCl6Gqnj7u4CQ_vh5qxBNLCbKw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZOi8SKGiJZjnoOJ6VIMVKhjCVh6LDWKWjMB4hkq167feHzRR2BhLBSosFQlcVSY8IoK__mm7L2-YchTSAzxVfPbMHVPkGf",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb7DyihKjUjeSP7UapEHO4iFonaSMTG4FLS99DQakDsYXJXzobu3o6CSPgHSMTSJbt_XhilTjz2bgzOhVK3jeexcwPkY_Q"
+      ]
     },
     {
-      "name": "Nightseed Survivor",
+      "name": "잔불의 밤 — Nightseed Survivor",
       "package": "com.nightseed.survivor",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/nightseed-survivor-android",
-      "iconUrl": "icons/com.nightseed.survivor.png"
+      "iconUrl": "icons/com.nightseed.survivor.png",
+      "description": "5분 생존 액션. 영웅 5명 중 하나를 골라 몰려드는 밤의 군단을 버텨내세요.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZJ3OcYmmWJSfE17tTI5uV5l80FpSXnG9HwibJUo_eg39XRPfw79CzUJ2GjUBbeYfdBOaMRidW1YIIJJMlBZka4DcvhDeE",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY61X2E8aVLcGafQuhqS89qiLZMnwaWWCFRMcsOrMaUOg3bwgUwZBO6ANCJTJYn1zX2XbVyyGqmnD971L54jP4tRwXb_Sc",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZoYp7ksYmM4WUmidt_yWHPkFhofPkAN-fA_agyk9UDPSrrHCMrXM8XYOLZRDRHcSk-8-QuyhuLvnpbfNfMKDpFmrQIEDk",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYuwroHNajGWY67YrKJaXPUe0RuFZMbWcOey1pubM60gbzyaI6Jm2ocMobKRINMAuhrWEno_Nn-vn86xrTIykgNM_rn5g",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbLuO-mciiWZM_JDFkrl1MvlaK1LlAlXaYbLVUCz6s2eC0eaXMqQuOUiSNAwMBcNtSZStpPggetzSNlv5aivBVc05X5MhCX",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZZKQZ4dJF7gCf_GNCjEMY19yPqLieb0yxg8DvWpHTjPE9yWLtL5-JSIohUy-eGv56Pp3LtGch3p3rjdIuM0k5L_RQ1qys"
+      ]
     },
     {
       "name": "Pulpit Ink — 설교 녹음·필기",
@@ -65,7 +94,16 @@
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/pulpit-ink-android",
-      "iconUrl": "icons/io.pulpit.ink.png"
+      "iconUrl": "icons/io.pulpit.ink.png",
+      "description": "설교를 녹음하면 이 기기가 받아 적고, 성경 구절과 개요까지 정리합니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphbsrwh6gYYuCqa_EmJP5lv17cfrm6HnsTy-mgqSx7bh_wU6pN5gsKGh72eZVILNpbd0VR2FBlzR5RdFzsiYS55cgMnGfhvs",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYItCuJ-rdO9KHHwJ1YH43l7YmMM9TNu3x2kicQ0jUvfIRKfohaI6f0BmSOi6YCogUM4J4qRn_xsY_PtwYLYbZFIythDm0b",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZUH8gHiGrgpl-vS2FwoSGvFRDot1OFwMOXh4JJzw2guWpQDDzT-7efU59o80l3rjYCvtb3vm7lIpRizFAKux3Jxvw_Ag",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZOhA8BcLlGznxuPaZeyOlW2YDJKQcX8sSJg0LMnSTUDIvR-o2YOiNTnt-bkRIrcjoN6S60zrP3Mn3VlLL0ADBj6lAh7g",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYSPHkhsgw8aWIolCAR01l76IcbBV_ZzCXBMMZo2_E621tgcWnpIHwM_52IX686WoECFQrztqdPk_igfUipC3juCIcqCg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbaFh1bbxLRFpaOegwqXNZssz1RphHmrXCUtmTIy0JSrp9sX7shwQ88b5WBw8_2oSbYPRsu-Nn7q5DPGAfUaQxGo7NigA"
+      ]
     },
     {
       "name": "Veritas Bible — 오프라인 한영 성경",
@@ -73,15 +111,36 @@
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/veritas-bible-android",
-      "iconUrl": "icons/com.veritasbible.app.png"
+      "iconUrl": "icons/com.veritasbible.app.png",
+      "description": "읽은 장마다 창 한 칸이 맑아지는 한국어·영어 성경. 인터넷 없이 읽고 연구합니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZAkM7gYo2Mvc4vHDULr4BTgXWlcg8AFWBakLWIuM7OFjFGPvh9hWfF2kjpEcz2cicQBwFSK5gQqFT7A9YwPZO1N31w26o",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZGBYDH7oiC05EQn02UP65KYS11FJYNNXqxrSvJslm_AK2_sfh7tbxL08xGTOYzsdzn40fh5TbxDRSrtP4I0HAQePiIsw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaifZ7a-7LbfAU_JUftvTjB3oDsea_JmMka1ZFjv6aarcYRA2y-QhoLKUWdsut0P1axa8p7f7CaNSP9TaD0LmTAbYQbIA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY-qxgppVYIUOh6sou90ZStX-ka3ntRhRTpy7Jh5HlL_wYODKexW1ktWRJVq2ybE82MhW_Gd3l3WyAgkoW-eN3jj_AVZg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZmqzNnhr5XgY-e1o6uq1DNYF9iNMH2f0__VUHibp92WU1yJAhrTpzwN0TRiGXbShy1aJHHyI-rmsn8LkolTN3nqNpqQ3Hu",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZNLjXaQQOzMoZoVjp3p3CX1DU1-ebQpf5CeaEkhHeATCBI0zJxjN3ygPYWkm9tgBwcqCBrAcJ5CJQs_hwi4PyGX5kVCUc",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZx8qiElCkfHrws3DlEzl6SqIdlM7i5808STETlhbhU9v4WR3gVrW0x6bQUbdIvQs04fNiQxebmBdNKedyyPaCVBUhEpQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbyKNX8oBcdo_wmtQ89Qm3pfvqe-dmntRyFNYesDdltAAWh1DMN2M8RY_1tL5Gug0XVdiIH1HfIn3iOQa9kqf5XlwbRVok"
+      ]
     },
     {
-      "name": "Wild Haven Idle",
+      "name": "와일드 헤이븐 — Wild Haven",
       "package": "com.jeiel85.wildhavenidle",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/wild-haven-idle-android",
-      "iconUrl": "icons/com.jeiel85.wildhavenidle.png"
+      "iconUrl": "icons/com.jeiel85.wildhavenidle.png",
+      "description": "마른 골짜기를 되살리고, 다친 야생동물을 돌봐 야생으로 돌려보내는 게임입니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphY2PmEDLyVnL46fiatpfzYJccpqZRmwRfC3fKt3qdirlQ4M2QyFs8th6FQsheSiiX69jsQ41pAYMwhB6GPRaziQU9vLTfvw",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha3mZJzm5wsQZnt42pWG0DXL2bE516vuXU9ta214RUT6RAnTPY3vCNrOSODgJzgYtwwvuHndG-qjGlTtb54ZGpjRwGAQouY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY2AnUYiGh8z0QoCf38Fu99QK6AkR31HXlO_61mF3EGwRXq1MoCwd6KP9501hxEkjASIH0EpHWvR4PaNp_T_FqTv3fR_KQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphafMw19KnmdArGwOlgou5RQCNpM-PK8QjcBqts80-a5Ozt0UTuz0dC0g_Jzz8Ei_RZcCJf63GoFiwnO0tAQjqr9hphdiNM",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZNWrOhYO7xddlp9xCrE6X90epw63h4vRxUtHe_AFKJpOxEoZ0h-5-UyXabfoLzUEmRIFQc8fCk9ITbe97288koYWgAalUZ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb2adnLSLfSP_WJcDiu7_Vt9oSdxDDmgQxRd-MNz177feGGpd8cBIMI7HFzBXUmohcArbi5fdk_bJPV9YllmR4-Z_5km8rE",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb5y_yS7WmSUHqJTcebBUN80lZwMg1JYVL8yoAA4vYTGygGxTfREbYJuqXU3scl42TvarYnVi8_CNjfW-o6SVHemffR--4"
+      ]
     },
     {
       "name": "Zephyr Sky",
@@ -89,31 +148,73 @@
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/zephyr-sky-android",
-      "iconUrl": "icons/com.jeiel.zephyr_sky.png"
+      "iconUrl": "icons/com.jeiel.zephyr_sky.png",
+      "description": "화면이 곧 하늘. 밀면 예보대로 시간이 흐르는 날씨 앱",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphamcGUUZJNQkUSz9rKNceeAmUfVEuc80yacRxLSRVA5OqHWW6Iq5HlAXNypkavQha1QP3QIcuFspJhU2737jnytfRF9HyI",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZAspmkaeju54n0aYSPbtRd_WHZ5kmNgJGcstlAD6NpnlN06mnESklLxgaeIQMLdab72wG_8L7oxm9-jz2LYFR6BSlK4Q",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYQa7G2cAYWQyOECzgIq7VP-5tY3EH0mDfgbGENEcCgiDj70KakqAOYawhoDDRK2nT9ZoMMq6kpoN8P3FEA649gUlfnu8o",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbBpP0Ym1gczDisf-yzKXiDM-Kj11L7R6Lh3tU5RB7X50zNyp1Y5TyolbTgamiM-yH7WqoKheql8idQYa0AC71l2kszdg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYGmp1915O-n30Cry6kUDqUXhiw-iMjlqDPMlG6MyOl-yxg7BIBoOjVqWnw3QyBESutV6XgYWIMDRUHAWk3TLNEL-oLoGvG",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZmWOMgCL5LF6XhuTT-vf7FiTkZpbsDj9diSrdKtgh2iGvZqV4PKe0bv5JapeCZLKeg58xZxP0AEwZng_oi6Eodh9-Zv6Qo",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaVjIEN-hYoFsxKkeUzJxxx9GTOfwlZK4I2yre-zbR78cLye3G4ZOhgZ3P11wXJI7lJtXPPNwR2nGsIHCBpEi46esUdPT4"
+      ]
     },
     {
-      "name": "베베컵",
+      "name": "베베컵 — 아기 사진 월드컵",
       "package": "com.bebecup.app",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/bebecup-android",
-      "iconUrl": "icons/com.bebecup.app.png"
+      "iconUrl": "icons/com.bebecup.app.png",
+      "description": "쌓인 아기 사진에서 베스트를 추리고, 가족이 월드컵으로 한 장을 뽑아 인화까지 이어 줍니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZiBozBNIFRkAAcnTqwyPMhWu_lo3hu1fNItzqInf4ajomNKaNBDyJPWSJs39awAJzZejFvfcW4RLrhguv5P-DFtZTdv4M",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY9cNb04SEsPaP15dLfHf0toSJxm3voYS1yuUi21Yy3Pe-O8w5dP-WF9fd-eS-FNefjXZsilBOKsFZuj_vVH6QH-NOy4Q",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaKMNXGl8UO6C6LIFIae8pnGLD_LKBnhkQaen3HOAOvH1vheHE1_oaOxP-Nd09teW1SS5MfLz0n9dZ1dD4vGMi7tkJnIJk",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha8ywsIDziyqBpUSOOqvWER4tpRK839uCslwLhdvgVRF3pqtgMlPyyGv9Z0z98SHu11BzZ_UQqS2UT4E8GoXa3TEo8SDWau",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZkn1Rf0MqZoWJ4sPyX4TViYEvFIe-La655xuxv_Cu0sDvF4hp8ZzrcRZQTIA13g0VMgEW6znKCHuJWUrjFVTlyW8gV5a8",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZR3sJ5tFIxjDI-pCEvc5Crrvr0MRAoDh-qlEE1fw4aTGHWsnldAI77rBZgqzRnFeED9MKzSll6ivw0hnAEQO_DcVHxGwc",
+        "https://lh3.googleusercontent.com/pcsb/AEecphazBgQCQVEEtMOTUkGuPgdn324QCQefo-uASR4pOb39MKYSV1sxc8El6HXPu6zI5tNHmb7b53jh2XtavKjRvN9ywNuFjUQO",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbJrOoZ-V6fYWEjc0A5orWg_eutq9gBbBcIeuNEt9-Xcq8AM-l0KoTAhLW5wmQRQPeBaLZxqslu1vBFy50cmMv7HywonN_J"
+      ]
     },
     {
-      "name": "MarkScene",
+      "name": "MarkScene — 사진 일기",
       "package": "com.markscene.app",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/markscene-android",
-      "iconUrl": "icons/com.markscene.app.png"
+      "iconUrl": "icons/com.markscene.app.png",
+      "description": "사진을 고르면 그날의 지면이 됩니다. 인터넷 권한이 없는 사진 일기.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphbqSPi_6oSBsdzSLV4XhE371Z1jyQ_YeLZ3CVae_rbpLVqlVMCjq0O1SBg17vIgcBhC3rAyRHY05LpMcKQpv4NiP6N7n62F",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYrD4e7mUiluZCtEGoFEYkEHQKCOTQ7afsOH1bWD0XPiRR1lp_a0PSNscUoLAKh0hNvuplzFl-hbBrehLiZT2Ywr2uUlLM",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZyMCIgTP08jTKKlYzdMno71__3j3t7GoXkexnKz6QbeCctJR6f-gjavZE72zNT03B5PpaKF5BPsFqaEG27I_5oECBRO2KU",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYoe658LcTHzA90eSBT4lhqCbl-0xnbbLhyZuV4QTBvHJEo_TP7qZGdAJb-L05J18gsuZpzdVrvrBMA8StEAcJs0tr8_Wg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYO3hERbijKxepRMFWeC-rywOWAIHplP6C6NUSkkgcAdrrJu-mQ_Y6bXFXgRLiVj4_4PAcFgXDndUn05JWE4ltgAlskzP1O",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZt2CL3GKu7IlHwEDBbGrg3_A97vHRtINvSXP4ANAQIewiKQ9Gh3UbLLqVBmXnog_-a2OkhRbBRNDusfPBtn1aXKfgVHpA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb-WE4f1fWtgk5APAdTzgWL41BFRAk6SxgkxYpTgQXZENfh3OWxvgRrPH6EfP_SN-lGCQDWkaNJUquW-9wRF0mZ8tAM1jQ"
+      ]
     },
     {
-      "name": "별자리 탐험: AR 별자리 가이드",
+      "name": "별자리 탐험 — 밤하늘 가이드",
       "package": "io.stargaze.explorer",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/stargaze-explorer-android",
-      "iconUrl": "icons/io.stargaze.explorer.png"
+      "iconUrl": "icons/io.stargaze.explorer.png",
+      "description": "하늘로 들면 그 방향의 별과 별자리가 제자리에 보입니다. 밤 구름 예보와 관측 일기도 있습니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphansDX_cAnSYKkv3w2kzK0FRjEKBUcntavZrRkKIaRV-WdTX9QwdTXXiCGvRz5Tk2xlAC-kc4scKRXjLBNeSbN5QDRx5fO_",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha5de9hbZjGs3kbNjQ5Y4vd_mRLKNVbHK0KyUy9ap_gbN-zUT6l-qRvn6pcBAdWK_uJCXE02F8NdjOc_3QEg4NmynegIMU",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha-rOaddFH5aYfAteCFyZu89lDKIguMBSOvzr5JqmJPvF7NoiypnSRW6HbzLvnhuAdRpL5S7iaEMw4VbOl3OL3jpLlvfO0",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYGdgz55nOOS3zM4ejYPU3L4zAvMfY2jC9_IubF-RdcgeNqIUK61fQ7iCk0UgvRBuifXW5TXRfZ-A4kILkQmHXFoA80EpLk",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY_sDaJCyWSJ8AJS9lLLpTz-WEwsnW6Ing6lt5kapxh0ywp7htrjL2ld0o2kqG1S04TvqUbCaNNwm0-4sckIq_1j4AII06d",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb4s5x6EfGHrIdD8MbbpjDBhA88KtPCa1HcNtnqI1KkMRfqHwRc72XzBEIYesS3IEWL52RwnwVozH6xFZYgyq29gp_DOw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbNBC1tVWcozRsxJHXhqk4s4Pz_jjpNaczN-cFBF1w57ATillEmcVrFIQNJ8TulE8I7_DoH328Qdfyl_pVpM2C0q9lgRQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbIQds8Q2golnGGIaHbJ1C6BvSZuM6ehd1ayz0z6eO7IMDAfN90cTQ61-fRSbrixAethjnkaYZqSVH8mk6Tf6YKet_lEkmk"
+      ]
     },
     {
       "name": "숨 쉴 틈 — Breath Space",
@@ -121,7 +222,16 @@
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/breath-space-android",
-      "iconUrl": "icons/com.jeiel85.breathspace.png"
+      "iconUrl": "icons/com.jeiel85.breathspace.png",
+      "description": "깊은 바다의 해파리를 따라 1분 동안 숨을 고릅니다. 광고와 가입이 없습니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphaQC90uhOHe1DZuEu_d5lkj5XcXATTngA5N7ISAk654GMw8j2XFv0Yv4CxP04nEeKJFTSnTNzjLNBMRmfIxgla63gI06w",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYmksuaVT-nB6S0sxWWIOgHMXFOZLxhM5qL4E_JPyKMnlGFI4C1oL34JOftLukEIAujwhZ_AxapRJwQ0gVsEQ6TB0aTZQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaRrQzD_NnckK5ia-i4d9oz_a9kisxvGzciYLSQLyezYqB5UOb-6rFbGPojhf86cKDUS11dYBtszw-i5OuIi9HlRC_TEQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha6d7QEzSMWdrCv05pKGH0oSLjIslJq4dcNfD_SM7fozcZ1pRsTgIUqkpxfvgSQEBBPe6NomJt69DrNhwjbNkkbiJIj3gjG",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY6cQRSRo_I3ZOn7k4y3Fc75nYjCY-ta0bAYIwHK62oyQu3YS9LPRoIoIhi9p0tQkQuLxpSwQK7RxwOYecB2FmrdEyIIvA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaO3EOyqkNPToQDli0a0YiRw4COZIxRpaV0xg94sqhyyV8shNmeQNaH6VTfCvPCC_knxwVthkzRCIyPNNvRht6OvuzMU0nn"
+      ]
     },
     {
       "name": "둥지 — 우리 가족 가계부",
@@ -129,7 +239,17 @@
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/doran",
-      "iconUrl": "icons/com.jeiel85.doran.png"
+      "iconUrl": "icons/com.jeiel85.doran.png",
+      "description": "카드 알림이 오면 바로 장부에, 가족 폰에. 이번 달이 그림 한 장으로 보이는 가족 가계부",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZu3iBMpvFtmuKa0YgFYiJqTa7e4A5NF0JkmCIgh7RSCo7XNeGYttW3g-gnHZKMxgxL80gA-3OWWvL4x4waHPstK_aK3g",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYsIoEr-IGtQDrOoLYTO6kAJEsdo6WTO_ZxxAarVIWar3Jbr-3KaGjSof6dYkRej1kMRQg9dXxc9Hz6duma6cXzcmw1G84o",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZSwcSO7l1Hc8SIfn2WdvX34xVMTspm2CbPGyAhhlBp2yOWKqn80CCU79qsK2RPf20Mwb_TQhDKDo3w9NUxpPvpu3-3eLE",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYuhmqx9L0kBhF26_oWnra6dfhdE3HJlVrAg6lqbAef8LbZD_FHQsgJWr0Pc9d5pDeXxwzYb6p0vzG-e-1fLv3sz4-7Wg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphacqJMe-OPaTCNhBMkcO0UpWzo7A0McX4znYorXT7wlKy33yTH3BgVevQBkGP0QVfAdy5Vw2IeCP0beCbEFu9G-3L3yjZw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYGfTylltbDQwoiSlp0p6K7yJHxrb-NIhHesNSJWKn799cga6j6r2284HV0DUUQPEKZrpOapPysfeYClEghAZLoBE3L7sg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbkq0n5ZImZnQPgRPGQ1euw9XlKbB0PvTC5X8qpxetdeA6TXGdcJVEjPS5aoKqNOf3wr29jIKMlNE6QqrQCj6frSUZJPqU"
+      ]
     },
     {
       "name": "Homebase",
@@ -137,15 +257,32 @@
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/homebase",
-      "iconUrl": "icons/io.github.jeiel85.homebase.png"
+      "iconUrl": "icons/io.github.jeiel85.homebase.png",
+      "description": "Windows PC 여러 대를 휴대폰에서 실시간으로 보고, 경보·알림은 암호화 푸시로 받으세요.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/xz39bxNmScVEAxypeCRVPgjl5j1Rvlmd08Ztk2pM9Kp7kLa0Kz8T0hkx0Xf2kUWp0PidhUNVRBK0SlDKKHq1",
+        "https://lh3.googleusercontent.com/4Y2A_JbXAcVZCeKJxw5PYdxh9Vb0wt_PfMlHUAJaz8_TGAuFeGUPRrswFGwET6Wl7BLuQkmvV30Re-xZR-Qg",
+        "https://lh3.googleusercontent.com/4jXqc3FlQp0gSoQV7IOjNsCG-HdZbIMQGMgsnETFnFZetckfaYLTVVOsWYv8jPYq-H2cD6Kxq7PkOAlQd9RfcQ",
+        "https://lh3.googleusercontent.com/TCwrUm5qfdVBw_f133kIlheErZcL0xB9Fz8iQ_1jjiFZeKDbffgO1Lv-ir9_iaCzxAzrjrAKHUv_MwCoEwAzPQ"
+      ]
     },
     {
-      "name": "포너디 — 폰 어디?",
+      "name": "포너디",
       "package": "com.jeiel85.ponerdi",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/find-my-wife-phone",
-      "iconUrl": "icons/com.jeiel85.ponerdi.png"
+      "iconUrl": "icons/com.jeiel85.ponerdi.png",
+      "description": "벨을 누르면 가족 폰이 울립니다. 무음이어도 들리고, 거절할 수 있고, 모두 기록됩니다",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphbKYHQFxyHS17HfcggQYOY-7rivz2vlvuqTHT5GnsPF5eHxGIn3MVeWm1h_55DD8ZH8l-OwTEPgpqEM97gMqzDmIIPt4zw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbQTtTd8ravDo5wEr7vF6cTuJN_XCCGNGcq42osGlhLHTxqmqrWW3l65laHn8hxsxjfQdxrusKyCUjFiY3L5e7Uyezt5Rzx",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYFIDM5a_XZ-nclDbKvvmTBOQ1M6xKlrvMh9uHtt5MoWHRll3UjCmWMxmnvR0Bb0h9Zvc7yWGhETbNfVPm8RLKHx9otrflO",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbEHFpaL6eSaLJ0ypGCmgCfqXPqJYvVEbGtlbEksAzAKBTVLMbZNtxyw2l594RZV9xPfOQR03ryCrMrPoiEXYqEwLgBfhsl",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbkCqkYqju4p8tKt1CSkWmu8cNOXJt0P_rrjS16mTjXVPMuuEIq0mkggU_sZeS8kiVLgSlFqa9iKmWPgfVgNOUMKOwZ_N7o",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbnortbiKM2CkikJ9794jNrpZ82idOTX0TnJ5eIk96zh5RkOS0Yrk2imkM302AWqrWx8djHtEARciuIswpLUZjZit-uUi8U",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYlSMSZiNqQJmRL3mDmfd3ov0hZsd9_vfjne98VAv0KGnDVxn9aECNMrtb0MepgkVRlvgLODLr615u-mn4r2A3WQ_EhhmMf"
+      ]
     },
     {
       "name": "AI 사용량",
@@ -153,15 +290,21 @@
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/claude-usage-tray-windows",
-      "description": "PC의 Claude·Codex 사용량과 한도 알림을 휴대폰에서 바로 확인하는 Claude Usage Tray의 Android 앱.",
-      "iconUrl": "icons/com.jeiel85.aiusage.png"
+      "description": "PC의 Claude·Codex 사용량과 한도 알림을 휴대폰에서 바로 확인하세요.",
+      "iconUrl": "icons/com.jeiel85.aiusage.png",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphaMNQ-cbU9XKGV-PQJb9FIXNvwiqMMXMatsMG1y7j6cERKyL3XwPiW_vvoGowNSJWTjvRpw7sUdDtOSFQdbh7nePeFwrNE",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZnO28lyJQCPl_vdeoqpZUmvjCHKF6oGGxPGkdX0xV2IyV3vbCtEsAFcNklo6c_svJ2d2ShyM7d00WxgxoOoBEfQQm9r2g",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYksNIFHtdTdA4FBSKtygdTxGn5mxa6QVwBnYO1KTqvwLkQRBBR02Tfp7tgRCk7xolY0Z0Eb0W9_m1auMdBFDCB4R61F1U",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ_TSnu6kyeUvM_7KYveURvsTl7s5UY3D9inDPiX8eGuteVW2i_JLlGm7dfjouVaxlZrN4ykuRRr9_UwKvkF2JE86kkroA"
+      ]
     },
     {
-      "name": "아빠 용돈 — Daddy Pocket",
+      "name": "아빠 용돈",
       "package": "com.jeiel85.daddypocket",
       "platform": "android",
       "status": "github_only",
-      "description": "4050 아빠들을 위한 쉽고 간편한 용돈 및 카드 지출 정리 가계부 앱.",
+      "description": "카드를 쓰면 알림을 읽어 저절로 적고, 다음 용돈까지 오늘 얼마를 쓸 수 있는지 보여 주는 용돈 장부.",
       "url": "https://jeiel85.github.io/daddy-easy-pocket-money/",
       "githubUrl": "https://github.com/jeiel85/daddy-easy-pocket-money",
       "iconUrl": "icons/com.jeiel85.daddypocket.png"
@@ -172,16 +315,425 @@
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/flux-hourglass-android",
-      "iconUrl": "icons/com.flux.hourglass.png"
+      "iconUrl": "icons/com.flux.hourglass.png",
+      "description": "알갱이 2만 개가 흐르는 유리 모래시계. 남은 모래가 곧 남은 시간입니다. 광고와 인터넷 권한은 없습니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ6BCM577qlveEDfwyVEBtmNg4ltO3AE5uQr-5czkZjYJqaKq3UE3fEQZgKbEE9dGirHfeRn0b-OVskLISoMt3mYUaz4RY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaqkEk0wu05uCTwNNaqZlnNzm6Hedmau5ZjMf09N8nZ4FWGeA6tHnZoJZZQPjwaDpm3aAToB1N0cyweB8Hv7CCQjwIPxA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYzrgFMe30HWc99WI6BGsOVOeHXGUba8JHRzMAV8KqTDlIToXEUdBumuTJOHVXfGdqfC_rgvRCaAExO9450RqJOHOQ2LQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYjl02YfkGbS0ObVFHOJG-jZBjbUg0Wz9TNlCcwE0YCdE33VAJrNG-3WlnQDiZsDEstcxB2jH4_2Uq2Cx1NdgdDrBhL9A",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha76N_ZpkSoXLa1JugAkmADLM7z4tTQOnN04onP5RriI8Vp2nSHHkWxAC_RlesCviPgBH4-brmXxAMcCHZ9BTpsyr3aw08H",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbSbitXVighYtUyh9t2LHAB_PpOg369PSl0znmDNH6fRKjqYVM5TCAeCG5kwuRCLlnGPnra6y5HpVi9IMX0uTM_S6vXTLo0",
+        "https://lh3.googleusercontent.com/pcsb/AEecphacUepBLj6aOy0Vzip1aQaHPNLyhhcQyEkQi3YZw7Fc_QfaOnxIqq--h9nm3sClZO2w3OcFug89wSylc5CIfdX0mUh7hVk"
+      ]
     },
     {
-      "name": "Retro Pixel Racer — 레트로 픽셀 레이서",
+      "name": "Retro Pixel Racer",
       "package": "com.jeiel85.retropixelracer",
       "platform": "android",
       "status": "closed_testing",
       "githubUrl": "https://github.com/jeiel85/retro-pixel-racer-android",
-      "description": "80년대 고전 아케이드의 강렬한 레이싱 재미를 안드로이드 모바일 환경에서 현대적인 Jetpack Compose 기술로 우아하게 재해석한 2D 픽셀 아트 레이싱 게임입니다.",
-      "iconUrl": "icons/com.jeiel85.retropixelracer.png"
+      "description": "꼴찌로 출발해 앞차의 바람을 타고 백 대를 추월하는 픽셀 레이싱",
+      "iconUrl": "icons/com.jeiel85.retropixelracer.png",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphaIdGQUGNS19WTf-ApOPJDiRJzj5lTgEEyWuPiDri3aq1Cq31z13v0E3yHNbLeyl3OmbGv_OG2MucVAe-yDigML9kUNLGI",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbWytoCgCfE0h2WWYalliFFSE8TF_-5HmeChQ4J2oSeF53kmcLOIaIOorwmLSP1_HKS7sa8jXNwHCU5h8F2XmPOF3NAdRY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY92Z067ILhevvDjE-L0rMPzMiKmveK9zGtyypTkJG7X7nE04JmdwvYMY_oXXMQLWYuD5yd-rUkSnxqWmHvFisXWmGOTXU",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaerBfiAtPsolHBdjm4fbDchiH2nndMYwvL3hPmgn8ri_e9bv93u-lh89QRPUz5bXuQvVE0Ax-GvVGEcodP1HNfkjhe",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY1M2TOAo0LkOxk5liW2n8xay_QH00w0zN8ox-m2ZZ1RDiiFXFCLjsBOeFTHCFqKnXEaH5kZwwgP7rlzt9OUQquVN-bH3c",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbnW6Bbx4foq2mStvtsgsrNUXRNXgFcPf68srGBw6YKPJe4xTk-6j8zzKd-Wu0-zTPsn5e_IjNjNCiqy2XmuLrRMJuTAxe9",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZrKqS0p187woY64rxpGI2cCrs1ZWXCE3wCXcIVIIoJKSwjxc4K18qNcE0eOZLkPYfTJRqsuvoKtuVtaT2ZpXskWuIJZPw"
+      ]
+    },
+    {
+      "name": "알까기",
+      "package": "com.jeiel85.alkkagi",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/alkkagi",
+      "iconUrl": "icons/com.jeiel85.alkkagi.png",
+      "description": "알을 당겼다 놓아 지우개, 병뚜껑, 자명종을 책상 밖으로 떨어뜨리세요. 한 번에 둘이면 한 번 더. 물건들과 벌이는 알까기.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZY35bLvdXKtoFq4JmYDyweYJjtGCJBfKLEozuTOPhlLT_Jo5dWEOxTAcbzc1300WN_WY3t3Ag2iJHUmRoYbjxGa1KNbro",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZdtlsdqVYHll-vQZDUO724si7Vofu32Ke4Yt2ZKdDXSZCOfgc2rw8FkvMZwBckkqFFbpEyV5OMCg75ublo1_RalB_bFQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYOBgrICzOSU0YupM4m4EkFv99ipgIixxRdBurSshMClo3bjPygscf9zgMB7-SaHk8vz-hTABs4xSo_vihq5sMjjXKyRw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphajB4D0KpGsDXLTlczyEhBJqYu5_36en1xtlc9C52QazN-kxS9fUvALgt0zp2mim43kuu6jm7J0lmC1woPljqdsQPmmL79S",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZkSplDGNOXNb0psaSXGaB-XEqZTX28t_C3ntXbGPGGmUfFmtS769y16V7GEWTpojWZAfDGmXcm4jxEnwukehQDhiCJS52V"
+      ]
+    },
+    {
+      "name": "받아쓰기 모바일",
+      "package": "com.jeiel85.badasugi",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/badasugi",
+      "iconUrl": "icons/com.jeiel85.badasugi.png",
+      "description": "녹음을 글로 받아 적습니다. 휴대폰에서 바로, 또는 내 PC로 보내 처리합니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecpha0qa_0-EDCzHxTHXbbLNhrrnbjtNjmbWGi5Xdy173zEVjo7pVEs6OZCEp0yddOREyA1qAWPdf75_lXaPuYDwWLsELPRg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb4SQ9ISP8nWybj4EUYym2zPPftfdelWgKEDWKgRB4HMBAuJaCT1rVOKLZxbaLKgiX4WIqpkjLu2QGjbHAolchfyzayDNk",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYj7aJWjnzTqjNEvfUbrJxPHRcS05Qb_AG5D2nnuI2767V5RFBZcdhRnL98jSqwg2HT-aO2qcpzA5QV-4WwnmTQDYu2vJo",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZHJjpx2Aa8M5gcZNc-ng_nfvE3ClKRrqRF85vEVDQ-Tci3drzhg8X_HjxLgrA7uugtKBFDS9ygXSRQ6mQgJvBurCkSNGEp"
+      ]
+    },
+    {
+      "name": "배터리 모아",
+      "package": "com.jeiel85.batterymoa",
+      "platform": "android",
+      "status": "closed_testing",
+      "iconUrl": "icons/com.jeiel85.batterymoa.png",
+      "description": "휴대폰과 태블릿의 배터리를 한 화면에서. 계정도 서버도 없이 기기끼리 직접 주고받습니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZqN71iBOldbtuQeaMYaYlU_dXvdpJDy6gv60ovsyrNNT-JtJ6H92dmXZFD5akmEcvSoFyQW0Xk1YELhgw_GBsduwgMUgs",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZpSdaQyswExO8g79-zLtcNbe8j1tN7DbOA0uBixmgDetJdO3TF63IFrRdlJRzde_ZLuhqSr8kuahnfmVtHYeeHSVm2Tr9K",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha3ZSRXo3UrVgyac0OeufDQ1twA830ZY_l95L5OMrE7NDnPq4SntcVEsrE5ewnBZ_t1CbStefZKzUaThDxx1BpkplY_eYQ7",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaIb6O_ZA0MVdDRdBf-mw3xoh2Kg-hfRmmqrHbmSqI9IFHisb27fIxr6GmgBVFsb--AEDOqy3AIRAPOBEdJmYPM4w7rYPM",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb4s6OPmLVMdSBBj57QoyGa9lcy-70r1NQ6xKo-gRWT4B7q3EY1KUL9-2O65RHDvSNRy_IGojtqUUgQtSLEs8EkCv3NAA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbAL2IDCvgULSl5lb7X2lE_3Wp-fDLerufGa3zS1k-m20PJgsUp7TUqN9TdBPRHUTDr3CoeBoXp-iIJdWgsCKcaxbm8gSc"
+      ]
+    },
+    {
+      "name": "붕어빵",
+      "package": "com.jeiel85.bungeoppang",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/bungeoppang",
+      "iconUrl": "icons/com.jeiel85.bungeoppang.png",
+      "description": "여섯 틀을 손가락으로 쓸어 붓고, 뒤집고, 꺼내세요. 노릇할 때 딱 맞추면 줄 선 손님이 웃습니다. 겨울 골목 붕어빵 장사.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZD8tH2-Mij3eJcOX-Xph6IJEm6-Orw8WBk8e8TigKTws_hVYH6eR9PZ9PhniZQolG6NTVg4QeynCexqwvtlT49Nb15IoI",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZcYfJn6odervL_eUElQbBg1eKIci_UwxDiDFQhvKeL--oCNfLI7goEqgmMZZmHTre5sfIpkEkEDicr1CmzQOYaOMjrwWI",
+        "https://lh3.googleusercontent.com/pcsb/AEecphalDy0eLyZ4DeWxRMOorRx6l5cLLulLXmWY8InzhWVc7HaTclq_2au68kBC5hAPC469fOOEd7Q0nvAvGquYpsZVbvFWB5fs",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb_NM-d0MxnBUqjxx1Y1SFZ480V0saCBYCfA5l8wZctnmmIYIdoSPMi_LTMglZzAtYOwpd7OVuu6dVxQW9RX6lY5egW0Dk",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZJ44x0py0CJumCpPlUEFR4SWSzPT4G3tBei37BbGVVa296vsVLYTg-0qoTJP7VRxzxzfwRHsbfyn8Y4ljdQdQfDmzTiKw"
+      ]
+    },
+    {
+      "name": "Caduceus — Agent Console",
+      "package": "com.jeiel85.caduceus",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/caduceus-android",
+      "iconUrl": "icons/com.jeiel85.caduceus.png",
+      "description": "내 서버의 Hermes Agent와 대화하고, 명령을 끝까지 읽고 승인하는 비공식 앱",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphb_ixsNr_a3zX_EWO45CUispkx_JEvvHudJq45deRWICSRn3G1dRa4FrgwpoHQ6uH2K8xgd4y18BERFRgrnkCMQ963Tlg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZQTZcLc1axeemC2dxk2v5vaKj5IGqY8CzXa1Ap1JIrJft-kKbOmUmsNSzJyuSg3Dq8DnaItFAiNx8TbvaP3v_SkWz1EJU",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYlVLeVqYPQ7AuCCicWgnpaIiShTcOdelPmqvGUQZR-2rA40qvo-aZPzgqhKmAFss-c8dUNriPKGWwupZKSAUL8jwsr_g",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbAna6Lrg35zwW7go7RynpAULJAVMrD8HawfOwYPi7utG81t0MDZQUdooVB-Gr_gdaMYqKzaVrZv00de2zsdGdieQmvog",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZemOwI02KXFl-Qn9wxqDH2yRUk4NzMijeXc8PvRB-XKIepiBzdxxYXNtFE09RQuSaXAjx2kN3eUSyhMunD3aTpxU9czQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbaa_rMjeZ-niT9WmHFum87o0Il0rRTDwrCrWHyvvyUyRhX4nYDlJyYTDDL9WC-tf86jo5AMLQwdgm0OXrIhRXWUdSemxkP",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYehkteKeArr7YQ9sP--VegMFc8i1XExqviJeJMyodLw-9hPLGK4-fTu-Y4b6YQnZrWeCiU6X9cHVtdNv9igld4sjpjL2jI",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbqHRcpXkG-QwCBJ9xGJzb-23OWFHs7xZo2oxvW7F_OOzmdiuh2REx1URNdml4kN10sqyhJ6aOND3-JD9PpTJ0h7_-CCw"
+      ]
+    },
+    {
+      "name": "도토리 달리기",
+      "package": "com.jeiel85.dotori",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/dotori",
+      "iconUrl": "icons/com.jeiel85.dotori.png",
+      "description": "도토리를 굴려 닥치는 대로 부수세요. 5cm 도토리가 버섯을 지나 도시와 달까지 삼킵니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphaXZuP7dqT3BiU6pZOrTYX9LO-fqnvYUZ0XYY5iODiXVYMGwKjm5_Cgt_OJNBHGblTCSkUbIAqpl9IvoBM8i3sgEl_fmA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY7INR4E1KAQQVMKkScL4AmbanZIKdYj2u_0f8_m4bg-h9HauL7Z7uG33ROu__F3kfv6fvyaSulbQxbRW6r-U6cxMoIvA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ_tEZ2nj7eiUHwX0FuS_YLNzOJMhr7DTXcMFmA1KJROjSjRQgLhn7XYhGytCt12FGsVLjcrMVbZESlURxYf0sVfYV1Wv8",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbe4cCgQA3yRXYb9aBpaERJqsM4wtqVlwV-zBGdsYaRHj_72cxbMHlVtmUqpUW4gnONbNHJtsxxUm2awzjEusjnrof5j0E",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYoCB-FkM4XRX6nVDwtL-L8hCgVUtBtwrsWz2OxHFPeXiVgpgEJq7T95XdbziJCMU9erO6XhFoymXJL7HBk_z8IBqsXzA"
+      ]
+    },
+    {
+      "name": "두손 노트 — 기도 제목 노트",
+      "package": "com.jeiel85.dusonnote",
+      "platform": "android",
+      "status": "closed_testing",
+      "iconUrl": "icons/com.jeiel85.dusonnote.png",
+      "description": "기도 제목 하나가 밀 한 포기가 됩니다. 두 손을 모으면 아침 볕이 들고, 응답받은 기도는 밀단이 되어 밭에 섭니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZHm0E9BmDxhExcmROrLprk4lcp1OxCt0r3OGmuxIbsa4pfXJKHd6nO4zrqN11uNi2s6NQWd9kg81973VxdLjSggC2dkpQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaPdP_4Fc2WUk26EgHRajZ0p3nv4K7Fy5NufI5PPhUEmu2KfaHc0ne_7XieOIc8OHKU4wgw5gDNkQBWDs2dNIJOxxInVVw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphazCQX1pbjl4jUe3aN18SXi82PtdTNSG0gFiU0CqD2OZMOtuDnrzKvQA8wDNp9VyFrNzebh4YJeDEuN0C-k119PPvwRUw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ6k2DhjtmImJTa0iqJzGHFKJviMDgY1kOp41PaIIeDDzi0hys_L-6YGooQXzItzLEWnu98oM-rJBUlpaDBsA5lp2OTeew",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYH3s_TWR5xuJgVmgs3SCKu1_hCLpc2LcKF13VBlcauUSSmpYkMSfPrxFHDDc-QzbOLHa_g-DkRJzCAQU7LGAxFr46pVA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ-zIyblVE6r00HGhI0Lu6gDIdx-tGwvdFTAn__9UoMcNoXyX2RY7Ggr8eRN0h5XDibeHw9Up6ZMkmUCY9H68uRnWOImw"
+      ]
+    },
+    {
+      "name": "에코폴 — ECHOFALL",
+      "package": "com.jeiel85.echofall",
+      "platform": "android",
+      "status": "closed_testing",
+      "iconUrl": "icons/com.jeiel85.echofall.png",
+      "description": "황혼의 행성에서 위스프를 몰아 비컨 세 기를 깨우고, 코러스의 포위망을 뚫는 3인칭 호버 액션 게임.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphY2Gm2sqdErFN7j021siIaBypApR0tM7kQnAH3HhhDJ_-4NMN7jnXCOLSIPgmPFdGW2NA79jh6O1QN1N2qBwJFisRQlCyE",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZVbN-3fSqHWpTC6g5FtYM9SZzkFNF_n7lb7jJA4zYx4_1xD4sxXVG1YjMT24gsm0wgMEZ5SHnrXgpY2WNyDyUO1hnjInA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ5OieYTil13D6arbp82koTV4kn-Y4rJWmLMBU7CJ5schSkR-_VVLc1ljol6UzRd95RMlNvrBBBjATnU113FPcXNO83vEfP",
+        "https://lh3.googleusercontent.com/pcsb/AEecphad84pkjyHMbprbf-adVix5lIhWMWwLZQG2lEYRWp0Za1EiM-5ZNmX53pQFunfC-oZe3PvejXmWBEeUWu9TkfsUSpvWmtY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYX-NOVK8zH9yimbt7lm5LFQQS3xTHU5ttZXJ4VdLBMniVq5ysMXdh2XfTj9FcgB7-LlWdxAzaXh7fwKk38O5apkgdZjLk",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbIcrqrFpgUSr2k5w2LDT8XZwBbFFHDudcDM-Rri89ETj6sCY6sf1xdkWGoCgeIbPJkEB7wcEsmOCBj6PUJBhRnetYixp0"
+      ]
+    },
+    {
+      "name": "얼음 깨기",
+      "package": "com.jeiel85.eoreum",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/eoreum",
+      "iconUrl": "icons/com.jeiel85.eoreum.png",
+      "description": "빙하의 약한 목을 눈덩이로 끊어 통째로 무너뜨리세요. 얼음 속 유물 18개가 기다립니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphbRRfJ7biFeM_JX0T7e7Gl-ZWXHI7nQEY8VaMR9fCxcO5bI6zwQt1UMEtpFYD9NDbKNWoSDP8ON1nI56-9hbJzLV9WELWQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYwzAhUiqqKMarsiVsVEN3RYnCsUuSQ0L7_zNr_rQoWwNIZALQ1NfBeM7YQEN50otJEE8so2v_6yzhceCw7DRSRA9cXEA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb49noDg53hoP_G2JMQZb3Durx73vDcfubAy7ms5uPki6zVr4k3fdUgNcsXdbo9fZkP-k-VHJG8gfhIlvNfGq1IMaBku72g",
+        "https://lh3.googleusercontent.com/pcsb/AEecphakH_DogVRKgOwGcD3te5Uy6XlphAmLt8AiopyBiShATwkUSfPlA4_ts72hZCj1fUKJVcn7QA9P7UaDCv8wjU7Ya0KsvrvE",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZW7MxwHOB62slgqy03d6GIuIkxYb8SHeyH13NfTQLaSejsHbuUFcdT3Hy9Sg4WsCV82y-mDAfrSfR4I0q4NAuBgbHDvA"
+      ]
+    },
+    {
+      "name": "장단",
+      "package": "com.jeiel85.jangdan",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/jangdan",
+      "iconUrl": "icons/com.jeiel85.jangdan.png",
+      "description": "도깨비가 북에 내려앉는 순간, 덩! 그림자극 속 호랑이가 되어 장구로 도깨비를 날려 보내는 리듬 게임.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphb4nPxFwFWylEg9ZZlt6LrybBGJ1e3J3XO5TYhu1qQkDVs5_myhP5GFWvd4nvfqGLjsijz3DinIgqok1IOOr6nRzstyfkU",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYDpN9WLvV6e7RJbxrl4NXxuYJdZrTsRtX67t66T2kr8ngMT2yln-VVUak93tS_Q07OAS_GNUOC0HMs7zycQFe43-R6SeE",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaK055jhge-2iGvrWBqmXorksVjxXzGjQeb5bic_PZ6Go8pScoKFbyGcioUcBy67aNpMYYz0w9J7LuTy7mSVe9__RBL6yQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb3YEXgshvJTYt9SrlTo94Y2V9RmYtKlXfDrzEdUFFHIl2vWzN_BeEghsMFpOTBKYLetXMvUhhNGdIUEytYdwrtMTDkUfU",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbX17uXHDJp1oqSiDbVI7l2_21b3U75vV-G21nVJUnwZl-73QcmB277DY5TLhuiwUt7N89BfENTGdJjJsktC6pvZJDSJw"
+      ]
+    },
+    {
+      "name": "Lumen Hollow — 빛으로 버티는 밤",
+      "package": "com.jeiel85.lumenhollow",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/lumen-hollow",
+      "iconUrl": "icons/com.jeiel85.lumenhollow.png",
+      "description": "정전된 읍내에 다시 불을 켜고, 손전등 하나로 그림자의 밤을 버티는 생존 이야기",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphb_EylzlIDwr749eLH_H7ILPj2TXuk46PkAsEzu7Ljm8jSP2c_91qfq2mQLQVDuQHN_s_JY19ptmXJbEGrulVk_Mfwj3w",
+        "https://lh3.googleusercontent.com/pcsb/AEecpha7MuM9ah7456aVE6flvhAfI536diB0nINL4KPlAufslK8l7Euj9oYNEcfxLouCUPuYL1jA55-VO3c28gUVQ2gWP3qNErc",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaFZyGHJfLsMSeasM07uftqO2zrpfk_zsNBteiBS11X97BNHQRhnT4RiXmcNak3SZ7U6tVV5j7ZmbTkBzlT1_aZZQemzg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbnXAJzthpwB78S2MXaW-4kR_awLWlrhxaZguOAnayemrsd9b169JnjWsWZOkdeb6A58LNkMb-FzGzp9aFWION6AxdxrQWm",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ4bfZHGh7l5qB7Lr5G-r9lv8XH6WUE22Fg27trgahRk7WKpR8KG8pBpoPRxIEwRWCpAkBo_FAEXdufZW3y_ryTDHvDlwg"
+      ]
+    },
+    {
+      "name": "미끼",
+      "package": "com.jeiel85.mikki",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/mikki",
+      "iconUrl": "icons/com.jeiel85.mikki.png",
+      "description": "잡은 물고기가 다음 미끼가 됩니다. 전갱이로 시작해 더 큰 놈을 걸고, 줄이 끊어지기 전에 감아올리세요.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphaCNf7X150E9ox9ir1pvxdvQpjRwkHFEQO6UyCA-GQQuGE-k4u1-HceI7S1VOfEpWNltej0PeSpafZS_pyTScZbiBw_UsM",
+        "https://lh3.googleusercontent.com/pcsb/AEecphagh8Qae6PtcwGp5LtV0OnzBml6-tZUixQ3ye7ThI7vgxnWwVqx9KdNXxYKKFOL6IUS93PTMkvVPOAQpCQA9ccHGw0ZuNY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ-ZkguY89q1IMDiXIhOIuBYiXcqkWpoFOvyxmnzFO8vXO6jzgoVJzI8LenUkI-Oeu2gfQPAg-gPe3otVSKENWVIA03N04_",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb9lMpadnb75gQeaegZLPjnZixkhQadzB--t_wBr3pWEUGG3VchmjnRokoV_Nhpz3ej3b-43dlosRAiVqVEMvKxqOVgkw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbqLwX2tWpDvZfQmVt84MpkAr3UkzUUZd6CsgqQ2lCFuzQneZ-_mBBhnTzCw9E1pJRbyYgqNAmf2Mr0fvmQrP0URCCr_Yg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZpjvWpGJJYLVLomOxNGPLc5B5c1b2DUQHpjn0uEnHjbFusIfy-Hl4-uig24L-PFtHRRWTlg5H7WvMP-LppFirKayDwehw3"
+      ]
+    },
+    {
+      "name": "골목 제설차",
+      "package": "com.jeiel85.nungil",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/golmok-jeseolcha",
+      "iconUrl": "icons/com.jeiel85.nungil.png",
+      "description": "제설차를 끌어 마을 길의 눈을 밀어내요. 쌓이고 흐르는 진짜 눈, 부품 12가지, 터보. 길이 뚫리면 버스가 지나갑니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphYptzQW50czmdWg2BFgAEPhQYwIOlYytnllenWyAavjXjbiynJcx-NZ5YN6ooNJUz7OA8RZPWvWLEYXP_1oasMDKKmPDSI",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbrw4BKNABYQ1A8nZaOOQcnmm5wM9UUPIFysBPreaPRch-JrAQbJ8sh_Ty5hRkVPinDF2f_vx4TeZC_vTFjcsT_qNULpw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaeXvT2Gfx2n3N_uDAYvkMX5N5W_CQHMHXdhjFDNGS84GpjBwC1m7AsoO7cerUbloIk9AYzKn1PUgTdoeQApows065xvvM",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZRNDvuDhfb1HwML1r4BELcEXMnvaNbmWHVTjFfZ8H8j6bjP1W85fKBZ9zUUmkrTIAq5BzikdXYf_7ejlLkzPhnOMhInHtr",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYb6edZu63Ek8-a7_EF1ji1eVI18PDRO6S3KHdDS9bPyDEzVWnLUHBNJMcu96IO_zU6HNhuDVDC4QQ_CRRjsgrugtBY05c"
+      ]
+    },
+    {
+      "name": "오목",
+      "package": "com.jeiel85.omok",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/omok",
+      "iconUrl": "icons/com.jeiel85.omok.png",
+      "description": "다섯을 이으면 돌이 날아가 상대를 때립니다. 재주 있는 돌을 모아 호랑이, 도깨비, 산신령까지 이기는 결투 오목.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphbYdy-xbEyE_eDpjT5M--iagseUbGnob1IX0Sxkz18mTb5eJIekVoXTKqdPB8ygZZ8-_Hz5XRh484U5y1RcavBi9uQvkm8",
+        "https://lh3.googleusercontent.com/pcsb/AEecphay6FVu5n7cQ39FTXW0AnEHmGQ5xLkkWz0vJ2lQr5iAoUhQbPXXMBkwTgEkJiwMB0bgio1cpn0dQQdCSqHig_FZF0NFSw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY4788dATSrJQa5RA5s0wLR_uOWRhPjqnZBPXDQe-lIyvV0UXjLoDZolYDThqJi7iGHwQ2ncvCAjtw5FfLKJYGa6iWYisRy",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbkJDOUOxIxwnMu91Qydolsx-VctJdGIItzZq3u4NRLVN9GfXSDH6gfJCbymAH89ITxMXPp5tA68aBXW8lkAKD8phniOw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZaEJG7FVgW9C3dpxJQCNKm8uy-1NmAHyQ0OOCUnOlecfCT7rxh0E6MR4z7Hl4VDVAKvKyz_U1TkrDZsZWtR4RDsU8uLaav"
+      ]
+    },
+    {
+      "name": "팡노바 — Pangnova",
+      "package": "com.jeiel85.pangnova",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/pangnova",
+      "iconUrl": "icons/com.jeiel85.pangnova.png",
+      "description": "떠다니는 공이 모이는 순간을 노려 연쇄 폭발을 일으키는 한 손 게임",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphbDhikv3IBUa_ll6g9FXRF_LRA9s9UXVR1S7bduvpq92GDACVHKVtTwe604JusWYXbzR_x6uqxZ5vWq-lXiZQ3ZII14Ew",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaty8D4prQ87gk3aNP0ykYGayGBlzvipKRgUWLogWzoLdXmftzwGYxtea4JHNA36tZNDwcmAcPnCU-hZZ97yUcK5nC0qDU",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ5oem5k4WLBbWeKKMm-JAkR9Ra-0HUg6MmYBxQMUVxcFeWdON7ayEevUcKfT03i-pk-lh-5bc2E-P85DMDix_2U40me5E",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaXtGsqZU3hEn_OV65tnymO7qdnALQnZpPpFuoKremUhgF-yMPTw42q19IXA6Ay5wDjAZI9QjFIiSJrO9ZWc3D8i4qKIi8",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaiwDJRPT48kHhVWqmMN5QUQLEwQoHGaG6jXV9yhwGMvhgiMPQFDampG6lGje8uFd6I8k4sgaM9pofr-XIEPUdfk_qdoQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZlgBHf-UIGV3ctsgLhIYoNs6Dl2i47bh3nnKuy0tyRjkyRboGWUvIq84W5XeqD-1VmeES_MdNWCJRd15DYZRrdOHEa4Q",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZI_UX5o3uv1JWvFfo4tc-Y0W2I8KjvPk5dAVZ-ub2e_RkvPJ47eQnL0reKJe3V7KS0vATPaE5VjC-30MB17N7UjmvWHyk"
+      ]
+    },
+    {
+      "name": "인형 뽑기",
+      "package": "com.jeiel85.ppopgi",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/ppopgi",
+      "iconUrl": "icons/com.jeiel85.ppopgi.png",
+      "description": "못생긴 펠트 인형을 한 움큼씩 뽑아 올리세요. 무거우면 후드득 떨어집니다. 부품 20가지로 기계를 뜯어고치는 뽑기 게임.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphYPOsSnX1mReT2bvsWXnT8jbAIAB-VzF2Q04fB48LY3kAmLEMZk7RXsxjpVuOzvXZVm68FEBUBmaQedpObX4lMB-9qtTD0_",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYu8dtKvXHwafR22dYgMSRU8xs8ZkNN8gSpwy4zAH8VA5ybZyoO37pv0c051N7-K1ExJkggr95YB1yqhxG3XM8vDdyzkQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZjpCBZ7l4f4N90Qb1ys_VYZ4tPNY9vgDCJwYNg_1Cao550mOrsarHV0t8bf836M-NBVUfKcAvQ_emSK9zuvf7b9V6pJw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYeNpTvq_jEOPROvH-NS2oDCydj4Uj5emSJ-paMFxJN9gU_9qEpSmTR3l-DCltYRB-H_2BZVt9zHIPG0w6Bp6zNoXYotg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbPUZaH6zyHBAsKMWrxVIM2bwsRNiwp6g0LMwjf7iw4fTypoTlXVygwKQuya2NniNOp-UbIyNy_dxlbLXDljGz8xd9Omg"
+      ]
+    },
+    {
+      "name": "소담 런처 — 조각보 홈 화면",
+      "package": "com.jeiel85.sodam",
+      "platform": "android",
+      "status": "closed_testing",
+      "iconUrl": "icons/com.jeiel85.sodam.png",
+      "description": "볕 드는 창에 건 모시 조각보가 홈 화면이 됩니다. 우리말 시계, 초성 검색, 인터넷 권한 없음.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphYkI5pOtr8PfRgZCwHqu08ZLk5N-aTBHYqHeobo4iYGV35qTgTGkTZydWDtYCEa0vS7dcywQRPpJiIPO3K40aADYLnwdOY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZP-5RPxK8Zjhd1OMMsNK0BUYMTL6Bb1yHtGgmZknGlY8QyYHCUEId69hrhf3Iie9O7EocZHHxuBmrU9Ex9j2ncLjR1oWo",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYiQ373Nk_KoiDLathVN-egk4sQIzvU5woGDvRHXU1C7mOyHsNOvAFXubxg_EJ5lNwqXJsVpFtWsT8luBUygITMl93qWA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZpV7iiOjcG18pAQM4uLJHAGlJeRN7nvB5T3pH7lD1nqKZsNba3g-C-qmOn1YyiLfwmys_gnzurvKbmAwLp_W4fb2ocPVo",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb7XDV_9pMaWeEvwtArJUAKu00MsiqbxEG6f4Ery35wUNy5Ut-1ylnXM_aiZAhl7pD6BnBoeLPKHg70o77bQsna3Sgekw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ0mBHagkmgzAdeJy7bjowaKy4zHpHHtmkKH5HEUQ6DpdUqitwpDj__UVAAFSivY52j0fMA6aOgnSqSgNctMlyEJEuPxFw"
+      ]
+    },
+    {
+      "name": "송이송이",
+      "package": "com.jeiel85.songi",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/songi",
+      "iconUrl": "icons/com.jeiel85.songi.png",
+      "description": "새총으로 열매를 떨어뜨리고, 상자에서 합쳐 키우세요. 연쇄가 터지면 수박까지 자랍니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphYLN1LAoy2ocCz7WuLOh_e6ANYak8qKFjHO2Af_v-eE6LjH5Kr9h5Wo1FiECptgYeig2uA1YLaHfoH9E4_tQhqz66KFs_AY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYR3igJCj78N0XPx5G_nmRbngrW5xnbpaXhMIIc-KChzojcTDQtdUgiuo2XcnNu7IRs-dN7txfy93VriymnW7auO4pIeQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb_soDDEgvxBwATpa3tSIGTKbNwxtAceiid-8xGZNXCJHckt9d1kUYGtMI_qlVZjjfcj_s_beMvm-U0S4IECpac-AfbzA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZr2h9dvHxyRno3gFkVRycc4aDOsTFoaW5JO-H3VhRYNTt1hiE6tFU76BX3CsxxhQDXTwtBl6vvHi8UFXgEhw5cwQ2U8A",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYqInSho71LAMOdIJdngwc7xAZdrk3T91-RKmhaLfRuvOeckKEn7XNNhliTyeK4E-7bU5va7WNaeYh-nYp3QFI-fVu4Hw"
+      ]
+    },
+    {
+      "name": "눈썰매",
+      "package": "com.jeiel85.sseolmae",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/sseolmae",
+      "iconUrl": "icons/com.jeiel85.sseolmae.png",
+      "description": "눈사태를 탄 설인이 쫓아온다! 손 흔드는 친구들을 태워 길게 잇고, 셋이면 하나로 키우며 산장까지 달아나는 눈썰매.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphYH5vSrIVKaeWTZRhhTq_t_ynOWnL9ohYl_4bUZmE9MQGNbyq7jp-_8jBhE0V6Yhi2DJ6taVIH56AM_05BVdtnIqPgVWqg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYW7UhQ9pbYf-GMViC6KE4zeg0sQtHsGX1bq02OPac2j4auUCvU_DVbTyunzb9oStJxpLiUQdblRwUZEB8khoDOc-BCHrI",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbNmat-Jupsc0SJNOEMJHmQ-5W_C4MKCAjvdpSwt4mO0QNbztd3WZVNggyJ0UGsMV6_Whjx6TYen9HNvKpjdL8bnixapyw0",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZup8NDRJMAhc0x8v7fYGu6n_pxujimBwNtun640bVCb8rH2k_60ISmq3MLwne6ldsU4ukn2USvudDmPCquXH0D8hpMKA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYhfjbB-FIStOERhQz__iX6DRuF9NQcFq7axO9qBgsvc_XC0SFWL7tdYrHNFIgecrQMxKxwcwfsZEcfddlVI3csfE4HYxZv"
+      ]
+    },
+    {
+      "name": "테일라이트 — VPN 자동 재연결",
+      "package": "com.jeiel85.tailkeeper",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/tail-keeper",
+      "iconUrl": "icons/com.jeiel85.tailkeeper.png",
+      "description": "Tailscale 연결이 끊기면 폰 안에서 스스로 다시 켭니다. 루트도 PC도 필요 없습니다.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphYUsHM38TbOPl-ihxk91Jyma4vzsbAMprFPb-gyuDdq5h0iZfWPhceYLNvi3EC34OKzwbfXe1LOb4iRq3eIkjWzYCSgpA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbzyAvlPV-H_bQ8Isi5yz26a58I9N_d26OXBMp79n0y8M1vTXE3-f4SYPMMKQw1PUv9WTvpYtVQSGd7ii4qr4w2epqUQpNs",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaKfzyM7fnfRA9uOV1a-YU28AEjDnA5vvQViZVOknAxsdtpRyv9LYD5WFDxSz91EaHyQAmK4ubanHeYEupDg9TwazS0ZYg",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYxj8YA56KQuOBK9CPowUh5gsaP33wnPFKFOGRVcxQtt8VWF5_oWCQ6qjJoUMHs1uo1Kq63Qktv6NOow1FIrknJ_YL50VA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZWwlgW0G26p2fMLpspQ6chV0QzjfaCOdzrGi_tirOmTUXJrA4XMTqdgmOLNzHBGwNk8RWCnVg94-azKxD0uUZhVN0yOlo-"
+      ]
+    },
+    {
+      "name": "퇴근열차",
+      "package": "com.jeiel85.toegeun",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/toegeun",
+      "iconUrl": "icons/com.jeiel85.toegeun.png",
+      "description": "일하는 동안에도 달리는 밤 열차를 키웁니다. 하루 몇 번, 30초면 충분한 방치형 게임.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZCZ2Fl3qTZ0BZM69oC62vKW3Ecp9BHXSeXm4rGWvi1JmuxhCyH5lLjumEUwmFl68J4raQxxmOUlCgUjM9UVmqSnQ577DA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYDbAewqCDQNPT3EVUTbuxFmyszBhgj3mljkg2JOh87zWpqOzCReO8wui3FaCNlZbTzOyYzUzVPli2AsVSg2582QgATZgir",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaitJVKAR6s087_K4W_HSVZsPLJ0QsYAmrwruAIPza14_ZI96ge97lKJmCJosgaHJ3AN5ElBz_Agrs3hH7iCafp_OM7vXA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZmSg_tJlN5h2YyMjMd1puKHFa-1dR_xSBJes6HpwJdNk6OlfYS-EfQJgltYqtblGOxQQ-mfh714klXW-MeaogcCQY5xZY",
+        "https://lh3.googleusercontent.com/pcsb/AEecphbtP17roXt--L_T0n1Yq9zZQHqIK2kBH5xI576x5YntA90EGfpiCfQzAZwtuwi6n9Vqqy9_w4fB_UnAwwik_dnDWnR_WLc",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaCNhQ9OMWmwP_hit-9BrI8XPVXU255cxrtM4RtLfCfdjMqL1olZe9KDs78fTD-LYEBVZP4H9S8YTCArd9gD1U8tTDugIo"
+      ]
+    },
+    {
+      "name": "때 빼고 광내고",
+      "package": "com.jeiel85.ttaeppaego",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/ttaeppaego",
+      "iconUrl": "icons/com.jeiel85.ttaeppaego.png",
+      "description": "꼬질꼬질한 도자기 손님을 쓱쓱 문질러 반짝반짝하게! 물이 식기 전에 때를 벗기고 헹구는 때밀이 액션 게임.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphbi202S8TUQjU06sZClTQJGFTPo-CaQre4hIINBhJfvW21p4yHitBltZQ1SVlh5MSPDUlOrjMMD89b3r18caECVqz-ARGSf",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYV5yKPLqL2x3MWsdRXs_jVmbC1jvBn6oKlacoHqJngtZtaEdjzoPCvp2GT2_wKeGtK95azgnhJrkxzkxLTFltJScob7QA",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZcdvFaNl3RqKqNGI08AYO-Blvzc5CcH77ik09dIaK7BDnw-7X2_2h_ATKblomtqSz7j6oRBoLQmmirsTmyLRfXLnwnAmd3",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYSTGekFvp2Y1O0v7Yc9xc4f2J_i-_wimStzhLG0FwCxDocsEgTD7QoUdYT1WRXg02dPbUBXq1il21OWenaB5O8YIkQiDgt",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYROONL_fJSrMvb_NoG83nZAJbvITrUDo7bqGAMWeMtcL1-AWCwkgZTbydPwQGtEEx5mwj8EaHGRLLKvxMPXj-QxBPkltwo"
+      ]
+    },
+    {
+      "name": "원카드",
+      "package": "com.jeiel85.wonkadeu",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/wonkadeu",
+      "iconUrl": "icons/com.jeiel85.wonkadeu.png",
+      "description": "차례 없는 원카드! 무늬나 숫자가 같으면 먼저 내리치는 사람이 임자. 2, A, 조커를 받아치고 한 장 남으면 먼저 외치세요.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphZ7qqcOYX7kkSa08WypsqVtiqLYOtW2bJyS1U0T70C_vsYOb8mJo4nendOYGtjv6wrScHkT_kvLosE6loU3vaHbakmp8A",
+        "https://lh3.googleusercontent.com/pcsb/AEecphb7T3S0vbaNO9PXo_ObxVWE6r6yrDDcOPj_5Ks-hs6B1Bc77LmulUBw9_Dh7uvYSqw16Iwj5RqICxH1kC2curJJ75SIqw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZYGuDMl6txemf7UUFZEh8U5oxLva4C52DyWh0JeDs0vQ_frnTwP3visWbGI4drf5iTshsmsL_krLbKtobaqPXRHfo63g",
+        "https://lh3.googleusercontent.com/pcsb/AEecphby_y0myqmXsOVNx4o7-lPQwYlSK3xU4jLFpK3-QXu290JaMHq7KXCdKPmO7uH2LZStOJkAg8Wfut30ry6cc2Y06dT6DYk",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYQkYK6yyhbHGUi9gCGsRumaJGQeDW4OHDOx2ioeUdNQ8EQ2EjUNvSxdFFZ33BQFBdwsCtnqqgk0Fc-KqwjtorEH-9nLQ"
+      ]
+    },
+    {
+      "name": "윷마당",
+      "package": "com.jeiel85.yutmadang",
+      "platform": "android",
+      "status": "closed_testing",
+      "githubUrl": "https://github.com/jeiel85/yutmadang",
+      "iconUrl": "icons/com.jeiel85.yutmadang.png",
+      "description": "윷을 던져 말을 몰고 윷판 위에 집을 지으세요. 윷과 모가 터지면 엽전이 쏟아집니다. 업고, 잡고, 불리는 새 윷놀이.",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/pcsb/AEecphbOK6f388Mo4SGiPSiFJPrMHmo2LUs6uShyTrPO1ZCdelb5yCq7zh6doXnmWt5BDM5qLLs1577o47Dx4BSh164zUzfQbw",
+        "https://lh3.googleusercontent.com/pcsb/AEecphZeGOQCcNnY0fS_f5z-HjnPfnW1HTdDT2VWfgHJSDrzlo9S_M-Aob4fRuG2RfZbQTM2MF6LeyNRYO90IGYxx4izlkgz2J8",
+        "https://lh3.googleusercontent.com/pcsb/AEecphaitwGkiGe7wVoAm7MYuyrn0R1FwzLxDcaljkdBGwdTc7YIOQsZDmfpaMgqd-ImWEmuepApDpO9-4lfmAOdqBLYsLRZDzQ",
+        "https://lh3.googleusercontent.com/pcsb/AEecphY-rlzytku9jCvatsQvVfmsDbiz_W4_z9a5GciIn26mN-QVrFf4FZt9uY31hkcjqA_ma760y5mrqUj2bsSeixmyno7zNik",
+        "https://lh3.googleusercontent.com/pcsb/AEecphYZYhWoQ0SJ2B0Dflu2S-fjGuX36NxBZgACxJlMdxi60sQMxF-NjHyN3mxaqdo8vsj0wuxcBtUpV5uMTH1PdffxXf8XJs4"
+      ]
     },
     {
       "name": "DualFrame Recorder",
@@ -214,11 +766,11 @@
       "iconUrl": "icons/com.jeiel85.forestpetgarden.png"
     },
     {
-      "name": "가족 차량 관리 — Daddy Car Book",
+      "name": "아빠 차 차계부",
       "package": "com.jeiel85.daddycarbook",
       "platform": "android",
       "status": "github_only",
-      "description": "차 관리할 때 놓치지 않게 해주는 아빠용 차량 노트. 자동차 정비, 보험, 검사, 주유비, 세차 등 완벽 관리.",
+      "description": "주유와 정비를 적어 두면 연비와 소모품 교체 시기를 알려 주는 차계부.",
       "url": "https://jeiel85.github.io/daddy-car-book/",
       "githubUrl": "https://github.com/jeiel85/daddy-car-book",
       "iconUrl": "icons/com.jeiel85.daddycarbook.png"
@@ -234,51 +786,51 @@
       "iconUrl": "icons/com.jeiel85.clearpdflocal.png"
     },
     {
-      "name": "Daddy Weekend — 아빠 주말 코스",
+      "name": "주말 코스",
       "package": "com.jeiel85.daddyweekend",
       "platform": "android",
       "status": "github_only",
-      "description": "40~50대 아빠가 부담 없이 주말 가족 코스를 정리하고 저장할 수 있는 로컬 우선 일정 앱.",
+      "description": "아이와 갈 곳을 고르고 하루 시간표를 짜는 앱. 기록과 사진은 휴대폰 안에만 둡니다.",
       "url": "https://jeiel85.github.io/daddy-weekend/",
       "githubUrl": "https://github.com/jeiel85/daddy-weekend",
       "iconUrl": "icons/com.jeiel85.daddyweekend.png"
     },
     {
-      "name": "Daddy Log — 두피케어기록",
-      "package": "com.jeiel.daddylog",
+      "name": "두피케어기록",
+      "package": "com.jeiel85.daddylog",
       "platform": "android",
       "status": "github_only",
-      "description": "두피와 모발 상태, 각도별 사진, 케어 루틴을 기기 안에 기록하고 변화를 비교하는 로컬 전용 Android 앱.",
+      "description": "지난 사진에 겹쳐 같은 각도로 찍고, 약과 관리를 챙기는 앱. 기록은 휴대폰 안에만 저장합니다.",
       "url": "https://jeiel85.github.io/daddy-log/",
       "githubUrl": "https://github.com/jeiel85/daddy-log",
-      "iconUrl": "icons/com.jeiel.daddylog.png"
+      "iconUrl": "icons/com.jeiel85.daddylog.png"
     },
     {
-      "name": "Daddy Gift Tracker — 경조사 장부",
-      "package": "com.jeiel.daddygifttracker",
+      "name": "경조사 인맥 관리",
+      "package": "com.jeiel85.daddygifttracker",
       "platform": "android",
       "status": "github_only",
-      "description": "경조사비, 인맥, 일정 알림, 통계를 로컬에서 관리하는 한국형 경조사 장부 앱.",
+      "description": "누구에게 얼마를 보내고 받았는지 적는 장부. 기록은 휴대폰 안에만 저장합니다.",
       "url": "https://jeiel85.github.io/daddy-gift-tracker/",
       "githubUrl": "https://github.com/jeiel85/daddy-gift-tracker",
-      "iconUrl": "icons/com.jeiel.daddygifttracker.png"
+      "iconUrl": "icons/com.jeiel85.daddygifttracker.png"
     },
     {
-      "name": "Daddy Heart Journal — 마음 일기장",
-      "package": "com.jeiel.daddyheartjournal",
+      "name": "아빠의 기록장",
+      "package": "com.jeiel85.daddyheartjournal",
       "platform": "android",
       "status": "github_only",
-      "description": "글과 목소리로 가족에게 남기는 마음을 기기 안에 보관하는 아빠 전용 로컬 감성 일기장.",
+      "description": "아이와 아내에게 남기고 싶은 말을 글과 목소리로 적어 두고, 정한 날까지 봉해 두는 앱.",
       "url": "https://jeiel85.github.io/daddy-heart-journal/",
       "githubUrl": "https://github.com/jeiel85/daddy-heart-journal",
-      "iconUrl": "icons/com.jeiel.daddyheartjournal.png"
+      "iconUrl": "icons/com.jeiel85.daddyheartjournal.png"
     },
     {
-      "name": "Daddy Mode Switch — 아빠 모드 전환",
+      "name": "아빠모드",
       "package": "com.jeiel85.daddymode",
       "platform": "android",
       "status": "github_only",
-      "description": "퇴근길 3분 동안 일 모드에서 따뜻한 아빠 모드로 전환하도록 돕는 로컬 우선 마음 루틴 앱.",
+      "description": "퇴근하면 회사 알림을 맡아 두었다가 출근할 때 한꺼번에 돌려주는 앱.",
       "url": "https://jeiel85.github.io/daddy-mode-switch/",
       "githubUrl": "https://github.com/jeiel85/daddy-mode-switch",
       "iconUrl": "icons/com.jeiel85.daddymode.png"
@@ -308,7 +860,7 @@
       "status": "production",
       "showcase": true,
       "description": "예배 콘티 작성, 악보 검색, 통합 PDF 악보집 생성, 실시간 공유와 푸시 알림을 제공하는 스마트 찬양팀용 Progressive Web App (PWA).",
-      "url": "https://jeiel85.github.io/score-fetcher-web/",
+      "url": "https://score-fetcher.vercel.app",
       "githubUrl": "https://github.com/jeiel85/score-fetcher-web",
       "iconUrl": "icons/score-fetcher-web.png"
     },
@@ -328,7 +880,7 @@
       "status": "production",
       "showcase": true,
       "description": "넷마블 '몬스터길들이기' 쿠폰들을 일괄적으로 수집하여 복잡한 과정 없이 한 번에 편리하게 자동 등록해 주는 웹 서비스.",
-      "url": "https://jeiel85.github.io/mongil-coupon-web/",
+      "url": "https://mongil-coupon.vercel.app",
       "githubUrl": "https://github.com/jeiel85/mongil-coupon-web",
       "iconUrl": "icons/mongil-coupon-web.ico"
     },
@@ -337,7 +889,7 @@
       "platform": "web",
       "status": "production",
       "description": "Google OAuth 인증 연동, 실시간 글 업데이트, 클라우드 이미지 업로드 기능을 탑재한 Ruby on Rails 기반의 모던 소셜 포스팅 웹 애플리케이션.",
-      "url": "https://ruby-momentum.onrender.com",
+      "url": "https://jeiel85.github.io/ruby-momentum-web/",
       "githubUrl": "https://github.com/jeiel85/ruby-momentum-web",
       "iconUrl": "icons/ruby-momentum-web.png"
     },
@@ -353,10 +905,19 @@
       "name": "Claude Usage Tray — AI 사용량 모니터링",
       "platform": "desktop",
       "status": "production",
-      "description": "Windows 작업 표시줄 트레이에서 Claude Code, Gemini CLI, OpenCode 등 다양한 AI 에이전트 도구들의 실시간 크레딧 사용량과 알림을 백그라운드에서 편리하게 감시하고 모니터링해 주는 WPF 유틸리티 앱.",
+      "description": "Windows 트레이에서 Claude, Codex, Gemini CLI, OpenCode 사용량과 알림을 모니터링하는 WPF 앱.",
       "githubUrl": "https://github.com/jeiel85/claude-usage-tray-windows",
       "iconUrl": "icons/claude-usage-tray-windows.ico",
       "featured": true
+    },
+    {
+      "name": "받아쓰기 — 회의 전사",
+      "platform": "desktop",
+      "status": "production",
+      "githubUrl": "https://github.com/jeiel85/badasugi",
+      "url": "https://jeiel85.github.io/badasugi/",
+      "description": "말하는 사람을 구분해 실시간으로 받아 적는 가볍고 빠른 Windows 회의 전사 앱.",
+      "iconUrl": "icons/com.jeiel85.badasugi.png"
     },
     {
       "name": "LinkDock — 데스크톱 분석형 영상 다운로더",
@@ -406,7 +967,7 @@
       "platform": "web",
       "status": "production",
       "description": "큰사랑교회 박규종 목사 강단 설교 아카이브 ＆ React/Python 스마트 자동 동기화 배포 파이프라인",
-      "url": "https://jeiel85.github.io/kunsarang-baptist-church/",
+      "url": "https://kunsarang.vercel.app",
       "githubUrl": "https://github.com/jeiel85/kunsarang-baptist-church",
       "iconUrl": "icons/kunsarang-baptist-church.png",
       "source": "github"
@@ -553,5 +1114,8 @@
       "iconUrl": "icons/vaultsmith.png",
       "source": "github"
     }
+  ],
+  "hiddenRepos": [
+    "echofall-privacy"
   ]
 }

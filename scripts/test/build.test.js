@@ -6,6 +6,7 @@ const {
   buildModel,
   categorize,
   fromLibraryApp,
+  needsIconDownload,
   parsePlayStoreHTML,
   repoDisplayName,
   repoNameFromUrl,
@@ -159,6 +160,23 @@ test('buildModel: Play screenshots come first as portrait images at phone height
   assert.deepEqual(p.channels, ['play']);
   assert.equal(p.links.play, 'https://play.google.com/store/apps/details?id=com.me.notes');
   assert.equal(p.links.optIn, '');
+});
+
+test('buildModel: closed testing apps show the store screenshots listed in apps.json', () => {
+  const cfg = config([
+    { name: 'Game', package: 'com.me.game', platform: 'android', status: 'closed_testing', screenshots: ['https://lh3.googleusercontent.com/a'] },
+  ]);
+  const shots = cache => buildModel(cfg, cache, null).projects[0].images.map(i => i.url);
+  assert.deepEqual(shots({}), ['https://lh3.googleusercontent.com/a=h720']);
+  assert.deepEqual(shots({ 'com.me.game': { screenshots: ['https://play-lh.googleusercontent.com/live'] } }), ['https://play-lh.googleusercontent.com/live=h720']);
+});
+
+test('needsIconDownload: missing icons and changed store icons only', () => {
+  const a = 'https://play-lh.googleusercontent.com/a';
+  assert.equal(needsIconDownload(false, undefined, a), true);
+  assert.equal(needsIconDownload(true, undefined, a), false);
+  assert.equal(needsIconDownload(true, `${a}=w240-h240-rw`, a), false);
+  assert.equal(needsIconDownload(true, a, 'https://play-lh.googleusercontent.com/b'), true);
 });
 
 test('buildModel: closed testing apps get an opt-in link and no Play metrics', () => {

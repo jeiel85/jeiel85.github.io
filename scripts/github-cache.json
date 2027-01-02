@@ -1,6 +1,244 @@
 {
- "fetchedAt": "2027-01-02T01:43:30.964Z",
+ "fetchedAt": "2027-01-02T13:50:05.785Z",
  "repos": [
+  {
+   "name": "markleaf-android",
+   "description": "A lightweight, local-first Markdown note app for Android.",
+   "url": "https://github.com/jeiel85/markleaf-android",
+   "homepage": "https://jeiel85.github.io/markleaf-android/",
+   "stars": 174,
+   "forks": 22,
+   "createdAt": "2026-04-29T00:51:29Z",
+   "pushedAt": "2027-01-02T12:35:19Z",
+   "archived": false,
+   "sizeKb": 115887,
+   "license": "Apache-2.0",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 3676464
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 92268
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 5014
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 2903
+    }
+   ],
+   "topics": [
+    "android",
+    "fdroid",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "markdown-editor",
+    "material3",
+    "note-taking",
+    "notes",
+    "offline-first",
+    "privacy-first",
+    "room",
+    "sqlite"
+   ],
+   "releases": 166,
+   "latestRelease": {
+    "tag": "v2.80.0",
+    "date": "2026-12-31T01:56:02Z",
+    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.80.0"
+   },
+   "commits": 1439,
+   "workflows": 5,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
+     "alt": "Watch the Markleaf film on YouTube"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
+     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
+     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
+    }
+   ],
+   "excerpt": "A local-first, minimal Markdown note app for Android"
+  },
+  {
+   "name": "mvp-list",
+   "description": "MVP 봇이 하루 세 번 만드는 작은 웹앱의 목록과 작업량. 완성된 앱은 브라우저에서 바로 열어 볼 수 있습니다",
+   "url": "https://github.com/jeiel85/mvp-list",
+   "homepage": "https://jeiel85.github.io/mvp-list/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-05T05:45:29Z",
+   "pushedAt": "2027-01-02T09:28:53Z",
+   "archived": false,
+   "sizeKb": 2870,
+   "license": null,
+   "primaryLanguage": "Python",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 14055
+    }
+   ],
+   "topics": [
+    "ai-agent",
+    "ai-generated",
+    "automation",
+    "claude",
+    "demos",
+    "github-pages",
+    "korean",
+    "mvp",
+    "web-apps"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 76,
+   "workflows": 0,
+   "images": [],
+   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2027-01-02 18:28 KST"
+  },
+  {
+   "name": "nightseed-bastion-android",
+   "description": "Nightseed Bastion(나이트시드 바스티온)은 세로 모바일 화면에 최적화된 요새 생존 전략 액션 게임입니다. 플레이어는 저주받은 달빛 성채의 마지막 지배자로서 낮 → 황혼 → 밤 → 새벽을 반복하며, 성채 한가운데 박힌 나이트시드(Nightseed) 를 정화할 때까지 버텨내야 합니다.",
+   "url": "https://github.com/jeiel85/nightseed-bastion-android",
+   "homepage": "https://jeiel85.github.io/nightseed-bastion-android/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-17T07:36:06Z",
+   "pushedAt": "2027-01-02T08:51:10Z",
+   "archived": false,
+   "sizeKb": 108047,
+   "license": "NOASSERTION",
+   "primaryLanguage": "Kotlin",
+   "languages": [
+    {
+     "name": "Kotlin",
+     "color": "#A97BFF",
+     "bytes": 427779
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 96278
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "bytes": 27164
+    },
+    {
+     "name": "GDScript",
+     "color": "#355570",
+     "bytes": 21762
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686a5",
+     "bytes": 20602
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 8694
+    }
+   ],
+   "topics": [
+    "android",
+    "gdscript",
+    "godot",
+    "godot4",
+    "mobile-game",
+    "pixel-art",
+    "strategy",
+    "tower-defense",
+    "indie-game",
+    "jetpack-compose",
+    "korean-game",
+    "kotlin",
+    "offline",
+    "rogue-lite",
+    "single-player"
+   ],
+   "releases": 3,
+   "latestRelease": {
+    "tag": "v2.0.0",
+    "date": "2027-01-02T08:48:05Z",
+    "url": "https://github.com/jeiel85/nightseed-bastion-android/releases/tag/v2.0.0"
+   },
+   "commits": 57,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/assets/img/key-wide.jpg",
+     "alt": "붉은 달 아래 성벽을 오르는 전령을 베는 장면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/store-assets/screenshots/ko/phone-01.jpg",
+     "alt": "적을 베는 밤"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/store-assets/screenshots/ko/phone-02.jpg",
+     "alt": "벽을 오르는 전령"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/store-assets/screenshots/ko/phone-03.jpg",
+     "alt": "낮에 짓는 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/store-assets/screenshots/ko/phone-04.jpg",
+     "alt": "축복을 고르는 화면"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/store-assets/screenshots/ko/phone-05.jpg",
+     "alt": "황혼의 계약"
+    }
+   ],
+   "excerpt": "밤마다 벽을 타고 오르는 적을 그어 떨어뜨리는 성벽 디펜스입니다. 낮에 벽에 짓고, 황혼에 계약하고, 일곱 밤을 버팁니다."
+  },
+  {
+   "name": "jeiel85",
+   "description": "EL Studio(jeiel85) GitHub 프로필 README",
+   "url": "https://github.com/jeiel85/jeiel85",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-04-28T08:26:05Z",
+   "pushedAt": "2027-01-02T03:30:54Z",
+   "archived": false,
+   "sizeKb": 61,
+   "license": null,
+   "primaryLanguage": null,
+   "languages": [],
+   "topics": [
+    "github-profile",
+    "portfolio",
+    "profile-readme",
+    "el-studio"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 62,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
+  },
   {
    "name": "pangnova",
    "description": "팡노바 (Pangnova): 떠다니는 공이 모이는 순간 한 번 눌러 연쇄로 터뜨리는 세로형 원터치 아케이드 게임. 광고·계정·네트워크 없이 오프라인. 한 번 터치 연쇄 폭발 게임, Android · JavaScript · WebGL2 · Capacitor",
@@ -9,31 +247,41 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-23T13:04:35Z",
-   "pushedAt": "2027-01-02T01:42:53Z",
+   "pushedAt": "2027-01-02T02:04:48Z",
    "archived": false,
-   "sizeKb": 83265,
+   "sizeKb": 203435,
    "license": "NOASSERTION",
    "primaryLanguage": "JavaScript",
    "languages": [
     {
      "name": "JavaScript",
      "color": "#f1e05a",
-     "bytes": 141123
+     "bytes": 251752
     },
     {
      "name": "CSS",
      "color": "#663399",
-     "bytes": 9861
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1249
+     "bytes": 13118
     },
     {
      "name": "Java",
      "color": "#b07219",
-     "bytes": 1020
+     "bytes": 5034
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "bytes": 3153
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "bytes": 2911
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 795
     }
    ],
    "topics": [
@@ -48,10 +296,132 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 16,
+   "commits": 17,
    "workflows": 1,
    "images": [],
    "excerpt": "무작위로 떠다니는 공이 모이는 순간을 노려 터뜨리는 세로형 원터치 아케이드 게임입니다. 광고·계정·네트워크 없이 완전 오프라인으로 동작합니다."
+  },
+  {
+   "name": "threads-archiver",
+   "description": "Threads 게시물 링크 하나로 사진·영상·글을 내 컴퓨터에 저장하는 Windows 데스크톱 앱. 연속 게시물 지원, 자동 업데이트 · Tauri 2 · React · Playwright",
+   "url": "https://github.com/jeiel85/threads-archiver",
+   "homepage": "https://jeiel85.github.io/threads-archiver/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-10-29T03:19:46Z",
+   "pushedAt": "2027-01-02T02:01:30Z",
+   "archived": false,
+   "sizeKb": 959,
+   "license": null,
+   "primaryLanguage": "TypeScript",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "bytes": 256086
+    },
+    {
+     "name": "Rust",
+     "color": "#dea584",
+     "bytes": 33019
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 20672
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 19003
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1073
+    }
+   ],
+   "topics": [
+    "archiver",
+    "backup",
+    "clipboard-monitor",
+    "desktop-app",
+    "downloader",
+    "media-downloader",
+    "meta-threads",
+    "playwright",
+    "react",
+    "rust",
+    "tauri",
+    "tauri-app",
+    "threads",
+    "threads-downloader",
+    "typescript",
+    "video-downloader",
+    "windows"
+   ],
+   "releases": 17,
+   "latestRelease": {
+    "tag": "v0.11.0",
+    "date": "2027-01-02T02:08:59Z",
+    "url": "https://github.com/jeiel85/threads-archiver/releases/tag/v0.11.0"
+   },
+   "commits": 77,
+   "workflows": 2,
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/jeiel85/threads-archiver/main/docs/screenshot-done.png",
+     "alt": "미리보기와 저장 완료 화면"
+    }
+   ],
+   "excerpt": "Threads 게시물 링크 하나로 사진·영상·글(작성자가 이어 쓴 연속 게시물 포함)을 내 컴퓨터에 저장하는 개인 백업용 데스크톱 앱입니다. X 게시물은 함께 들어 있는 브라우저 확장으로 저장합니다."
+  },
+  {
+   "name": "jeiel85.github.io",
+   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2027-01-02T01:44:51Z",
+   "archived": false,
+   "sizeKb": 23118,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1211538
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "portfolio",
+    "github-pages",
+    "indie-developer",
+    "static-site"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 218,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "find-my-wife-phone",
@@ -154,14 +524,14 @@
    "createdAt": "2026-05-22T07:01:23Z",
    "pushedAt": "2027-01-02T00:56:01Z",
    "archived": false,
-   "sizeKb": 12167,
+   "sizeKb": 12197,
    "license": null,
    "primaryLanguage": "Kotlin",
    "languages": [
     {
      "name": "Kotlin",
      "color": "#A97BFF",
-     "bytes": 279059
+     "bytes": 290689
     },
     {
      "name": "Python",
@@ -287,44 +657,6 @@
     }
    ],
    "excerpt": "물이 돌아오는 골짜기. 불이 지나가고 물이 마른 땅을 되살리고, 다친 야생동물을 돌봐 야생으로 돌려보내는 안드로이드 게임입니다."
-  },
-  {
-   "name": "mvp-list",
-   "description": "MVP 봇이 하루 세 번 만드는 작은 웹앱의 목록과 작업량. 완성된 앱은 브라우저에서 바로 열어 볼 수 있습니다",
-   "url": "https://github.com/jeiel85/mvp-list",
-   "homepage": "https://jeiel85.github.io/mvp-list/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-12-05T05:45:29Z",
-   "pushedAt": "2027-01-01T21:21:24Z",
-   "archived": false,
-   "sizeKb": 2787,
-   "license": null,
-   "primaryLanguage": "Python",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 14055
-    }
-   ],
-   "topics": [
-    "ai-agent",
-    "ai-generated",
-    "automation",
-    "claude",
-    "demos",
-    "github-pages",
-    "korean",
-    "mvp",
-    "web-apps"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 74,
-   "workflows": 0,
-   "images": [],
-   "excerpt": "hermes-a1의 MVP 봇(nightly-mvp, 하루 3번 06·12·18시)이 만든 앱과 작업량을 정리한 목록입니다. 갱신: 2027-01-02 06:21 KST"
   },
   {
    "name": "bebecup-android",
@@ -579,81 +911,6 @@
    "excerpt": "Talk to your agents, read and approve the commands they want to run, and check on tasks and automations."
   },
   {
-   "name": "markleaf-android",
-   "description": "A lightweight, local-first Markdown note app for Android.",
-   "url": "https://github.com/jeiel85/markleaf-android",
-   "homepage": "https://jeiel85.github.io/markleaf-android/",
-   "stars": 174,
-   "forks": 22,
-   "createdAt": "2026-04-29T00:51:29Z",
-   "pushedAt": "2027-01-01T13:54:46Z",
-   "archived": false,
-   "sizeKb": 115886,
-   "license": "Apache-2.0",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 3676464
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 92268
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 5014
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 2903
-    }
-   ],
-   "topics": [
-    "android",
-    "fdroid",
-    "jetpack-compose",
-    "kotlin",
-    "local-first",
-    "markdown",
-    "markdown-editor",
-    "material3",
-    "note-taking",
-    "notes",
-    "offline-first",
-    "privacy-first",
-    "room",
-    "sqlite"
-   ],
-   "releases": 166,
-   "latestRelease": {
-    "tag": "v2.80.0",
-    "date": "2026-12-31T01:56:02Z",
-    "url": "https://github.com/jeiel85/markleaf-android/releases/tag/v2.80.0"
-   },
-   "commits": 1439,
-   "workflows": 5,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-film-en-1280.webp",
-     "alt": "Watch the Markleaf film on YouTube"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-demo.gif",
-     "alt": "Typing / in the Markleaf editor opens the quick-insert palette; choosing Checklist inserts plain Markdown, and the previ"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/docs/assets/markleaf-tablet-en.gif",
-     "alt": "Markleaf on a tablet: the tag rail, note list and editor share one screen while a Markdown table, checklist and callout "
-    }
-   ],
-   "excerpt": "A local-first, minimal Markdown note app for Android"
-  },
-  {
    "name": "homebase",
    "description": "Watch your Windows PCs live from an Android app — open windows, per-app CPU/RAM, end-to-end encrypted push alerts, notifications shared between your PCs and phones. No open ports. Built with .NET and Kotlin.",
    "url": "https://github.com/jeiel85/homebase",
@@ -716,7 +973,7 @@
     "tailscale",
     "unifiedpush"
    ],
-   "releases": 127,
+   "releases": 130,
    "latestRelease": {
     "tag": "v0.79.1",
     "date": "2027-01-01T13:04:11Z",
@@ -1097,33 +1354,6 @@
    "excerpt": "말하는 사람을 구분해 실시간으로 받아 적는, 가볍고 빠른 Windows 회의 전사 앱"
   },
   {
-   "name": "jeiel85",
-   "description": "EL Studio(jeiel85) GitHub 프로필 README",
-   "url": "https://github.com/jeiel85/jeiel85",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-04-28T08:26:05Z",
-   "pushedAt": "2027-01-01T03:49:48Z",
-   "archived": false,
-   "sizeKb": 61,
-   "license": null,
-   "primaryLanguage": null,
-   "languages": [],
-   "topics": [
-    "github-profile",
-    "portfolio",
-    "profile-readme",
-    "el-studio"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 62,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "낮에는 9 to 6 직장인이자 두 아들의 아빠, 밤에는 바이브코딩으로 떠오른 아이디어를 끝까지 만들어 배포합니다."
-  },
-  {
    "name": "breath-space-android",
    "description": "A calm, local-first Android space for mindful deep breathing, offering slow immersive animations, customized reminder timing, and personal mood logs to restore inner peace.",
    "url": "https://github.com/jeiel85/breath-space-android",
@@ -1187,53 +1417,6 @@
     }
    ],
    "excerpt": "깊은 바다의 해파리를 따라 숨을 고르는 안드로이드 앱입니다. 들이마시면 해파리가 부풀고, 내쉬면 오므라듭니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2027-01-01T01:44:02Z",
-   "archived": false,
-   "sizeKb": 22968,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1205882
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "portfolio",
-    "github-pages",
-    "indie-developer",
-    "static-site"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 217,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "veritas-bible-android",
@@ -2668,7 +2851,7 @@
     "typescript",
     "windows"
    ],
-   "releases": 7,
+   "releases": 17,
    "latestRelease": {
     "tag": "v0.18.0",
     "date": "2026-05-22T02:03:37Z",
@@ -3099,81 +3282,6 @@
     }
    ],
    "excerpt": "네온 터널 러너 게임 전체(HTML + JavaScript)가 QR 코드 하나에 data: URL로 들어 있습니다. 서버도, 인터넷도 필요 없습니다. QR을 찍어서 나온 글자가 곧 게임입니다."
-  },
-  {
-   "name": "threads-archiver",
-   "description": "Threads 게시물 링크 하나로 사진·영상·글을 내 컴퓨터에 저장하는 Windows 데스크톱 앱. 연속 게시물 지원, 자동 업데이트 · Tauri 2 · React · Playwright",
-   "url": "https://github.com/jeiel85/threads-archiver",
-   "homepage": "https://jeiel85.github.io/threads-archiver/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-10-29T03:19:46Z",
-   "pushedAt": "2026-12-30T01:10:55Z",
-   "archived": false,
-   "sizeKb": 844,
-   "license": null,
-   "primaryLanguage": "TypeScript",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "bytes": 213802
-    },
-    {
-     "name": "Rust",
-     "color": "#dea584",
-     "bytes": 31787
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 18352
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 10101
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 418
-    }
-   ],
-   "topics": [
-    "archiver",
-    "backup",
-    "clipboard-monitor",
-    "desktop-app",
-    "downloader",
-    "media-downloader",
-    "meta-threads",
-    "playwright",
-    "react",
-    "rust",
-    "tauri",
-    "tauri-app",
-    "threads",
-    "threads-downloader",
-    "typescript",
-    "video-downloader",
-    "windows"
-   ],
-   "releases": 16,
-   "latestRelease": {
-    "tag": "v0.10.3",
-    "date": "2026-11-06T05:20:08Z",
-    "url": "https://github.com/jeiel85/threads-archiver/releases/tag/v0.10.3"
-   },
-   "commits": 73,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/threads-archiver/main/docs/screenshot-done.png",
-     "alt": "미리보기와 저장 완료 화면"
-    }
-   ],
-   "excerpt": "Threads 게시물 링크 하나로 사진·영상·글(작성자가 이어 쓴 연속 게시물 포함)을 내 컴퓨터에 저장하는 개인 백업용 데스크톱 앱입니다."
   },
   {
    "name": "Madang",
@@ -6543,7 +6651,7 @@
      "alt": "기록"
     }
    ],
-   "excerpt": "홈페이지 · Google Play · APK 다운로드 · 개인정보처리방침"
+   "excerpt": "날짜와 시각을 섞어 한 줄로 적으면 할 일이 하루 눈금자의 제 시각에 놓이는 앱입니다. \"내일 오전 10시 팀 미팅 !!\" 라고 적으면 날짜는 내일, 시각은 10:00, 우선순위는 높음으로 들어갑니다. 로그인하지 않으면 기기에만 저장하고, Google 계정으로 로그인하면 여러 기기에서 같은 할 일을 봅니다."
   },
   {
    "name": "nightseed-survivor-android",
@@ -6684,98 +6792,6 @@
    "workflows": 4,
    "images": [],
    "excerpt": "사진을 고르면 그날의 지면이 되는 Android 사진 일기입니다. 인터넷 권한이 없습니다."
-  },
-  {
-   "name": "nightseed-bastion-android",
-   "description": "Nightseed Bastion(나이트시드 바스티온)은 세로 모바일 화면에 최적화된 요새 생존 전략 액션 게임입니다. 플레이어는 저주받은 달빛 성채의 마지막 지배자로서 낮 → 황혼 → 밤 → 새벽을 반복하며, 성채 한가운데 박힌 나이트시드(Nightseed) 를 정화할 때까지 버텨내야 합니다.",
-   "url": "https://github.com/jeiel85/nightseed-bastion-android",
-   "homepage": "https://jeiel85.github.io/nightseed-bastion-android/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-17T07:36:06Z",
-   "pushedAt": "2026-12-28T01:45:20Z",
-   "archived": false,
-   "sizeKb": 58074,
-   "license": "NOASSERTION",
-   "primaryLanguage": "Kotlin",
-   "languages": [
-    {
-     "name": "Kotlin",
-     "color": "#A97BFF",
-     "bytes": 307446
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "bytes": 27164
-    },
-    {
-     "name": "GDScript",
-     "color": "#355570",
-     "bytes": 21762
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "bytes": 551
-    }
-   ],
-   "topics": [
-    "android",
-    "gdscript",
-    "godot",
-    "godot4",
-    "mobile-game",
-    "pixel-art",
-    "strategy",
-    "tower-defense",
-    "indie-game",
-    "jetpack-compose",
-    "korean-game",
-    "kotlin",
-    "offline",
-    "rogue-lite",
-    "single-player"
-   ],
-   "releases": 2,
-   "latestRelease": {
-    "tag": "v1.1.1",
-    "date": "2026-12-27T11:47:24Z",
-    "url": "https://github.com/jeiel85/nightseed-bastion-android/releases/tag/v1.1.1"
-   },
-   "commits": 55,
-   "workflows": 2,
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/key-visual/Nightseed%20Bastion.png",
-     "alt": "Nightseed Bastion Key Visual"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-01.png",
-     "alt": "Main menu"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-02.png",
-     "alt": "Night battle"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-03.png",
-     "alt": "Building defenses by day"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-04.png",
-     "alt": "Choosing a blessing"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-05.png",
-     "alt": "Upgrading a tower"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/jeiel85/nightseed-bastion-android/main/docs/screenshots/phone-06.png",
-     "alt": "Codex"
-    }
-   ],
-   "excerpt": "이 저장소의 실제 제품 구현은 Android 네이티브 앱입니다 — Kotlin + Jetpack Compose, 소스는 app/, 빌드는 Gradle. 현재 버전은 v1.1.1 (vc14) 이고, Play Console 비공개 테스트(alpha) 트랙으로 배포합니다."
   },
   {
    "name": "drift-duel",
@@ -8191,7 +8207,7 @@
    "url": "https://github.com/jeiel85/eiketsuden-reloaded",
    "homepage": "https://jeiel85.github.io/eiketsuden-reloaded/",
    "stars": 10,
-   "forks": 0,
+   "forks": 1,
    "createdAt": "2026-09-26T11:15:29Z",
    "pushedAt": "2026-12-03T05:07:37Z",
    "archived": false,
@@ -13060,7 +13076,7 @@
     "visualizer",
     "wasm"
    ],
-   "releases": 1,
+   "releases": 8,
    "latestRelease": {
     "tag": "v0.12.1",
     "date": "2026-06-09T02:46:08Z",
@@ -14240,7 +14256,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 17461,
+  "total": 17474,
   "days": [
    {
     "date": "2025-12-28",
@@ -15264,11 +15280,11 @@
    },
    {
     "date": "2026-09-09",
-    "count": 28
+    "count": 26
    },
    {
     "date": "2026-09-10",
-    "count": 69
+    "count": 71
    },
    {
     "date": "2026-09-11",
@@ -15356,11 +15372,11 @@
    },
    {
     "date": "2026-10-02",
-    "count": 16
+    "count": 15
    },
    {
     "date": "2026-10-03",
-    "count": 19
+    "count": 20
    },
    {
     "date": "2026-10-04",
@@ -15368,7 +15384,7 @@
    },
    {
     "date": "2026-10-05",
-    "count": 76
+    "count": 75
    },
    {
     "date": "2026-10-06",
@@ -15376,7 +15392,7 @@
    },
    {
     "date": "2026-10-07",
-    "count": 187
+    "count": 188
    },
    {
     "date": "2026-10-08",
@@ -15488,11 +15504,11 @@
    },
    {
     "date": "2026-11-04",
-    "count": 80
+    "count": 79
    },
    {
     "date": "2026-11-05",
-    "count": 28
+    "count": 29
    },
    {
     "date": "2026-11-06",
@@ -15628,11 +15644,11 @@
    },
    {
     "date": "2026-12-09",
-    "count": 88
+    "count": 87
    },
    {
     "date": "2026-12-10",
-    "count": 103
+    "count": 104
    },
    {
     "date": "2026-12-11",
@@ -15656,11 +15672,11 @@
    },
    {
     "date": "2026-12-16",
-    "count": 18
+    "count": 15
    },
    {
     "date": "2026-12-17",
-    "count": 36
+    "count": 39
    },
    {
     "date": "2026-12-18",
@@ -15676,27 +15692,27 @@
    },
    {
     "date": "2026-12-21",
-    "count": 37
+    "count": 36
    },
    {
     "date": "2026-12-22",
-    "count": 146
-   },
-   {
-    "date": "2026-12-23",
-    "count": 56
-   },
-   {
-    "date": "2026-12-24",
     "count": 147
    },
    {
+    "date": "2026-12-23",
+    "count": 55
+   },
+   {
+    "date": "2026-12-24",
+    "count": 119
+   },
+   {
     "date": "2026-12-25",
-    "count": 342
+    "count": 371
    },
    {
     "date": "2026-12-26",
-    "count": 191
+    "count": 190
    },
    {
     "date": "2026-12-27",
@@ -15704,7 +15720,7 @@
    },
    {
     "date": "2026-12-28",
-    "count": 488
+    "count": 489
    },
    {
     "date": "2026-12-29",
@@ -15712,11 +15728,11 @@
    },
    {
     "date": "2026-12-30",
-    "count": 152
+    "count": 151
    },
    {
     "date": "2026-12-31",
-    "count": 140
+    "count": 141
    },
    {
     "date": "2027-01-01",
@@ -15724,7 +15740,7 @@
    },
    {
     "date": "2027-01-02",
-    "count": 33
+    "count": 46
    }
   ]
  }

@@ -88,6 +88,12 @@ test('extractExcerpt takes the first prose paragraph and strips markdown', () =>
   assert.equal(extractExcerpt(md), 'A quiet markdown notes app for Android, with no ads at all.');
 });
 
+test('extractExcerpt skips a row that only holds links', () => {
+  const md = '[홈페이지](https://a.example) · [Google Play](https://b.example) · [APK 다운로드](https://c.example) · [개인정보처리방침](https://d.example)\n\n'
+    + 'Write a sentence and it lands at its hour on [the day ruler](https://e.example).';
+  assert.equal(extractExcerpt(md), 'Write a sentence and it lands at its hour on the day ruler.');
+});
+
 test('extractExcerpt ignores code blocks, comments and lists, and truncates long text', () => {
   const long = 'word '.repeat(100).trim();
   const md = ['<!-- hidden -->', '```', 'code block that should be ignored entirely', '```', '- list item that is long enough to count', '', long].join('\n');

@@ -198,7 +198,10 @@ function extractExcerpt(markdown) {
   }
   flush();
 
+  // Navigation rows ("[Home](…) · [Download](…)") are links and separators only.
+  const isLinkRow = p => !p.replace(/!?\[[^\]]*\]\([^)]*\)/g, '').replace(/[\s*_·•|/,-]+/g, '');
   const plain = paragraphs
+    .filter(p => !isLinkRow(p))
     .map(p => p
       .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
       .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
