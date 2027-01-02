@@ -1,6 +1,53 @@
 {
- "fetchedAt": "2027-01-02T13:50:05.785Z",
+ "fetchedAt": "2027-01-02T13:53:20.041Z",
  "repos": [
+  {
+   "name": "jeiel85.github.io",
+   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
+   "url": "https://github.com/jeiel85/jeiel85.github.io",
+   "homepage": "https://jeiel85.github.io/",
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-05-26T06:40:18Z",
+   "pushedAt": "2027-01-02T13:53:04Z",
+   "archived": false,
+   "sizeKb": 23118,
+   "license": null,
+   "primaryLanguage": "HTML",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "bytes": 1211538
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "bytes": 153919
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "bytes": 32565
+    }
+   ],
+   "topics": [
+    "android",
+    "closed-testing",
+    "github-actions",
+    "google-play",
+    "portfolio",
+    "github-pages",
+    "indie-developer",
+    "static-site"
+   ],
+   "releases": 0,
+   "latestRelease": null,
+   "commits": 219,
+   "workflows": 1,
+   "images": [],
+   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
+  },
   {
    "name": "markleaf-android",
    "description": "A lightweight, local-first Markdown note app for Android.",
@@ -375,53 +422,6 @@
     }
    ],
    "excerpt": "Threads 게시물 링크 하나로 사진·영상·글(작성자가 이어 쓴 연속 게시물 포함)을 내 컴퓨터에 저장하는 개인 백업용 데스크톱 앱입니다. X 게시물은 함께 들어 있는 브라우저 확장으로 저장합니다."
-  },
-  {
-   "name": "jeiel85.github.io",
-   "description": "EL Studio — 퇴근 후에 켜지는 창문들. 앱과 게임, 도구의 스크린샷·배포·활동을 매일 자동으로 모아 보여 주는 포트폴리오",
-   "url": "https://github.com/jeiel85/jeiel85.github.io",
-   "homepage": "https://jeiel85.github.io/",
-   "stars": 0,
-   "forks": 0,
-   "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2027-01-02T01:44:51Z",
-   "archived": false,
-   "sizeKb": 23118,
-   "license": null,
-   "primaryLanguage": "HTML",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "bytes": 1211538
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "bytes": 153919
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "bytes": 32565
-    }
-   ],
-   "topics": [
-    "android",
-    "closed-testing",
-    "github-actions",
-    "google-play",
-    "portfolio",
-    "github-pages",
-    "indie-developer",
-    "static-site"
-   ],
-   "releases": 0,
-   "latestRelease": null,
-   "commits": 218,
-   "workflows": 1,
-   "images": [],
-   "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
   },
   {
    "name": "find-my-wife-phone",
@@ -973,7 +973,7 @@
     "tailscale",
     "unifiedpush"
    ],
-   "releases": 130,
+   "releases": 127,
    "latestRelease": {
     "tag": "v0.79.1",
     "date": "2027-01-01T13:04:11Z",
@@ -2851,7 +2851,7 @@
     "typescript",
     "windows"
    ],
-   "releases": 17,
+   "releases": 7,
    "latestRelease": {
     "tag": "v0.18.0",
     "date": "2026-05-22T02:03:37Z",
@@ -13076,7 +13076,7 @@
     "visualizer",
     "wasm"
    ],
-   "releases": 8,
+   "releases": 1,
    "latestRelease": {
     "tag": "v0.12.1",
     "date": "2026-06-09T02:46:08Z",
@@ -14256,7 +14256,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 17474,
+  "total": 17475,
   "days": [
    {
     "date": "2025-12-28",
@@ -15280,11 +15280,11 @@
    },
    {
     "date": "2026-09-09",
-    "count": 26
+    "count": 28
    },
    {
     "date": "2026-09-10",
-    "count": 71
+    "count": 69
    },
    {
     "date": "2026-09-11",
@@ -15372,11 +15372,11 @@
    },
    {
     "date": "2026-10-02",
-    "count": 15
+    "count": 16
    },
    {
     "date": "2026-10-03",
-    "count": 20
+    "count": 19
    },
    {
     "date": "2026-10-04",
@@ -15384,7 +15384,7 @@
    },
    {
     "date": "2026-10-05",
-    "count": 75
+    "count": 76
    },
    {
     "date": "2026-10-06",
@@ -15392,7 +15392,7 @@
    },
    {
     "date": "2026-10-07",
-    "count": 188
+    "count": 187
    },
    {
     "date": "2026-10-08",
@@ -15504,11 +15504,11 @@
    },
    {
     "date": "2026-11-04",
-    "count": 79
+    "count": 80
    },
    {
     "date": "2026-11-05",
-    "count": 29
+    "count": 28
    },
    {
     "date": "2026-11-06",
@@ -15644,11 +15644,11 @@
    },
    {
     "date": "2026-12-09",
-    "count": 87
+    "count": 88
    },
    {
     "date": "2026-12-10",
-    "count": 104
+    "count": 103
    },
    {
     "date": "2026-12-11",
@@ -15672,11 +15672,11 @@
    },
    {
     "date": "2026-12-16",
-    "count": 15
+    "count": 18
    },
    {
     "date": "2026-12-17",
-    "count": 39
+    "count": 36
    },
    {
     "date": "2026-12-18",
@@ -15692,27 +15692,27 @@
    },
    {
     "date": "2026-12-21",
-    "count": 36
+    "count": 37
    },
    {
     "date": "2026-12-22",
-    "count": 147
+    "count": 146
    },
    {
     "date": "2026-12-23",
-    "count": 55
+    "count": 56
    },
    {
     "date": "2026-12-24",
-    "count": 119
+    "count": 147
    },
    {
     "date": "2026-12-25",
-    "count": 371
+    "count": 342
    },
    {
     "date": "2026-12-26",
-    "count": 190
+    "count": 191
    },
    {
     "date": "2026-12-27",
@@ -15720,7 +15720,7 @@
    },
    {
     "date": "2026-12-28",
-    "count": 489
+    "count": 488
    },
    {
     "date": "2026-12-29",
@@ -15728,11 +15728,11 @@
    },
    {
     "date": "2026-12-30",
-    "count": 151
+    "count": 152
    },
    {
     "date": "2026-12-31",
-    "count": 141
+    "count": 140
    },
    {
     "date": "2027-01-01",
@@ -15740,7 +15740,7 @@
    },
    {
     "date": "2027-01-02",
-    "count": 46
+    "count": 47
    }
   ]
  }
