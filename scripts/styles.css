@@ -506,11 +506,12 @@ main { padding-bottom: 120px; }
   .topic { white-space: nowrap; font-size: 0.76rem; }
 
   /* Explorer: one-line filters, list-style cards. */
-  .explorer-controls { grid-template-columns: 1fr; gap: 10px; }
+  .explorer-controls { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .segs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
   .segs::-webkit-scrollbar { display: none; }
   .seg { flex: none; padding: 6px 12px; }
-  .selects select { flex: 1; min-width: 0; height: 40px; }
+  .selects label { flex: 1 1 auto; min-width: 0; }
+  .selects select { width: 100%; height: 40px; }
   .grid { grid-template-columns: 1fr; gap: 10px; }
   .card { flex-direction: row; min-height: 112px; }
   .card:hover { transform: none; }
