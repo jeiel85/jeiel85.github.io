@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T14:26:04.487Z",
+ "fetchedAt": "2027-01-02T14:33:06.015Z",
  "repos": [
   {
    "name": "jeiel85.github.io",
@@ -9,7 +9,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-05-26T06:40:18Z",
-   "pushedAt": "2027-01-02T14:25:51Z",
+   "pushedAt": "2027-01-02T14:32:41Z",
    "archived": false,
    "sizeKb": 23118,
    "license": null,
@@ -43,7 +43,7 @@
    ],
    "releases": 0,
    "latestRelease": null,
-   "commits": 227,
+   "commits": 229,
    "workflows": 1,
    "images": [],
    "excerpt": "EL Studio(jeiel85)의 개발 포트폴리오입니다. 설명만 적는 대신, 레포와 스토어에서 가져온 실제 데이터(스크린샷, 언어 구성, 커밋·릴리스, CI, 배포 채널)를 한 페이지에 보여 줍니다."
@@ -56,7 +56,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-15T06:18:39Z",
-   "pushedAt": "2027-01-02T14:19:08Z",
+   "pushedAt": "2027-01-02T14:27:25Z",
    "archived": false,
    "sizeKb": 18466,
    "license": "MIT",
@@ -107,11 +107,11 @@
     "privacy",
     "qr-code"
    ],
-   "releases": 18,
+   "releases": 19,
    "latestRelease": {
-    "tag": "v1.1.0",
-    "date": "2027-01-02T00:47:09Z",
-    "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v1.1.0"
+    "tag": "v1.2.0",
+    "date": "2027-01-02T14:27:26Z",
+    "url": "https://github.com/jeiel85/find-my-wife-phone/releases/tag/v1.2.0"
    },
    "commits": 104,
    "workflows": 3,
@@ -14256,7 +14256,7 @@
  "calendar": {
   "accountCreatedAt": "2013-10-24T04:49:02Z",
   "followers": 20,
-  "total": 17483,
+  "total": 17485,
   "days": [
    {
     "date": "2025-12-28",
@@ -15740,7 +15740,7 @@
    },
    {
     "date": "2027-01-02",
-    "count": 55
+    "count": 57
    }
   ]
  }
